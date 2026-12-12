@@ -1,46 +1,126 @@
 [
-  {
-    "name": "内閣府",
-    "url": "https://www.cao.go.jp/rss/news.rdf"
-  },
-  {
-    "name": "国土交通省(プレスリリース)",
-    "url": "",
-    "note": "https://www.mlit.go.jp/page/rssinfo.html にある「プレスリリースRSS」のURLを貼る"
-  },
-  {
-    "name": "経済産業省",
-    "url": "",
-    "note": "https://www.meti.go.jp/rss/ のようなRSS案内ページから取得"
-  },
-  {
-    "name": "財務省",
-    "url": "",
-    "note": "財務省サイトのRSS案内ページから取得"
-  },
-  {
-    "name": "金融庁",
-    "url": "",
-    "note": "金融庁サイトのRSS案内ページから取得"
-  },
-  {
-    "name": "厚生労働省",
-    "url": "",
-    "note": "RSS案内ページを確認"
-  },
-  {
-    "name": "総務省",
-    "url": "",
-    "note": "RSS案内ページを確認"
-  },
-  {
-    "name": "文部科学省",
-    "url": "",
-    "note": "RSS案内ページを確認"
-  },
-  {
-    "name": "デジタル庁",
-    "url": "",
-    "note": "RSS案内ページを確認"
-  }
+ {
+  "name": "内閣府",
+  "url": "https://www.cao.go.jp/rss/news.rdf"
+ },
+ {
+  "name": "国土交通省(報道発表)",
+  "url": "https://www.mlit.go.jp/pressrelease.rdf"
+ },
+ {
+  "name": "厚生労働省",
+  "url": "https://www.mhlw.go.jp/stf/news.rdf",
+  "disabled": true,
+  "note": "公式RSSページが「RSSに基づくHP作成・再配布は固くお断り」と明記。公開サイトには入れない"
+ },
+ {
+  "name": "消防庁(報道発表)",
+  "url": "https://www.fdma.go.jp/pressrelease/houdou/index.xml",
+  "note": "公式RSS案内ページ(https://www.fdma.go.jp/about/rss.html)に記載"
+ },
+ {
+  "name": "内閣官房",
+  "url": "",
+  "note": "未確認"
+ },
+ {
+  "name": "宮内庁",
+  "url": "",
+  "note": "未確認"
+ },
+ {
+  "name": "公正取引委員会",
+  "url": "",
+  "note": "未確認"
+ },
+ {
+  "name": "警察庁",
+  "url": "",
+  "note": "未確認"
+ },
+ {
+  "name": "個人情報保護委員会",
+  "url": "",
+  "note": "未確認"
+ },
+ {
+  "name": "金融庁",
+  "url": "https://www.fsa.go.jp/fsaNewsListAll_rss2.xml",
+  "note": "公式RSS案内ページ(https://www.fsa.go.jp/kouhou/rss.html)に記載の新着情報RSS"
+ },
+ {
+  "name": "消費者庁",
+  "url": "",
+  "note": "未確認"
+ },
+ {
+  "name": "デジタル庁",
+  "url": "",
+  "note": "未確認"
+ },
+ {
+  "name": "復興庁",
+  "url": "",
+  "note": "未確認"
+ },
+ {
+  "name": "総務省",
+  "url": "https://www.soumu.go.jp/news.rdf",
+  "note": "公式RSS案内ページ(https://www.soumu.go.jp/menu_kyotsuu/rss_information.html)に記載"
+ },
+ {
+  "name": "法務省",
+  "url": "",
+  "note": "未確認"
+ },
+ {
+  "name": "外務省",
+  "url": "",
+  "note": "本体のRSSは未確認(メール配信のみ確認)。海外安全情報のみRSSあり(別エントリ)"
+ },
+ {
+  "name": "財務省",
+  "url": "https://www.mof.go.jp/news.rss",
+  "note": "公式ページ確認: 英語版RSS案内は news.rss。日本語版URLは第三者(Inoreader)の情報。実行して動作確認すること"
+ },
+ {
+  "name": "文部科学省",
+  "url": "https://www.mext.go.jp/b_menu/news/index.rdf",
+  "note": "URLは第三者(Inoreader)の情報。公式案内ページは未確認。実行して動作確認すること"
+ },
+ {
+  "name": "農林水産省",
+  "url": "",
+  "note": "RSSは今回の検索では未確認(メール配信のみ確認)。報道発表一覧 https://www.maff.go.jp/j/press/index.html をページ取得する方式が候補"
+ },
+ {
+  "name": "経済産業省",
+  "url": "https://www.meti.go.jp/ml_index_release_atom.xml",
+  "note": "URLは第三者(Feeder)経由の情報。公式案内: https://www.meti.go.jp/rss/rss_ja.html で要確認。更新が止まっていないか注意"
+ },
+ {
+  "name": "環境省",
+  "url": "",
+  "note": "RSSは今回の検索では未確認(メール配信のみ確認、しかもメンテ中表示)。報道発表一覧ページの取得が候補"
+ },
+ {
+  "name": "防衛省",
+  "url": "",
+  "note": "未確認。注意: 防衛省関連の国際平和協力センターのRSSは「HP作成・再配布お断り」と明記。他の防衛省RSSも条件を要確認"
+ },
+ {
+  "name": "人事院",
+  "url": "",
+  "note": "未確認"
+ },
+ {
+  "name": "会計検査院",
+  "url": "",
+  "note": "未確認"
+ },
+ {
+  "name": "外務省(海外安全情報)",
+  "url": "https://www.anzen.mofa.go.jp/rss/news.xml",
+  "note": "公式案内ページ https://www.anzen.mofa.go.jp/c_info/oshirase_rss.html に記載。海外安全情報のみ"
+ }
 ]
