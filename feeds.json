@@ -1,0 +1,46 @@
+[
+  {
+    "name": "内閣府",
+    "url": "https://www.cao.go.jp/rss/news.rdf"
+  },
+  {
+    "name": "国土交通省(プレスリリース)",
+    "url": "",
+    "note": "https://www.mlit.go.jp/page/rssinfo.html にある「プレスリリースRSS」のURLを貼る"
+  },
+  {
+    "name": "経済産業省",
+    "url": "",
+    "note": "https://www.meti.go.jp/rss/ のようなRSS案内ページから取得"
+  },
+  {
+    "name": "財務省",
+    "url": "",
+    "note": "財務省サイトのRSS案内ページから取得"
+  },
+  {
+    "name": "金融庁",
+    "url": "",
+    "note": "金融庁サイトのRSS案内ページから取得"
+  },
+  {
+    "name": "厚生労働省",
+    "url": "",
+    "note": "RSS案内ページを確認"
+  },
+  {
+    "name": "総務省",
+    "url": "",
+    "note": "RSS案内ページを確認"
+  },
+  {
+    "name": "文部科学省",
+    "url": "",
+    "note": "RSS案内ページを確認"
+  },
+  {
+    "name": "デジタル庁",
+    "url": "",
+    "note": "RSS案内ページを確認"
+  }
+]
