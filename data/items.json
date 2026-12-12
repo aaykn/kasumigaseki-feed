@@ -6,7 +6,7 @@
   "published": "2026-12-11T17:00:00+09:00",
   "first_seen": "2026-12-12T17:58:21+09:00",
   "title_history": [],
-  "last_seen": "2026-12-12T17:58:21+09:00"
+  "last_seen": "2026-12-12T19:23:09+09:00"
  },
  "https://www.cao.go.jp/consumer/kabusoshiki/ai_technology/016/shiryou/index.html": {
   "source": "内閣府",
@@ -15,7 +15,7 @@
   "published": "2026-12-11T15:57:00+09:00",
   "first_seen": "2026-12-12T17:58:21+09:00",
   "title_history": [],
-  "last_seen": "2026-12-12T17:58:21+09:00"
+  "last_seen": "2026-12-12T19:23:09+09:00"
  },
  "https://www.cao.go.jp/consumer/kabusoshiki/ai_technology/017/kaisai/index.html": {
   "source": "内閣府",
@@ -24,7 +24,7 @@
   "published": "2026-12-10T15:22:00+09:00",
   "first_seen": "2026-12-12T17:58:21+09:00",
   "title_history": [],
-  "last_seen": "2026-12-12T17:58:21+09:00"
+  "last_seen": "2026-12-12T19:23:09+09:00"
  },
  "https://www.fsc.go.jp/iinkai_annai/annai/annai1045.html": {
   "source": "内閣府",
@@ -33,7 +33,7 @@
   "published": "2026-12-10T14:06:00+09:00",
   "first_seen": "2026-12-12T17:58:21+09:00",
   "title_history": [],
-  "last_seen": "2026-12-12T17:58:21+09:00"
+  "last_seen": "2026-12-12T19:23:09+09:00"
  },
  "https://www.fsc.go.jp/senmon/nouyaku/annai/nouyaku_annai_dai1_senmon_56.html": {
   "source": "内閣府",
@@ -42,7 +42,7 @@
   "published": "2026-12-10T14:05:00+09:00",
   "first_seen": "2026-12-12T17:58:21+09:00",
   "title_history": [],
-  "last_seen": "2026-12-12T17:58:21+09:00"
+  "last_seen": "2026-12-12T19:23:09+09:00"
  },
  "https://www.fsc.go.jp/senmon/doubutu/annai/doubutu_annai_293.html": {
   "source": "内閣府",
@@ -51,7 +51,7 @@
   "published": "2026-12-10T14:05:00+09:00",
   "first_seen": "2026-12-12T17:58:21+09:00",
   "title_history": [],
-  "last_seen": "2026-12-12T17:58:21+09:00"
+  "last_seen": "2026-12-12T19:23:09+09:00"
  },
  "https://www.fsc.go.jp/senmon/doubutu/annai/doubutu_annai_294.html": {
   "source": "内閣府",
@@ -60,7 +60,7 @@
   "published": "2026-12-10T14:05:00+09:00",
   "first_seen": "2026-12-12T17:58:21+09:00",
   "title_history": [],
-  "last_seen": "2026-12-12T17:58:21+09:00"
+  "last_seen": "2026-12-12T19:23:09+09:00"
  },
  "https://www.esri.cao.go.jp/jp/stat/hojin/menu_hojin.html": {
   "source": "内閣府",
@@ -69,7 +69,7 @@
   "published": "2026-12-10T08:22:00+09:00",
   "first_seen": "2026-12-12T17:58:21+09:00",
   "title_history": [],
-  "last_seen": "2026-12-12T17:58:21+09:00"
+  "last_seen": "2026-12-12T19:23:09+09:00"
  },
  "https://www.cao.go.jp/consumer/iinkai/2026/503/shiryou/index.html": {
   "source": "内閣府",
@@ -78,7 +78,7 @@
   "published": "2026-12-09T15:08:00+09:00",
   "first_seen": "2026-12-12T17:58:21+09:00",
   "title_history": [],
-  "last_seen": "2026-12-12T17:58:21+09:00"
+  "last_seen": "2026-12-12T19:23:09+09:00"
  },
  "https://www.fsc.go.jp/senmon/nouyaku/annai/nouyaku_annai_dai4_senmon_54.html": {
   "source": "内閣府",
@@ -87,6 +87,2049 @@
   "published": "2026-12-08T14:40:00+09:00",
   "first_seen": "2026-12-12T17:58:21+09:00",
   "title_history": [],
-  "last_seen": "2026-12-12T17:58:21+09:00"
+  "last_seen": "2026-12-12T19:23:09+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/sogo09_hh_000451.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "第５回「国土交通省ジェンダー主流化推進本部」を開催します！〜「国土交通省ジェンダー主流化行動宣言」の推進状況について〜",
+  "link": "http://www.mlit.go.jp/report/press/sogo09_hh_000451.html",
+  "published": "2026-12-11T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/sogo24_hh_000001_00016.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "「社会資本の老朽化対策会議」の開催について〜第３次国土交通省インフラ長寿命化計画（行動計画）を策定します〜",
+  "link": "http://www.mlit.go.jp/report/press/sogo24_hh_000001_00016.html",
+  "published": "2026-12-11T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/kokudoseisaku09_hh_000199.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "\"防災・減災対策等強化へ\"48億円配分〜豪雨災害等への緊急対策に必要な予算を支援します〜",
+  "link": "http://www.mlit.go.jp/report/press/kokudoseisaku09_hh_000199.html",
+  "published": "2026-12-11T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo05_hh_000001_00284.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "不動産価格指数（ 令和８年８月・令和８年第２四半期分）を公表〜不動産価格指数、住宅は前月比1.9％減少、商業用は前期比0.4％増加〜",
+  "link": "http://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo05_hh_000001_00284.html",
+  "published": "2026-12-11T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo13_hh_000001_00374.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "第９回　適正な施工確保のための技術者制度検討会（第２期）の開催について",
+  "link": "http://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo13_hh_000001_00374.html",
+  "published": "2026-12-11T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/toshi07_hh_000304.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "広島平和記念都市建設事業進捗状況報告書等の国会報告について",
+  "link": "http://www.mlit.go.jp/report/press/toshi07_hh_000304.html",
+  "published": "2026-12-11T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/toshi01_hh_000102.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "ベトナム・ホーチミンにてTODフォーラムを開催しました！〜ホーチミンにおけるTOD推進の可能性を議論〜",
+  "link": "http://www.mlit.go.jp/report/press/toshi01_hh_000102.html",
+  "published": "2026-12-11T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/water02_hh_000216.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "木曽川水系における水資源開発基本計画等の変更について審議します 〜需要主導型の水資源開発の促進からリスク管理型の水の安定供給へ〜",
+  "link": "http://www.mlit.go.jp/report/press/water02_hh_000216.html",
+  "published": "2026-12-11T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/mizukokudo03_hh_001375.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "今後の水災害対策等について有識者からご意見を頂いて議論します〜「第３回　水災害調査・対策検討委員会」の開催〜",
+  "link": "http://www.mlit.go.jp/report/press/mizukokudo03_hh_001375.html",
+  "published": "2026-12-11T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/water01_hh_000195.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "第49回「全日本中学生水の作文コンクール」の募集開始！〜中学生のみなさん！大切な「水」への思いをつづってみませんか？〜",
+  "link": "http://www.mlit.go.jp/report/press/water01_hh_000195.html",
+  "published": "2026-12-11T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/road01_hh_002180.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "国道（国管理）の維持管理等に関する検討会を開催します〜道路陥没対策を踏まえた維持管理の見直しに向けて議論〜",
+  "link": "http://www.mlit.go.jp/report/press/road01_hh_002180.html",
+  "published": "2026-12-11T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/road01_hh_002179.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "東京湾アクアラインにおけるＥＴＣ時間帯別料金の社会実験内容を令和９年４月から変更します〜社会実験を継続のうえ、料金を見直し〜",
+  "link": "http://www.mlit.go.jp/report/press/road01_hh_002179.html",
+  "published": "2026-12-11T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/house05_hh_001172.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "建築分野におけるBIMの推進等を議論します〜第26回建築BIM環境整備部会を開催〜",
+  "link": "http://www.mlit.go.jp/report/press/house05_hh_001172.html",
+  "published": "2026-12-11T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/tokatsu01_hh_001053.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "「国際物流の多元化・強靱化に向けた実証輸送」の参加事業者を選定しました〜新たな国際物流ルートの開発や既存の成果を発展・進化させるため、実証輸送を行います〜",
+  "link": "http://www.mlit.go.jp/report/press/tokatsu01_hh_001053.html",
+  "published": "2026-12-11T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/jidosha10_hh_000363.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "アジア各国との連携を通じて国際基準調和を推進〜第17回アジア地域官民共同フォーラムを開催〜",
+  "link": "http://www.mlit.go.jp/report/press/jidosha10_hh_000363.html",
+  "published": "2026-12-11T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/jidosha02_hh_000784.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "「夜間の運行における安全確保」及び「緊急停車時の適切な対応」等の重要性〜大型乗合バスの追突事故から得た教訓〜",
+  "link": "http://www.mlit.go.jp/report/press/jidosha02_hh_000784.html",
+  "published": "2026-12-11T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/jidosha08_hh_005920.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "リコールの届出について（MUTT　MUTT 250 HILTS　他）",
+  "link": "http://www.mlit.go.jp/report/press/jidosha08_hh_005920.html",
+  "published": "2026-12-11T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/jidosha08_hh_005919.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "リコールの届出について（日立　ZC220P-6　他）",
+  "link": "http://www.mlit.go.jp/report/press/jidosha08_hh_005919.html",
+  "published": "2026-12-11T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/sogo07_hh_000829.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "第８回日ＡＳＥＡＮ スマートシティ・ネットワーク ハイレベル会合の結果概要〜我が国のスマートシティ海外展開に向けた国際会議を滋賀県大津市で開催〜",
+  "link": "http://www.mlit.go.jp/report/press/sogo07_hh_000829.html",
+  "published": "2026-12-11T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/sogo07_hh_000830.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "海外の都市交通分野におけるJCM方法論の構築に向けた検討を進めます！〜令和８年度 第２回TODプロジェクトにおけるJCMを考慮した温室効果ガス削減効果に関する検討会の開催について〜",
+  "link": "http://www.mlit.go.jp/report/press/sogo07_hh_000830.html",
+  "published": "2026-12-10T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/sogo09_hh_000450.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "公共交通機関のバリアフリー整備のあり方について議論します〜「令和８年度第１回公共交通機関のバリアフリー基準等に関する検討会」の開催〜",
+  "link": "http://www.mlit.go.jp/report/press/sogo09_hh_000450.html",
+  "published": "2026-12-10T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/joho04_hh_001408.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "建設工事受注動態統計調査報告（令和８年10月分）",
+  "link": "http://www.mlit.go.jp/report/press/joho04_hh_001408.html",
+  "published": "2026-12-10T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/joho04_hh_001407.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "建築物リフォーム・リニューアル調査報告（令和８年度第２四半期受注分）",
+  "link": "http://www.mlit.go.jp/report/press/joho04_hh_001407.html",
+  "published": "2026-12-10T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/house05_hh_001171.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "令和８年度第３回中央建築士審査会を開催します〜一級建築士試験「設計製図の試験」の合格基準等を審議〜",
+  "link": "http://www.mlit.go.jp/report/press/house05_hh_001171.html",
+  "published": "2026-12-10T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/house04_hh_001383.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "住宅の買主が安心して取引できる環境整備と消費者保護の充実のあり方を議論します〜「住宅瑕疵担保履行制度をはじめとした住宅取引における消費者保護のあり方検討ワーキンググループ」（第２回）の開催〜",
+  "link": "http://www.mlit.go.jp/report/press/house04_hh_001383.html",
+  "published": "2026-12-10T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/jidosha08_hh_005918.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "リコールの届出について（マツダ　RX-8　他）",
+  "link": "http://www.mlit.go.jp/report/press/jidosha08_hh_005918.html",
+  "published": "2026-12-10T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/jidosha08_hh_005917.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "リコールの届出について（ボルボ　ボルボ EX30　他）",
+  "link": "http://www.mlit.go.jp/report/press/jidosha08_hh_005917.html",
+  "published": "2026-12-10T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/jidosha08_hh_005916.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "リコールの届出について（ホンダ　N-BOX　他）",
+  "link": "http://www.mlit.go.jp/report/press/jidosha08_hh_005916.html",
+  "published": "2026-12-10T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/jidosha08_hh_005915.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "リコールの届出について（ホンダ　NC750X　他）",
+  "link": "http://www.mlit.go.jp/report/press/jidosha08_hh_005915.html",
+  "published": "2026-12-10T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/jidosha08_hh_005914.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "リコールの届出について（ホンダ　CBR600RR）",
+  "link": "http://www.mlit.go.jp/report/press/jidosha08_hh_005914.html",
+  "published": "2026-12-10T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/jidosha08_hh_005913.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "リコールの届出について（ホンダ　Rebel 1100　他）",
+  "link": "http://www.mlit.go.jp/report/press/jidosha08_hh_005913.html",
+  "published": "2026-12-10T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/kaiji06_hh_000411.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "自動運航船・原子力商船の国際的な安全ルール整備が前進〜国際海事機関（IMO）第112回海上安全委員会（MSC 112）が開催されます〜",
+  "link": "http://www.mlit.go.jp/report/press/kaiji06_hh_000411.html",
+  "published": "2026-12-10T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/port04_hh_000577.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "官民マッチングで「みなと緑地PPP」の案件形成を促進〜横浜でみなと緑地PPP 意見交換会を開催〜",
+  "link": "http://www.mlit.go.jp/report/press/port04_hh_000577.html",
+  "published": "2026-12-10T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/port04_hh_000576.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "「水素を燃料とする荷役機械の導入促進に向けた検討会（第７回）」を開催します〜ターミナルでの水素利用における関係法令と対応を整理〜",
+  "link": "http://www.mlit.go.jp/report/press/port04_hh_000576.html",
+  "published": "2026-12-10T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/toshi05_hh_000538.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "エリアリノベーションの方法や行政の役割について議論します！〜第４回「エリアリノベーション懇談会」を開催〜",
+  "link": "http://www.mlit.go.jp/report/press/toshi05_hh_000538.html",
+  "published": "2026-12-09T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/mizukokudo13_hh_000776.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "汚水処理について施設の最適化と広域連携の推進に向け検討を行います〜関係４省による、持続可能な汚水処理に向けた取組のさらなる推進〜",
+  "link": "http://www.mlit.go.jp/report/press/mizukokudo13_hh_000776.html",
+  "published": "2026-12-09T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/jidosha04_hh_000372.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "第６回「適正原価の設定に向けた有識者検討会」を開催します 〜提言素案を提示します〜",
+  "link": "http://www.mlit.go.jp/report/press/jidosha04_hh_000372.html",
+  "published": "2026-12-09T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/jidosha08_hh_005912.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "リコールの届出について（キャタピラー　924K　他）",
+  "link": "http://www.mlit.go.jp/report/press/jidosha08_hh_005912.html",
+  "published": "2026-12-09T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/jidosha08_hh_005911.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "リコールの届出について（キャタピラー　910H　他）",
+  "link": "http://www.mlit.go.jp/report/press/jidosha08_hh_005911.html",
+  "published": "2026-12-09T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/sogo12_hh_000560.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "第１４回 大都市交通センサス調査（速報版）の公表について〜三大都市圏の鉄道・バスの利用実態に関する調査結果〜",
+  "link": "http://www.mlit.go.jp/report/press/sogo12_hh_000560.html",
+  "published": "2026-12-08T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/sogo09_hh_000449.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "バリアフリー施策の今後の目指すべき方向性や課題についての議論を行います〜第３回バリアフリー施策の新たな枠組みに関する検討会を開催〜",
+  "link": "http://www.mlit.go.jp/report/press/sogo09_hh_000449.html",
+  "published": "2026-12-08T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/sogo21_hh_000316.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "「PPP/PFI推進に係る実務者向けセミナーin神戸」開催！〜既存インフラ空間を活用した官民連携によるまちづくりを学ぶ〜",
+  "link": "http://www.mlit.go.jp/report/press/sogo21_hh_000316.html",
+  "published": "2026-12-08T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/sogo10_hh_000394.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "令和８年度第１回自然再生専門家会議の開催について〜自然再生事業実施計画の変更について協議します〜",
+  "link": "http://www.mlit.go.jp/report/press/sogo10_hh_000394.html",
+  "published": "2026-12-08T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/toshi10_hh_000621.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "「奇跡の一本松」の後継樹を横浜グリーンエクスポ日本政府苑に植樹〜「奇跡の一本松後継樹」寄贈記念式が開催されました〜",
+  "link": "http://www.mlit.go.jp/report/press/toshi10_hh_000621.html",
+  "published": "2026-12-08T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/house03_hh_000288.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "マンション大規模修繕工事の発注等の適正化に関する検討会（第２回）の開催について〜マンション大規模修繕工事の発注等の適正化に向けた方策等を検討します〜",
+  "link": "http://www.mlit.go.jp/report/press/house03_hh_000288.html",
+  "published": "2026-12-08T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/house03_hh_000287.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "「マンションストック長寿命化等モデル事業」の令和８年度第３回採択プロジェクトを決定しました！〜老朽化マンションの長寿命化等に向けた先導的な取組を行う事業を採択〜",
+  "link": "http://www.mlit.go.jp/report/press/house03_hh_000287.html",
+  "published": "2026-12-08T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/jidosha03_hh_000513.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "横浜市の乗合バスの上限運賃変更認可について",
+  "link": "http://www.mlit.go.jp/report/press/jidosha03_hh_000513.html",
+  "published": "2026-12-08T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/tokatsu01_hh_001051.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "拡がってます、グリーン物流の輪〜令和８年度物流パートナーシップ優良事業者表彰受賞者決定〜",
+  "link": "http://www.mlit.go.jp/report/press/tokatsu01_hh_001051.html",
+  "published": "2026-12-08T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/kaiji01_hh_000602.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "外航海運政策及び造船政策の今後のあり方について検討します〜交通政策審議会第４８回海事分科会の開催〜",
+  "link": "http://www.mlit.go.jp/report/press/kaiji01_hh_000602.html",
+  "published": "2026-12-08T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "http://www.mlit.go.jp/report/press/kouku08_hh_000093.html": {
+  "source": "国土交通省(報道発表)",
+  "title": "家庭系廃食用油の回収キャンペーン「FRY to BLUE」を開始します〜あなたが使った油で、ブルーインパルスを飛ばそう〜",
+  "link": "http://www.mlit.go.jp/report/press/kouku08_hh_000093.html",
+  "published": "2026-12-08T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:10+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:10+09:00"
+ },
+ "https://www.fdma.go.jp/pressrelease/houdou/#070361": {
+  "source": "消防庁(報道発表)",
+  "title": "第７回緊急消防援助隊全国合同訓練〔北海道〕実動訓練（進出・宿営等）",
+  "link": "https://www.fdma.go.jp/pressrelease/houdou/#070361",
+  "published": "2026-12-10T14:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:11+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:11+09:00"
+ },
+ "https://www.fdma.go.jp/pressrelease/houdou/#070362": {
+  "source": "消防庁(報道発表)",
+  "title": "令和７年（１～１２月）における火災の状況（確定値）",
+  "link": "https://www.fdma.go.jp/pressrelease/houdou/#070362",
+  "published": "2026-12-08T14:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:11+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:11+09:00"
+ },
+ "https://www.fdma.go.jp/pressrelease/houdou/#070359": {
+  "source": "消防庁(報道発表)",
+  "title": "緊急消防援助隊動態情報システムのクライアント証明書の不正取得",
+  "link": "https://www.fdma.go.jp/pressrelease/houdou/#070359",
+  "published": "2026-12-04T16:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:11+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:11+09:00"
+ },
+ "https://www.fdma.go.jp/pressrelease/houdou/#070358": {
+  "source": "消防庁(報道発表)",
+  "title": "救急業務のAX・DX推進に係る技術カタログに掲載するシステムの公募",
+  "link": "https://www.fdma.go.jp/pressrelease/houdou/#070358",
+  "published": "2026-12-02T15:54:39+09:00",
+  "first_seen": "2026-12-12T19:23:11+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:11+09:00"
+ },
+ "https://www.fdma.go.jp/pressrelease/houdou/#070353": {
+  "source": "消防庁(報道発表)",
+  "title": "「消防指令業務のＡＩトランスフォーメーション推進に係る検討会」の開催（令和８年12月２日）",
+  "link": "https://www.fdma.go.jp/pressrelease/houdou/#070353",
+  "published": "2026-12-02T14:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:11+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:11+09:00"
+ },
+ "https://www.fdma.go.jp/pressrelease/houdou/#070350": {
+  "source": "消防庁(報道発表)",
+  "title": "弾道ミサイルを想定した住民避難訓練の実施（令和8年12月1日）",
+  "link": "https://www.fdma.go.jp/pressrelease/houdou/#070350",
+  "published": "2026-12-01T14:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:11+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:11+09:00"
+ },
+ "https://www.fdma.go.jp/pressrelease/houdou/#070345": {
+  "source": "消防庁(報道発表)",
+  "title": "「令和８年度石油コンビナート等における自衛防災組織の技能コンテスト」の  結果および表彰式の実施",
+  "link": "https://www.fdma.go.jp/pressrelease/houdou/#070345",
+  "published": "2026-11-27T14:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:11+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:11+09:00"
+ },
+ "https://www.fdma.go.jp/pressrelease/houdou/#070342": {
+  "source": "消防庁(報道発表)",
+  "title": "危険物の規制に関する政令及び消防法施行令の一部を改正する政令（案）に対する意見公募",
+  "link": "https://www.fdma.go.jp/pressrelease/houdou/#070342",
+  "published": "2026-11-20T14:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:11+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:11+09:00"
+ },
+ "https://www.fdma.go.jp/pressrelease/houdou/#070332": {
+  "source": "消防庁(報道発表)",
+  "title": "弾道ミサイルを想定した住民避難訓練の実施（令和8年11月20日）",
+  "link": "https://www.fdma.go.jp/pressrelease/houdou/#070332",
+  "published": "2026-11-20T14:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:11+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:11+09:00"
+ },
+ "https://www.fdma.go.jp/pressrelease/houdou/#070340": {
+  "source": "消防庁(報道発表)",
+  "title": "非常勤消防団員等に係る損害補償の基準を定める政令の一部を改正する政令案に対する意見募集（令和８年11月18日）",
+  "link": "https://www.fdma.go.jp/pressrelease/houdou/#070340",
+  "published": "2026-11-18T14:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:11+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:11+09:00"
+ },
+ "https://www.fdma.go.jp/pressrelease/houdou/#070336": {
+  "source": "消防庁(報道発表)",
+  "title": "町村長を対象とした「全国防災・危機管理トップセミナー」の開催（令和８年11月17日）",
+  "link": "https://www.fdma.go.jp/pressrelease/houdou/#070336",
+  "published": "2026-11-17T17:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:11+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:11+09:00"
+ },
+ "https://www.fdma.go.jp/pressrelease/houdou/#070338": {
+  "source": "消防庁(報道発表)",
+  "title": "消防防災科学技術研究推進制度の令和９年度研究開発課題の募集",
+  "link": "https://www.fdma.go.jp/pressrelease/houdou/#070338",
+  "published": "2026-11-16T14:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:11+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:11+09:00"
+ },
+ "https://www.fdma.go.jp/pressrelease/houdou/#070330": {
+  "source": "消防庁(報道発表)",
+  "title": "「消防力の整備指針に関する検討会」の開催（令和8年11月11日）",
+  "link": "https://www.fdma.go.jp/pressrelease/houdou/#070330",
+  "published": "2026-11-11T14:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:11+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:11+09:00"
+ },
+ "https://www.fdma.go.jp/pressrelease/houdou/#070306": {
+  "source": "消防庁(報道発表)",
+  "title": "ＹｏｕＴｕｂｅアニメ『テイコウペンギン』とコラボしたリチウムイオン電池火災に関する予防啓発映像及びポスターの制作・発表（令和８年11月９日）",
+  "link": "https://www.fdma.go.jp/pressrelease/houdou/#070306",
+  "published": "2026-11-09T14:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:11+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:11+09:00"
+ },
+ "https://www.fdma.go.jp/pressrelease/houdou/#070319": {
+  "source": "消防庁(報道発表)",
+  "title": "危険物の規制に関する規則の一部を改正する省令（案）等に対する意見公募",
+  "link": "https://www.fdma.go.jp/pressrelease/houdou/#070319",
+  "published": "2026-11-06T14:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:11+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:11+09:00"
+ },
+ "https://www.fsa.go.jp/news/r8/ginkou/20261211/20261211.html": {
+  "source": "金融庁",
+  "title": "破綻金融機関の処理のために講じた措置の内容等に関する報告について公表しました。",
+  "link": "https://www.fsa.go.jp/news/r8/ginkou/20261211/20261211.html",
+  "published": "2026-12-12T00:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:11+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:11+09:00"
+ },
+ "https://www.fsa.go.jp/ordinary/kanyu/20090731.html": {
+  "source": "金融庁",
+  "title": "「海外に所在する無登録業者によるＦＸ取引等の勧誘にご注意ください！」について注意喚起文等を更新しました。",
+  "link": "https://www.fsa.go.jp/ordinary/kanyu/20090731.html",
+  "published": "2026-12-11T20:30:00+09:00",
+  "first_seen": "2026-12-12T19:23:11+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:11+09:00"
+ },
+ "https://www.fsa.go.jp/search/20261211.html": {
+  "source": "金融庁",
+  "title": "その他,2027年版EDINETタクソノミについて公表しました。",
+  "link": "https://www.fsa.go.jp/search/20261211.html",
+  "published": "2026-12-11T19:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:11+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:11+09:00"
+ },
+ "https://www.fsa.go.jp/singi/singi_kigyou/siryou/kaikei/20261211.html": {
+  "source": "金融庁",
+  "title": "企業会計審議会総会　議事次第について公表しました。",
+  "link": "https://www.fsa.go.jp/singi/singi_kigyou/siryou/kaikei/20261211.html",
+  "published": "2026-12-11T02:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:11+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:11+09:00"
+ },
+ "https://www.fsa.go.jp/news/r8/ginkou/20261210.html": {
+  "source": "金融庁",
+  "title": "「スルガ銀行アパマン問題の全面解決に向けて」について公表しました。",
+  "link": "https://www.fsa.go.jp/news/r8/ginkou/20261210.html",
+  "published": "2026-12-11T01:30:00+09:00",
+  "first_seen": "2026-12-12T19:23:11+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:11+09:00"
+ },
+ "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-01.html": {
+  "source": "金融庁",
+  "title": "公開買付者との契約締結者による（株）アイロムグループ株式に係る内部者取引に対する課徴金納付命令の決定について公表しました。",
+  "link": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-01.html",
+  "published": "2026-12-11T01:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:11+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:11+09:00"
+ },
+ "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-03.html": {
+  "source": "金融庁",
+  "title": "公開買付者との契約締結交渉者従業員による（株）永谷園ホールディングス株式に係る内部者取引に対する課徴金納付命令の決定について公表しました。",
+  "link": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-03.html",
+  "published": "2026-12-11T01:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:11+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:11+09:00"
+ },
+ "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-04.html": {
+  "source": "金融庁",
+  "title": "東邦亜鉛（株）従業員による内部者取引に対する課徴金納付命令の決定について公表しました。",
+  "link": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-04.html",
+  "published": "2026-12-11T01:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:11+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:11+09:00"
+ },
+ "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-02.html": {
+  "source": "金融庁",
+  "title": "（株）エコミック株式に係る相場操縦に対する課徴金納付命令の決定について公表しました。",
+  "link": "https://www.fsa.go.jp/news/r8/shouken/20261210/20261210-02.html",
+  "published": "2026-12-11T01:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:11+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:11+09:00"
+ },
+ "https://www.fsa.go.jp/common/20251204.html": {
+  "source": "金融庁",
+  "title": "その他,北朝鮮人権侵害問題啓発週間（12月10日～12月16日）について公表しました。",
+  "link": "https://www.fsa.go.jp/common/20251204.html",
+  "published": "2026-12-10T19:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:11+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:11+09:00"
+ },
+ "https://www.fsa.go.jp/singi/singi_kinyu/hokenseido_wg/gijishidai/20261209.html": {
+  "source": "金融庁",
+  "title": "金融審議会「保険制度ワーキング・グループ」（第３回）議事次第について公表しました。",
+  "link": "https://www.fsa.go.jp/singi/singi_kinyu/hokenseido_wg/gijishidai/20261209.html",
+  "published": "2026-12-09T02:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:11+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:11+09:00"
+ },
+ "https://www.fsa.go.jp/inter/bis/20261208/20261208.html": {
+  "source": "金融庁",
+  "title": "国際関係,バーゼル銀行監督委員会によるプレス・リリースについて公表しました。",
+  "link": "https://www.fsa.go.jp/inter/bis/20261208/20261208.html",
+  "published": "2026-12-09T02:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:11+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:11+09:00"
+ },
+ "https://www.fsa.go.jp/common/about/research/20261208/20261208.html": {
+  "source": "金融庁",
+  "title": "その他,「海外における再保険キャプティブ制度に関する調査」報告書について公表しました。",
+  "link": "https://www.fsa.go.jp/common/about/research/20261208/20261208.html",
+  "published": "2026-12-09T01:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:11+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:11+09:00"
+ },
+ "https://www.fsa.go.jp/news/r8/ginkou/20261208.html": {
+  "source": "金融庁",
+  "title": "「自己資本比率規制（第１の柱・第３の柱）に関する告示の一部改正（案）」について公表しました。",
+  "link": "https://www.fsa.go.jp/news/r8/ginkou/20261208.html",
+  "published": "2026-12-09T00:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:11+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:11+09:00"
+ },
+ "https://www.fsa.go.jp/common/conference/minister/2026b/20261201-1.html": {
+  "source": "金融庁",
+  "title": "記者会見,片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要（令和８年12月１日）について掲載しました。",
+  "link": "https://www.fsa.go.jp/common/conference/minister/2026b/20261201-1.html",
+  "published": "2026-12-08T19:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:11+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:11+09:00"
+ },
+ "https://www.soumu.go.jp/main_sosiki/kenkyu/ai_network/02tsushin06_04000150.html": {
+  "source": "総務省",
+  "title": "「AIによるリスク」の検討ワーキンググループ（第4回）",
+  "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/ai_network/02tsushin06_04000150.html",
+  "published": "2026-12-15T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:12+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:12+09:00"
+ },
+ "https://www.soumu.go.jp/main_sosiki/singi/chizai/02zaisei02_04001397_00990.html": {
+  "source": "総務省",
+  "title": "令和8年度地方財政審議会（10月27日）議事要旨",
+  "link": "https://www.soumu.go.jp/main_sosiki/singi/chizai/02zaisei02_04001397_00990.html",
+  "published": "2026-12-12T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:12+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:12+09:00"
+ },
+ "https://www.soumu.go.jp/main_sosiki/kenkyu/hougakuken/R08_tsuushin_01_shiryou.html": {
+  "source": "総務省",
+  "title": "情報通信法学研究会通信法分科会(令和8年度第1回)",
+  "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/hougakuken/R08_tsuushin_01_shiryou.html",
+  "published": "2026-12-11T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:12+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:12+09:00"
+ },
+ "https://www.soumu.go.jp/menu_news/s-news/01toukei10_01000001_00001.html": {
+  "source": "総務省",
+  "title": "ミクロデータ利用電子申出窓口（e-Micro）への不正アクセスによる情報漏えい",
+  "link": "https://www.soumu.go.jp/menu_news/s-news/01toukei10_01000001_00001.html",
+  "published": "2026-12-11T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:12+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:12+09:00"
+ },
+ "https://www.soumu.go.jp/menu_news/s-news/hyouka_261211000194240.html": {
+  "source": "総務省",
+  "title": "太陽光発電設備等の導入に関する調査　＜勧告に対する改善措置状況（2回目のフォローアップ）＞",
+  "link": "https://www.soumu.go.jp/menu_news/s-news/hyouka_261211000194240.html",
+  "published": "2026-12-11T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:12+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:12+09:00"
+ },
+ "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02shingi03_02000018.html": {
+  "source": "総務省",
+  "title": "情報公開・個人情報保護審査会事務局総務課総務係 非常勤職員採用情報",
+  "link": "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02shingi03_02000018.html",
+  "published": "2026-12-11T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:12+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:12+09:00"
+ },
+ "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/kaisai/02kiban14_04001387.html": {
+  "source": "総務省",
+  "title": "情報通信審議会　情報通信技術分科会　陸上無線通信委員会　特定ラジオマイク作業班（第11回）",
+  "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/kaisai/02kiban14_04001387.html",
+  "published": "2026-12-11T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:12+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:12+09:00"
+ },
+ "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/kaisai/02kiban16_04000978.html": {
+  "source": "総務省",
+  "title": "情報通信審議会　情報通信技術分科会　電波利用環境委員会　CISPR　F作業班(第33回)開催案内",
+  "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/kaisai/02kiban16_04000978.html",
+  "published": "2026-12-11T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:12+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:12+09:00"
+ },
+ "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/kaisai/02kiban16_04000976.html": {
+  "source": "総務省",
+  "title": "情報通信審議会　情報通信技術分科会　電波利用環境委員会（第70回）開催案内",
+  "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/kaisai/02kiban16_04000976.html",
+  "published": "2026-12-11T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:12+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:12+09:00"
+ },
+ "https://www.soumu.go.jp/menu_news/s-news/01ryutsu07_02000339.html": {
+  "source": "総務省",
+  "title": "日本放送協会令和7年度業務報告書等の国会への報告等",
+  "link": "https://www.soumu.go.jp/menu_news/s-news/01ryutsu07_02000339.html",
+  "published": "2026-12-11T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:12+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:12+09:00"
+ },
+ "https://www.soumu.go.jp/menu_news/kaiken/01koho01_02001600.html": {
+  "source": "総務省",
+  "title": "藤井総務大臣閣議後記者会見の概要",
+  "link": "https://www.soumu.go.jp/menu_news/kaiken/01koho01_02001600.html",
+  "published": "2026-12-11T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:12+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:12+09:00"
+ },
+ "https://www.soumu.go.jp/main_sosiki/singi/toukei/sangyou/kaigi/02shingi05_02000852.html": {
+  "source": "総務省",
+  "title": "統計委員会　第152回産業統計部会",
+  "link": "https://www.soumu.go.jp/main_sosiki/singi/toukei/sangyou/kaigi/02shingi05_02000852.html",
+  "published": "2026-12-11T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:12+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:12+09:00"
+ },
+ "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/denpa_yukoriyo/ninshousagyo/02kiban16_04000977.html": {
+  "source": "総務省",
+  "title": "情報通信審議会　情報通信技術分科会　電波有効利用委員会　無線設備の認証の在り方検討作業班（第8回）",
+  "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/denpa_yukoriyo/ninshousagyo/02kiban16_04000977.html",
+  "published": "2026-12-11T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:12+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:12+09:00"
+ },
+ "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/idou/kokyogyomuyomusen/02kiban13_04000108.html": {
+  "source": "総務省",
+  "title": "情報通信審議会 情報通信技術分科会 陸上無線通信委員会 公共業務用無線システム作業班（第3回）",
+  "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/idou/kokyogyomuyomusen/02kiban13_04000108.html",
+  "published": "2026-12-10T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:12+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:12+09:00"
+ },
+ "https://www.soumu.go.jp/main_sosiki/kenkyu/chiikiniokerugaikokujintonochitsujoaru/02gyosei05_04000121.html": {
+  "source": "総務省",
+  "title": "地域における外国人との秩序ある共生社会の実現のための研究会（第5回）",
+  "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/chiikiniokerugaikokujintonochitsujoaru/02gyosei05_04000121.html",
+  "published": "2026-12-10T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:12+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:12+09:00"
+ },
+ "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/kaisai/02ryutsu18_04000001_00019.html": {
+  "source": "総務省",
+  "title": "情報通信審議会　郵政政策部会　郵便局活性化委員会（第23回）開催案内",
+  "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/kaisai/02ryutsu18_04000001_00019.html",
+  "published": "2026-12-10T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:12+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:12+09:00"
+ },
+ "https://www.soumu.go.jp/main_sosiki/kenkyu/data_protection/02kiban18_02000532.html": {
+  "source": "総務省",
+  "title": "フロンティアAI時代の通信事業におけるデータの保護・セキュリティの在り方に関する検討会（第5回）",
+  "link": "https://www.soumu.go.jp/main_sosiki/kenkyu/data_protection/02kiban18_02000532.html",
+  "published": "2026-12-10T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:12+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:12+09:00"
+ },
+ "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001322.html": {
+  "source": "総務省",
+  "title": "第7回緊急消防援助隊全国合同訓練〔北海道〕実動訓練（進出・宿営等）",
+  "link": "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001322.html",
+  "published": "2026-12-10T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:12+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:12+09:00"
+ },
+ "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/kaisai/02ryutsu07_04000607.html": {
+  "source": "総務省",
+  "title": "情報通信審議会　情報通信政策部会　放送政策委員会　第8回　開催案内",
+  "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/kaisai/02ryutsu07_04000607.html",
+  "published": "2026-12-10T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:12+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:12+09:00"
+ },
+ "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/kaisai/02kiban09_04000753.html": {
+  "source": "総務省",
+  "title": "情報通信審議会　情報通信技術分科会　電波有効利用委員会無線従事者制度の在り方検討作業班（第5回）　開催案内",
+  "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/kaisai/02kiban09_04000753.html",
+  "published": "2026-12-10T05:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:12+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:12+09:00"
+ },
+ "https://www.mof.go.jp/policy/international_policy/convention/UHC/20261211155009.html": {
+  "source": "財務省",
+  "title": "片山大臣と南アフリカ共和国のゴドングワナ財務大臣との面会（令和8年12月12日（土））",
+  "link": "https://www.mof.go.jp/policy/international_policy/convention/UHC/20261211155009.html",
+  "published": "2026-12-12T09:58:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/policy/international_policy/convention/UHC/20261211150851.html": {
+  "source": "財務省",
+  "title": "片山大臣と世界銀行ドナフー専務理事との面会（令和8年12月12日（土））",
+  "link": "https://www.mof.go.jp/policy/international_policy/convention/UHC/20261211150851.html",
+  "published": "2026-12-12T09:58:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/public_relations/conference/my20261211.html": {
+  "source": "財務省",
+  "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月11日(金曜日))",
+  "link": "https://www.mof.go.jp/public_relations/conference/my20261211.html",
+  "published": "2026-12-11T17:40:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/tax_policy/summary/international/tax_convention/press_release/20261211fin.html": {
+  "source": "財務省",
+  "title": "フィンランドとの新租税条約について実質合意に至りました",
+  "link": "https://www.mof.go.jp/tax_policy/summary/international/tax_convention/press_release/20261211fin.html",
+  "published": "2026-12-11T15:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/insideLink/20261211134815.html": {
+  "source": "財務省",
+  "title": "「AI時代の人材・組織開発に関するワークショップ」第２回会合を開催しました",
+  "link": "https://www.mof.go.jp/insideLink/20261211134815.html",
+  "published": "2026-12-11T15:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261211.htm": {
+  "source": "財務省",
+  "title": "国庫短期証券（第1425回）の入札結果",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261211.htm",
+  "published": "2026-12-11T12:30:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/insideLink/20261210151123.html": {
+  "source": "財務省",
+  "title": "法人企業景気予測調査　財務局等別主要データを掲載しました",
+  "link": "https://www.mof.go.jp/insideLink/20261210151123.html",
+  "published": "2026-12-11T11:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/insideLink/20261210152236.html": {
+  "source": "財務省",
+  "title": "「EBPM研究会－政策分析と政策形成をどのようにつなげるか－」第１回会合を開催しました",
+  "link": "https://www.mof.go.jp/insideLink/20261210152236.html",
+  "published": "2026-12-11T11:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261211.htm": {
+  "source": "財務省",
+  "title": "国庫短期証券（第1425回）の入札発行",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261211.htm",
+  "published": "2026-12-11T10:20:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/kokusaibutsuryu_kaisai.html": {
+  "source": "財務省",
+  "title": "「国際物流と税関行政に関する懇談会」の開催について",
+  "link": "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/kokusaibutsuryu_kaisai.html",
+  "published": "2026-12-11T10:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv": {
+  "source": "財務省",
+  "title": "国債金利情報(令和8年12月10日)",
+  "link": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
+  "published": "2026-12-11T09:30:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/fdi/20261124114759.html": {
+  "source": "財務省",
+  "title": "外為法改正に伴う届出書及び報告書の取扱いについて（経過措置期間：令和9年1月4日～2月2日）",
+  "link": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/fdi/20261124114759.html",
+  "published": "2026-12-11T09:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/shinmado20261211.htm": {
+  "source": "財務省",
+  "title": "新型窓口販売方式による5年利付国債（第190回）の発行条件等",
+  "link": "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/shinmado20261211.htm",
+  "published": "2026-12-11T08:50:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261210a.htm": {
+  "source": "財務省",
+  "title": "5年利付国債（第190回）の第II非価格競争入札結果（令和8年12月10日入札）",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261210a.htm",
+  "published": "2026-12-10T15:15:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/kariire/energy-result261210.htm": {
+  "source": "財務省",
+  "title": "エネルギー対策特別会計の借入金の入札結果（令和8年12月10日入札）",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/kariire/energy-result261210.htm",
+  "published": "2026-12-10T13:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261210.htm": {
+  "source": "財務省",
+  "title": "5年利付国債（第190回）の入札結果（令和8年12月10日入札）",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261210.htm",
+  "published": "2026-12-10T12:35:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261210.htm": {
+  "source": "財務省",
+  "title": "5年利付国債（第190回）の入札発行（令和8年12月10日入札）",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261210.htm",
+  "published": "2026-12-10T10:30:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261210.htm": {
+  "source": "財務省",
+  "title": "20年利付国債（12月債）の発行予定額等（令和8年12月10日公表）",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261210.htm",
+  "published": "2026-12-10T10:30:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261210.htm": {
+  "source": "財務省",
+  "title": "国庫短期証券（第1427回）の発行予定額等",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261210.htm",
+  "published": "2026-12-10T10:20:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/insideLink/20261209114158.html": {
+  "source": "財務省",
+  "title": "法人企業景気予測調査時系列データ(BSI項目)",
+  "link": "https://www.mof.go.jp/insideLink/20261209114158.html",
+  "published": "2026-12-10T08:50:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/insideLink/20261209114117.html": {
+  "source": "財務省",
+  "title": "法人企業景気予測調査(令和8年10～12月期)の結果",
+  "link": "https://www.mof.go.jp/insideLink/20261209114117.html",
+  "published": "2026-12-10T08:50:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/week.pdf": {
+  "source": "財務省",
+  "title": "対外及び対内証券売買契約等の状況(週次・指定報告機関ベース)",
+  "link": "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/week.pdf",
+  "published": "2026-12-10T08:50:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261209.htm": {
+  "source": "財務省",
+  "title": "国庫短期証券（第1424回）の入札結果",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261209.htm",
+  "published": "2026-12-09T12:30:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_customs/proceedings/kana20261106.html": {
+  "source": "財務省",
+  "title": "関税・外国為替等審議会　関税分科会（令和8年11月6日開催）議事録",
+  "link": "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_customs/proceedings/kana20261106.html",
+  "published": "2026-12-09T11:30:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261209.htm": {
+  "source": "財務省",
+  "title": "国庫短期証券（第1426回）の発行予定額等",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261209.htm",
+  "published": "2026-12-09T10:20:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261209.htm": {
+  "source": "財務省",
+  "title": "国庫短期証券（第1424回）の入札発行",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261209.htm",
+  "published": "2026-12-09T10:20:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/about_mof/recruit/mof/20261201151457.html": {
+  "source": "財務省",
+  "title": "企画官級ポストの公募について（国際局為替市場課資金管理専門官）",
+  "link": "https://www.mof.go.jp/about_mof/recruit/mof/20261201151457.html",
+  "published": "2026-12-09T10:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/public_relations/conference/my20261208.html": {
+  "source": "財務省",
+  "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月8日(火曜日))",
+  "link": "https://www.mof.go.jp/public_relations/conference/my20261208.html",
+  "published": "2026-12-08T18:15:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_filp/proceedings/material/zaitoa20261208.html": {
+  "source": "財務省",
+  "title": "財政投融資分科会（令和8年12月8日開催）資料一覧",
+  "link": "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_filp/proceedings/material/zaitoa20261208.html",
+  "published": "2026-12-08T17:15:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/insideLink/20261207135144.html": {
+  "source": "財務省",
+  "title": "令和８年度財政融資資金運用計画の一部変更を行いました",
+  "link": "https://www.mof.go.jp/insideLink/20261207135144.html",
+  "published": "2026-12-08T17:15:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261208a.htm": {
+  "source": "財務省",
+  "title": "30年利付国債（第92回）の第II非価格競争入札結果（令和8年12月8日入札）",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261208a.htm",
+  "published": "2026-12-08T15:15:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261208.htm": {
+  "source": "財務省",
+  "title": "30年利付国債（第92回）の入札結果（令和8年12月8日入札）",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261208.htm",
+  "published": "2026-12-08T12:35:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/policy/tab_salt/topics/kouriteika.html": {
+  "source": "財務省",
+  "title": "製造たばこの小売定価の認可",
+  "link": "https://www.mof.go.jp/policy/tab_salt/topics/kouriteika.html",
+  "published": "2026-12-08T12:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/insideLink/20261207134304.html": {
+  "source": "財務省",
+  "title": "村上　茂久様に「行政官の基礎教養としての決算分析」について、ご講演いただきました",
+  "link": "https://www.mof.go.jp/insideLink/20261207134304.html",
+  "published": "2026-12-08T11:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261208.htm": {
+  "source": "財務省",
+  "title": "流動性供給(第467回)入札の発行予定額等",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261208.htm",
+  "published": "2026-12-08T10:30:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261208.htm": {
+  "source": "財務省",
+  "title": "30年利付国債（第92回）の入札発行（令和8年12月8日入札）",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261208.htm",
+  "published": "2026-12-08T10:30:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/outside_link/20261207133814.html": {
+  "source": "財務省",
+  "title": "貿易統計(令和8年11月上中旬分速報)【税関ホームページ】",
+  "link": "https://www.mof.go.jp/outside_link/20261207133814.html",
+  "published": "2026-12-08T08:50:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/month.pdf": {
+  "source": "財務省",
+  "title": "対外及び対内証券売買契約等の状況(月次・指定報告機関ベース)",
+  "link": "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/month.pdf",
+  "published": "2026-12-08T08:50:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/preliminary/pg202610.htm": {
+  "source": "財務省",
+  "title": "令和8年10月中 国際収支状況（速報）の概要",
+  "link": "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/preliminary/pg202610.htm",
+  "published": "2026-12-08T08:50:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/about_mof/recruit/mof/shougai/index.html": {
+  "source": "財務省",
+  "title": "障害のある方を対象とした募集について",
+  "link": "https://www.mof.go.jp/about_mof/recruit/mof/shougai/index.html",
+  "published": "2026-12-07T10:30:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/tax_policy/summary/international/tax_convention/press_release/261207mn.html": {
+  "source": "財務省",
+  "title": "モンゴルとの租税条約の締結交渉を開始します",
+  "link": "https://www.mof.go.jp/tax_policy/summary/international/tax_convention/press_release/261207mn.html",
+  "published": "2026-12-07T10:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/policy/international_policy/reference/official_reserve_assets/data/0811.html": {
+  "source": "財務省",
+  "title": "外貨準備等の状況（令和8年11月末現在）",
+  "link": "https://www.mof.go.jp/policy/international_policy/reference/official_reserve_assets/data/0811.html",
+  "published": "2026-12-07T08:50:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/public_relations/conference/my20261204.html": {
+  "source": "財務省",
+  "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月4日(金曜日))",
+  "link": "https://www.mof.go.jp/public_relations/conference/my20261204.html",
+  "published": "2026-12-04T18:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/261127.html": {
+  "source": "財務省",
+  "title": "国債投資家懇談会（第101回）議事要旨",
+  "link": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/261127.html",
+  "published": "2026-12-04T17:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/policy/exchequer/reference/exchequer_report/fy2026_2nd_quarter/index.html": {
+  "source": "財務省",
+  "title": "令和8年度第2・四半期国庫の状況報告書（財務省調査）",
+  "link": "https://www.mof.go.jp/policy/exchequer/reference/exchequer_report/fy2026_2nd_quarter/index.html",
+  "published": "2026-12-04T16:01:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/policy/exchequer/reference/exchequer_report/fy2026_2nd_quarter/r082gai.html": {
+  "source": "財務省",
+  "title": "令和8年度第2・四半期国庫の状況の概要",
+  "link": "https://www.mof.go.jp/policy/exchequer/reference/exchequer_report/fy2026_2nd_quarter/r082gai.html",
+  "published": "2026-12-04T16:01:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/p20261204.htm": {
+  "source": "財務省",
+  "title": "個人向け国債の応募額（令和8年11月）",
+  "link": "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/p20261204.htm",
+  "published": "2026-12-04T16:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/policy/budget/report/budget_use/fy2026/08_2gai.html": {
+  "source": "財務省",
+  "title": "令和8年度第2・四半期予算使用の状況の概要",
+  "link": "https://www.mof.go.jp/policy/budget/report/budget_use/fy2026/08_2gai.html",
+  "published": "2026-12-04T16:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/policy/budget/report/budget_use/fy2026/08_2.html": {
+  "source": "財務省",
+  "title": "令和8年度第2・四半期予算使用の状況(財務省調査)",
+  "link": "https://www.mof.go.jp/policy/budget/report/budget_use/fy2026/08_2.html",
+  "published": "2026-12-04T16:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/topics/gov_guaranteed_bonds/hu2041.htm": {
+  "source": "財務省",
+  "title": "第58回住宅金融支援機構債券（グリーンボンド）に対する政府保証の付与",
+  "link": "https://www.mof.go.jp/jgbs/topics/gov_guaranteed_bonds/hu2041.htm",
+  "published": "2026-12-04T15:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/topics/gov_guaranteed_bonds/hu2040.htm": {
+  "source": "財務省",
+  "title": "第556回日本高速道路保有・債務返済機構債券（ソーシャルボンド）に対する政府保証の付与",
+  "link": "https://www.mof.go.jp/jgbs/topics/gov_guaranteed_bonds/hu2040.htm",
+  "published": "2026-12-04T15:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/fdi/20261127184342.html": {
+  "source": "財務省",
+  "title": "外為法改正に伴う各種資料の公表について（ガイドライン・事前届出に係る添付書類）",
+  "link": "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/fdi/20261127184342.html",
+  "published": "2026-12-04T15:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/syokyaku/resul419.htm": {
+  "source": "財務省",
+  "title": "国債整理基金による買入消却に係る国債の買入れのための入札結果（令和8年12月4日）",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/syokyaku/resul419.htm",
+  "published": "2026-12-04T12:35:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261204.htm": {
+  "source": "財務省",
+  "title": "国庫短期証券（第1423回）の入札結果",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261204.htm",
+  "published": "2026-12-04T12:30:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261204.htm": {
+  "source": "財務省",
+  "title": "国庫短期証券（第1425回）の発行予定額等",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261204.htm",
+  "published": "2026-12-04T10:20:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261204.htm": {
+  "source": "財務省",
+  "title": "国庫短期証券（第1423回）の入札発行",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261204.htm",
+  "published": "2026-12-04T10:20:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/syokyaku/offer419.htm": {
+  "source": "財務省",
+  "title": "国債整理基金による買入消却に係る国債の買入れのための入札（令和8年12月4日）",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/syokyaku/offer419.htm",
+  "published": "2026-12-04T10:10:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/shinmado20261204.htm": {
+  "source": "財務省",
+  "title": "新型窓口販売方式による10年利付国債（第385回）の発行条件等",
+  "link": "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/shinmado20261204.htm",
+  "published": "2026-12-04T08:50:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/p20261204.pdf": {
+  "source": "財務省",
+  "title": "個人向け国債の発行条件等",
+  "link": "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/p20261204.pdf",
+  "published": "2026-12-04T08:50:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261203171208.html": {
+  "source": "財務省",
+  "title": "日米財務大臣会談（令和8年12月3日（木））",
+  "link": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261203171208.html",
+  "published": "2026-12-04T01:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261126.html": {
+  "source": "財務省",
+  "title": "国債市場特別参加者会合（第121回）議事要旨",
+  "link": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261126.html",
+  "published": "2026-12-03T17:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261203a.htm": {
+  "source": "財務省",
+  "title": "10年利付国債（第385回）の第II非価格競争入札結果（令和8年12月3日入札）",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261203a.htm",
+  "published": "2026-12-03T15:15:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/kariire/kari-result261203.htm": {
+  "source": "財務省",
+  "title": "交付税及び譲与税配付金特別会計の借入金の入札結果（令和8年12月3日入札）",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/kariire/kari-result261203.htm",
+  "published": "2026-12-03T13:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261203.htm": {
+  "source": "財務省",
+  "title": "10年利付国債（第385回）の入札結果（令和8年12月3日入札）",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261203.htm",
+  "published": "2026-12-03T12:35:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/kariire/energy-offer261203.htm": {
+  "source": "財務省",
+  "title": "エネルギー対策特別会計の借入金の入札予定（令和8年12月3日公表）",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/kariire/energy-offer261203.htm",
+  "published": "2026-12-03T10:30:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261203.htm": {
+  "source": "財務省",
+  "title": "5年利付国債（12月債）の発行予定額等（令和8年12月3日公表）",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261203.htm",
+  "published": "2026-12-03T10:30:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261203.htm": {
+  "source": "財務省",
+  "title": "10年利付国債（第385回）の入札発行（令和8年12月3日入札）",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261203.htm",
+  "published": "2026-12-03T10:30:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/application-contact/procurement/20211005180654.html": {
+  "source": "財務省",
+  "title": "国の災害用備蓄食品の有効活用の取組みについて",
+  "link": "https://www.mof.go.jp/application-contact/procurement/20211005180654.html",
+  "published": "2026-12-03T10:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/application-contact/procurement/kouji/index.htm": {
+  "source": "財務省",
+  "title": "入札、落札結果情報（工事等）",
+  "link": "https://www.mof.go.jp/application-contact/procurement/kouji/index.htm",
+  "published": "2026-12-03T10:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/policy/exchequer/reference/receipts_payments/202612a.pdf": {
+  "source": "財務省",
+  "title": "財政資金対民間収支（令和8年12月見込）",
+  "link": "https://www.mof.go.jp/policy/exchequer/reference/receipts_payments/202612a.pdf",
+  "published": "2026-12-02T15:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/policy/exchequer/reference/receipts_payments/202611gaiyo.htm": {
+  "source": "財務省",
+  "title": "財政資金対民間収支（令和8年11月中実績）の概要",
+  "link": "https://www.mof.go.jp/policy/exchequer/reference/receipts_payments/202611gaiyo.htm",
+  "published": "2026-12-02T15:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261202.htm": {
+  "source": "財務省",
+  "title": "国庫短期証券（第1424回）の発行予定額等",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261202.htm",
+  "published": "2026-12-02T10:20:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261130195021.html": {
+  "source": "財務省",
+  "title": "片山大臣と渡部AMRO事務局長兼CEOの面会（令和8年12月1日（火））",
+  "link": "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261130195021.html",
+  "published": "2026-12-01T19:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/public_relations/conference/my20261201.html": {
+  "source": "財務省",
+  "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年12月1日(火曜日))",
+  "link": "https://www.mof.go.jp/public_relations/conference/my20261201.html",
+  "published": "2026-12-01T18:05:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/insideLink/20261127182027.html": {
+  "source": "財務省",
+  "title": "２０２７年国際園芸博覧会記念貨幣の販売要領が公表されました【造幣局ホームページ】",
+  "link": "https://www.mof.go.jp/insideLink/20261127182027.html",
+  "published": "2026-12-01T17:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/tax_policy/reference/taxes_and_stamp_revenues/202610.pdf": {
+  "source": "財務省",
+  "title": "令和8年度　10月末租税及び印紙収入、収入額調",
+  "link": "https://www.mof.go.jp/tax_policy/reference/taxes_and_stamp_revenues/202610.pdf",
+  "published": "2026-12-01T15:30:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/topics/gov_guaranteed_bonds/hu2039.htm": {
+  "source": "財務省",
+  "title": "第555回日本高速道路保有・債務返済機構債券（ソーシャルボンド）に対する政府保証の付与",
+  "link": "https://www.mof.go.jp/jgbs/topics/gov_guaranteed_bonds/hu2039.htm",
+  "published": "2026-12-01T15:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/about_mof/introduction/personnel/transfers/2026.12.1.pdf": {
+  "source": "財務省",
+  "title": "人事異動（令和8年12月1日ｰ所管法人役員の任命）",
+  "link": "https://www.mof.go.jp/about_mof/introduction/personnel/transfers/2026.12.1.pdf",
+  "published": "2026-12-01T15:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/policy/international_policy/financial_cooperation_in_asia/bsa/Pressrelease/20261127202604.html": {
+  "source": "財務省",
+  "title": "日＝韓国間の二国間通貨スワップ契約を更新しました（令和8年12月1日）",
+  "link": "https://www.mof.go.jp/policy/international_policy/financial_cooperation_in_asia/bsa/Pressrelease/20261127202604.html",
+  "published": "2026-12-01T14:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261201.htm": {
+  "source": "財務省",
+  "title": "30年利付国債（12月債）の発行予定額等（令和8年12月1日公表）",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261201.htm",
+  "published": "2026-12-01T10:30:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/about_mof/recruit/mof/20261126181220.html": {
+  "source": "財務省",
+  "title": "看護師の募集について（大臣官房会計課）",
+  "link": "https://www.mof.go.jp/about_mof/recruit/mof/20261126181220.html",
+  "published": "2026-12-01T10:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/application-contact/procurement/seihuchoutatsu/index.htm": {
+  "source": "財務省",
+  "title": "政府調達情報",
+  "link": "https://www.mof.go.jp/application-contact/procurement/seihuchoutatsu/index.htm",
+  "published": "2026-12-01T10:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/insideLink/20261130174018.html": {
+  "source": "財務省",
+  "title": "法人企業統計調査（令和8年7～9月期）の結果",
+  "link": "https://www.mof.go.jp/insideLink/20261130174018.html",
+  "published": "2026-12-01T08:50:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/insideLink/20261130174057.html": {
+  "source": "財務省",
+  "title": "法人企業統計調査「時系列データ」【政府統計の総合窓口（e-Stat）ホームページ】",
+  "link": "https://www.mof.go.jp/insideLink/20261130174057.html",
+  "published": "2026-12-01T08:50:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/shinmado20261201.htm": {
+  "source": "財務省",
+  "title": "新型窓口販売方式による2年利付国債（第491回）の発行条件等",
+  "link": "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/shinmado20261201.htm",
+  "published": "2026-12-01T08:50:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/policy/international_policy/reference/feio/data/monthly/20261130.html": {
+  "source": "財務省",
+  "title": "外国為替平衡操作の実施状況(令和8年10月29日～令和8年11月26日)",
+  "link": "https://www.mof.go.jp/policy/international_policy/reference/feio/data/monthly/20261130.html",
+  "published": "2026-11-30T19:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261130a.htm": {
+  "source": "財務省",
+  "title": "2年利付国債（第491回）の第II非価格競争入札結果（令和8年11月30日入札）",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261130a.htm",
+  "published": "2026-11-30T15:15:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261130.htm": {
+  "source": "財務省",
+  "title": "2年利付国債（第491回）の入札結果（令和8年11月30日入札）",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261130.htm",
+  "published": "2026-11-30T12:35:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261130.htm": {
+  "source": "財務省",
+  "title": "2年利付国債（第491回）の入札発行（令和8年11月30日入札）",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261130.htm",
+  "published": "2026-11-30T10:30:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/insideLink/20261119115918.html": {
+  "source": "財務省",
+  "title": "国債の償還予定額（令和8年12月分）",
+  "link": "https://www.mof.go.jp/insideLink/20261119115918.html",
+  "published": "2026-11-30T10:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/20261111182723.html": {
+  "source": "財務省",
+  "title": "国債投資家懇談会（第101回）議事の要点",
+  "link": "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/20261111182723.html",
+  "published": "2026-11-30T08:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261127a.htm": {
+  "source": "財務省",
+  "title": "流動性供給(第466回)入札において追加発行した国債の銘柄",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261127a.htm",
+  "published": "2026-11-27T17:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/public_relations/conference/my20261127.html": {
+  "source": "財務省",
+  "title": "片山財務大臣兼内閣府特命担当大臣閣議後記者会見の概要(令和8年11月27日(金曜日))",
+  "link": "https://www.mof.go.jp/public_relations/conference/my20261127.html",
+  "published": "2026-11-27T16:35:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/policy/customs_tariff/trade/plan/futou/ka20261127-3.html": {
+  "source": "財務省",
+  "title": "大韓民国産及び中華人民共和国産水酸化カリウムに対する 不当廉売関税の課税期間の延長を決定しました",
+  "link": "https://www.mof.go.jp/policy/customs_tariff/trade/plan/futou/ka20261127-3.html",
+  "published": "2026-11-27T15:02:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/policy/customs_tariff/trade/plan/futou/ka20261127-2.html": {
+  "source": "財務省",
+  "title": "大韓民国産並びに台湾、澎湖諸島、金門及び馬祖から成る独立の関税地域産ビスフェノールＡに対する不当廉売関税の課税を決定しました",
+  "link": "https://www.mof.go.jp/policy/customs_tariff/trade/plan/futou/ka20261127-2.html",
+  "published": "2026-11-27T15:01:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/policy/customs_tariff/trade/plan/futou/ka20261127-1.html": {
+  "source": "財務省",
+  "title": "大韓民国産及び中華人民共和国産溶融亜鉛めっき鋼帯及び鋼板に対する不当廉売関税の課税を決定しました",
+  "link": "https://www.mof.go.jp/policy/customs_tariff/trade/plan/futou/ka20261127-1.html",
+  "published": "2026-11-27T15:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261127.htm": {
+  "source": "財務省",
+  "title": "流動性供給(第466回)入札結果",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261127.htm",
+  "published": "2026-11-27T12:35:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261127.htm": {
+  "source": "財務省",
+  "title": "国庫短期証券（第1422回）の入札結果",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261127.htm",
+  "published": "2026-11-27T12:30:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261127.htm": {
+  "source": "財務省",
+  "title": "流動性供給(第466回)入札",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261127.htm",
+  "published": "2026-11-27T10:30:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261127.htm": {
+  "source": "財務省",
+  "title": "国庫短期証券（第1423回）の発行予定額等",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261127.htm",
+  "published": "2026-11-27T10:20:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mext.go.jp/b_menu/daijin/detail/mext_00759.html": {
+  "source": "文部科学省",
+  "title": "関芳弘文部科学大臣記者会見録（令和8年12月11日）",
+  "link": "https://www.mext.go.jp/b_menu/daijin/detail/mext_00759.html",
+  "published": "2026-12-11T19:52:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo4/041/1421098_00032.htm": {
+  "source": "文部科学省",
+  "title": "法科大学院等特別委員会（第126回）配布資料",
+  "link": "https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo4/041/1421098_00032.htm",
+  "published": "2026-12-11T18:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mext.go.jp/b_menu/shingi/chousa/shinkou/075/gijiroku/00010.html": {
+  "source": "文部科学省",
+  "title": "国際卓越研究大学の認定等に関する有識者会議（アドバイザリーボード）（第10回）",
+  "link": "https://www.mext.go.jp/b_menu/shingi/chousa/shinkou/075/gijiroku/00010.html",
+  "published": "2026-12-11T18:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mext.go.jp/b_menu/shingi/chousa/shinkou/075/gijiroku/00009.html": {
+  "source": "文部科学省",
+  "title": "国際卓越研究大学の認定等に関する有識者会議（アドバイザリーボード）（第9回）",
+  "link": "https://www.mext.go.jp/b_menu/shingi/chousa/shinkou/075/gijiroku/00009.html",
+  "published": "2026-12-11T18:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mext.go.jp/b_menu/houdou/mext_01714.html": {
+  "source": "文部科学省",
+  "title": "国際卓越研究大学の認定等に関する有識者会議（アドバイザリーボード）による審査の結果を公表します",
+  "link": "https://www.mext.go.jp/b_menu/houdou/mext_01714.html",
+  "published": "2026-12-11T18:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mext.go.jp/b_menu/shingi/chousa/koutou/136/mext_00009.html": {
+  "source": "文部科学省",
+  "title": "高等専門学校の機能強化について",
+  "link": "https://www.mext.go.jp/b_menu/shingi/chousa/koutou/136/mext_00009.html",
+  "published": "2026-12-11T16:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo3/004/siryo/mext_00018.html": {
+  "source": "文部科学省",
+  "title": "中央教育審議会 初等中等教育分科会 教育課程部会（第138回）配付資料を掲載しました",
+  "link": "https://www.mext.go.jp/b_menu/shingi/chukyo/chukyo3/004/siryo/mext_00018.html",
+  "published": "2026-12-11T15:30:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/054/kaisai/mext_00002.html": {
+  "source": "文部科学省",
+  "title": "コミュニティ・スクールの今後の在り方等に関する検討会（第3回）を 開催します",
+  "link": "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/054/kaisai/mext_00002.html",
+  "published": "2026-12-11T14:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu2/114/1422099_00004.htm": {
+  "source": "文部科学省",
+  "title": "第11期地球観測推進部会（第3回）　議事録",
+  "link": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu2/114/1422099_00004.htm",
+  "published": "2026-12-11T14:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mext.go.jp/b_menu/houdou/mext_01711.html": {
+  "source": "文部科学省",
+  "title": "令和８年度「いーたいけんアワード（青少年の体験活動推進企業表彰）」一次審査結果及び最終プレゼンテーション審査・表彰式についてお知らせします",
+  "link": "https://www.mext.go.jp/b_menu/houdou/mext_01711.html",
+  "published": "2026-12-11T14:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mext.go.jp/b_menu/shingi/chousa/shinkou/076/gijiroku/mext_00006.html": {
+  "source": "文部科学省",
+  "title": "次世代HPCI環境検討ワーキンググループ（第8回）議事要旨",
+  "link": "https://www.mext.go.jp/b_menu/shingi/chousa/shinkou/076/gijiroku/mext_00006.html",
+  "published": "2026-12-11T10:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu28/002/kaisai/mext_0005_00002.html": {
+  "source": "文部科学省",
+  "title": "先端研究開発基盤強化委員会（第7回）の開催について",
+  "link": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu28/002/kaisai/mext_0005_00002.html",
+  "published": "2026-12-10T18:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mext.go.jp/a_menu/kaihatu/jishin/mext_00312.html": {
+  "source": "文部科学省",
+  "title": "【地震本部講演会 in 大阪】足元の地震を知る～活断層研究と防災への備え～を開催します！（令和9年2月1日）",
+  "link": "https://www.mext.go.jp/a_menu/kaihatu/jishin/mext_00312.html",
+  "published": "2026-12-10T14:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mext.go.jp/a_menu/nihongo_kyoiku/1246441_00009.html": {
+  "source": "文部科学省",
+  "title": "認定日本語教育機関の認定申請等の手引きを更新しました",
+  "link": "https://www.mext.go.jp/a_menu/nihongo_kyoiku/1246441_00009.html",
+  "published": "2026-12-10T14:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mext.go.jp/a_menu/shinkou/nankyoku/detail/1422598_00026.htm": {
+  "source": "文部科学省",
+  "title": "第4回輸送体制の変更を踏まえた今後の南極地域観測事業に関する特別委員会の会議資料を掲載しました",
+  "link": "https://www.mext.go.jp/a_menu/shinkou/nankyoku/detail/1422598_00026.htm",
+  "published": "2026-12-10T13:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mext.go.jp/a_menu/kaihatu/jishin/mext_00315.html": {
+  "source": "文部科学省",
+  "title": "2026年11月の地震活動の評価を公表しました（地震調査研究推進本部地震調査委員会）",
+  "link": "https://www.mext.go.jp/a_menu/kaihatu/jishin/mext_00315.html",
+  "published": "2026-12-10T11:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mext.go.jp/b_menu/shingi/chousa/shotou/205/giji_list/mext_00011.html": {
+  "source": "文部科学省",
+  "title": "「学校給食衛生管理基準」の在り方に関する有識者会議(第7回)配布資料",
+  "link": "https://www.mext.go.jp/b_menu/shingi/chousa/shotou/205/giji_list/mext_00011.html",
+  "published": "2026-12-10T10:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu1/028/giji_list/mext_00038.html": {
+  "source": "文部科学省",
+  "title": "生命科学・医学系研究等における個人情報の取扱い等に関する合同会議第2タスクフォース（第1回） 配付資料を掲載しました",
+  "link": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu1/028/giji_list/mext_00038.html",
+  "published": "2026-12-09T15:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mext.go.jp/b_menu/saiyou/sougoujimu/setumei/1421199_00009.htm": {
+  "source": "文部科学省",
+  "title": "業務説明会・職員訪問",
+  "link": "https://www.mext.go.jp/b_menu/saiyou/sougoujimu/setumei/1421199_00009.htm",
+  "published": "2026-12-09T15:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu6/kaisai/1416111_00071.htm": {
+  "source": "文部科学省",
+  "title": "地震火山観測研究計画部会（第69回）の開催について",
+  "link": "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu6/kaisai/1416111_00071.htm",
+  "published": "2026-12-09T14:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.mext.go.jp/b_menu/shingi/chousa/shotou/211/siryo/mext_00006.html": {
+  "source": "文部科学省",
+  "title": "通信教育の適正な実施・運営の確保のための基本的な指針等に関する検討会議(第4回)の配付資料を追加掲載しました",
+  "link": "https://www.mext.go.jp/b_menu/shingi/chousa/shotou/211/siryo/mext_00006.html",
+  "published": "2026-12-09T13:00:00+09:00",
+  "first_seen": "2026-12-12T19:23:13+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:13+09:00"
+ },
+ "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T100.html": {
+  "source": "外務省(海外安全情報)",
+  "title": "ラオスの危険情報【危険レベル継続】（内容の更新）",
+  "link": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T100.html",
+  "published": "2026-12-08T10:18:52+09:00",
+  "first_seen": "2026-12-12T19:23:14+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:14+09:00"
+ },
+ "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C055.html": {
+  "source": "外務省(海外安全情報)",
+  "title": "イランからバーレーンやクウェートへの攻撃に関する注意喚起（12月5日）",
+  "link": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C055.html",
+  "published": "2026-12-05T19:37:20+09:00",
+  "first_seen": "2026-12-12T19:23:14+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:14+09:00"
+ },
+ "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C054.html": {
+  "source": "外務省(海外安全情報)",
+  "title": "年末年始を利用して海外に渡航される方への注意喚起",
+  "link": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C054.html",
+  "published": "2026-12-01T16:57:58+09:00",
+  "first_seen": "2026-12-12T19:23:14+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:14+09:00"
+ },
+ "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T099.html": {
+  "source": "外務省(海外安全情報)",
+  "title": "インドの危険情報【一部地域の危険レベル引下げ】",
+  "link": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T099.html",
+  "published": "2026-11-16T17:00:39+09:00",
+  "first_seen": "2026-12-12T19:23:14+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:14+09:00"
+ },
+ "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C053.html": {
+  "source": "外務省(海外安全情報)",
+  "title": "欧米等でのテロ等に関する注意喚起",
+  "link": "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C053.html",
+  "published": "2026-11-16T16:53:24+09:00",
+  "first_seen": "2026-12-12T19:23:14+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:14+09:00"
+ },
+ "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T098.html": {
+  "source": "外務省(海外安全情報)",
+  "title": "アフガニスタンの危険情報【危険レベル継続】（内容の更新）",
+  "link": "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T098.html",
+  "published": "2026-11-11T18:20:29+09:00",
+  "first_seen": "2026-12-12T19:23:14+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-12T19:23:14+09:00"
  }
 }
