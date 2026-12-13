@@ -21,27 +21,27 @@
  {
   "name": "内閣官房",
   "url": "",
-  "note": "未確認"
+  "note": "2026-12-13調査: 首相官邸のRSSは見つからず(SNS一覧のみ確認)。官邸サイトのコピーライトポリシーは公共データ利用規約(PDL1.0)"
  },
  {
   "name": "宮内庁",
   "url": "",
-  "note": "未確認"
+  "note": "2026-12-13調査: RSSは見つからず"
  },
  {
   "name": "公正取引委員会",
   "url": "",
-  "note": "未確認"
+  "note": "2026-12-13調査: RSSは見つからず。報道発表資料は年別一覧 https://www.jftc.go.jp/houdou/pressrelease/ 。HTML取得の候補(ページ構成は未確認)"
  },
  {
   "name": "警察庁",
   "url": "",
-  "note": "未確認"
+  "note": "2026-12-13調査: RSSは見つからず。新着情報一覧 https://www.npa.go.jp/newlyarrived/ がHTML取得の候補(こちらから構成を確認できず)"
  },
  {
   "name": "個人情報保護委員会",
   "url": "",
-  "note": "未確認"
+  "note": "2026-12-13調査: RSSは見つからず。報道発表資料 https://www.ppc.go.jp/news/press/ がHTML取得の候補(構成未確認)"
  },
  {
   "name": "金融庁",
@@ -50,18 +50,19 @@
  },
  {
   "name": "消費者庁",
-  "url": "",
-  "note": "未確認"
+  "url": "https://www.caa.go.jp/news.rss",
+  "disabled": true,
+  "note": "公式RSS案内(https://www.caa.go.jp/rss/)に「営利・非営利を問わず、その情報に基づいたウェブサイト・メールマガジンの作成、情報の再配布などは固くお断り」と明記。厚労省と同じ扱いで公開サイトには入れない"
  },
  {
   "name": "デジタル庁",
-  "url": "",
-  "note": "未確認"
+  "url": "https://www.digital.go.jp/rss/news.xml",
+  "note": "公式RSS(2024-06-19開始、新着・更新)。2026-12-12時点で30件・正常な形式を確認。RSS案内ページの利用条件は未確認"
  },
  {
   "name": "復興庁",
   "url": "",
-  "note": "未確認"
+  "note": "2026-12-13調査: RSSは見つからず。新着情報 https://www.reconstruction.go.jp/topics/whats-new/ がHTML取得の候補(構成未確認)"
  },
  {
   "name": "総務省",
@@ -70,18 +71,23 @@
  },
  {
   "name": "法務省",
-  "url": "",
-  "note": "未確認"
+  "url": "https://www.moj.go.jp/news.xml",
+  "note": "公式RSS案内 https://www.moj.go.jp/content/rss.html に「新着・更新情報RSS」あり(再配布禁止の記載なし)。URL自体は第三者の情報。こちらからは取得確認できず、他サイトで403の記録あり。Actionsで要確認。他に info.xml(お知らせ)・test.xml(試験関係)がある模様"
  },
  {
   "name": "外務省",
-  "url": "",
-  "note": "本体のRSSは未確認(メール配信のみ確認)。海外安全情報のみRSSあり(別エントリ)"
+  "type": "html",
+  "url": "https://www.mofa.go.jp/mofaj/press/release/index.html",
+  "link_pattern": "^https://www\\.mofa\\.go\\.jp/mofaj/press/release/press\\w+\\.html$",
+  "note": "本体のRSSなし。報道発表一覧ページをHTML取得。日付見出しは「12月11日付」形式(年なし→今年とみなす)。/mofaj/a_o/ 等の別パスに置かれた一部の発表は拾えない。利用規約: 出典明記で利用可・リンク自由(https://www.mofa.go.jp/mofaj/annai/legalmatters/)"
  },
  {
   "name": "財務省",
   "url": "https://www.mof.go.jp/news.rss",
-  "note": "公式ページ確認: 英語版RSS案内は news.rss。日本語版URLは第三者(Inoreader)の情報。実行して動作確認すること"
+  "fallback": [
+   "https://www.mof.go.jp/about_mof/rss/rdf/news.rdf"
+  ],
+  "note": "公式ページ確認: 英語版RSS案内は news.rss。日本語版URLは第三者(Inoreader)の情報。予備URLも第三者情報。サイトはPDL1.0"
  },
  {
   "name": "文部科学省",
@@ -90,8 +96,11 @@
  },
  {
   "name": "農林水産省",
-  "url": "",
-  "note": "RSSは今回の検索では未確認(メール配信のみ確認)。報道発表一覧 https://www.maff.go.jp/j/press/index.html をページ取得する方式が候補"
+  "url": "https://www.maff.go.jp/j/press/rss.xml",
+  "fallback": [
+   "https://www.maff.go.jp/rss.xml"
+  ],
+  "note": "2026-12-13調査: トップページの「報道発表」欄にRSSリンクあり(https://www.maff.go.jp/rss.xml)。/j/press/rss.xml は2026-12-12時点で報道発表資料38件の正常なRSSを確認。RSS固有の利用条件は未確認"
  },
  {
   "name": "経済産業省",
@@ -103,23 +112,25 @@
  },
  {
   "name": "環境省",
-  "url": "",
-  "note": "RSSは今回の検索では未確認(メール配信のみ確認、しかもメンテ中表示)。報道発表一覧ページの取得が候補"
+  "type": "html",
+  "url": "https://www.env.go.jp/press/",
+  "link_pattern": "^https://www\\.env\\.go\\.jp/press/(press_\\d+|\\d+_\\d+)\\.html$",
+  "note": "RSSなし。報道発表一覧ページをHTML取得。日付見出しは「2026年12月11日発表」形式。利用規約: PDL1.0、出典明記、リンク原則自由(https://www.env.go.jp/mail.html)"
  },
  {
   "name": "防衛省",
-  "url": "",
-  "note": "未確認。注意: 防衛省関連の国際平和協力センターのRSSは「HP作成・再配布お断り」と明記。他の防衛省RSSも条件を要確認"
+  "url": "https://www.mod.go.jp/j/rss/news.xml",
+  "note": "公式RSS案内 https://www.mod.go.jp/j/rss/index.html の「お知らせ(報道資料)」。案内ページに再配布禁止の記載なし(国際平和協力センターのRSSとは別)。リンクが相対パスのためbuild.pyで絶対URLに変換。他に更新情報 https://www.mod.go.jp/j/rss/update.xml もある"
  },
  {
   "name": "人事院",
   "url": "",
-  "note": "未確認"
+  "note": "2026-12-13調査: RSSは見つからず。新着情報一覧 https://www.jinji.go.jp/ichiran/ichiran_shinchaku.html がHTML取得の候補(構成未確認)"
  },
  {
   "name": "会計検査院",
   "url": "",
-  "note": "未確認"
+  "note": "2026-12-13調査: RSSは見つからず"
  },
  {
   "name": "外務省(海外安全情報)",
