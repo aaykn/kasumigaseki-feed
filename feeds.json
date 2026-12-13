@@ -11,6 +11,7 @@
   "name": "厚生労働省",
   "url": "https://www.mhlw.go.jp/stf/news.rdf",
   "disabled": true,
+  "notice": "厚生労働省の新着情報は掲載していません。厚生労働省のRSS案内ページ(https://www.mhlw.go.jp/rss)に「営利・非営利を問わず、その情報に基づいたホームページ・メールマガジンの作成、情報の再配布は固くお断りします」と記載されているためです。厚生労働省の最新情報は公式サイト https://www.mhlw.go.jp/ でご確認ください。",
   "note": "公式RSSページが「RSSに基づくHP作成・再配布は固くお断り」と明記。公開サイトには入れない"
  },
  {
@@ -52,6 +53,7 @@
   "name": "消費者庁",
   "url": "https://www.caa.go.jp/news.rss",
   "disabled": true,
+  "notice": "消費者庁の新着情報は掲載していません。消費者庁のRSS案内ページ(https://www.caa.go.jp/rss/)に「営利・非営利を問わず、その情報に基づいたウェブサイト・メールマガジンの作成、情報の再配布などは固くお断りいたします」と記載されているためです。消費者庁の最新情報は公式サイト https://www.caa.go.jp/ でご確認ください。",
   "note": "公式RSS案内(https://www.caa.go.jp/rss/)に「営利・非営利を問わず、その情報に基づいたウェブサイト・メールマガジンの作成、情報の再配布などは固くお断り」と明記。厚労省と同じ扱いで公開サイトには入れない"
  },
  {
@@ -79,7 +81,9 @@
   "type": "html",
   "url": "https://www.mofa.go.jp/mofaj/press/release/index.html",
   "link_pattern": "^https://www\\.mofa\\.go\\.jp/mofaj/press/release/press\\w+\\.html$",
-  "note": "本体のRSSなし。報道発表一覧ページをHTML取得。日付見出しは「12月11日付」形式(年なし→今年とみなす)。/mofaj/a_o/ 等の別パスに置かれた一部の発表は拾えない。利用規約: 出典明記で利用可・リンク自由(https://www.mofa.go.jp/mofaj/annai/legalmatters/)"
+  "disabled": true,
+  "notice": "外務省の報道発表は現在取得していません。外務省のウェブサイトは配信サービス「Akamai」を通じて公開されており、このサイトの自動取得はその入口でアクセスを拒否されるためです(HTTP 403 Access Denied、2026年12月13日確認)。外務省側の設定による拒否のため、すり抜けて取得することはしません。外務省の報道発表は公式サイトの一覧 https://www.mofa.go.jp/mofaj/press/release/index.html でご確認ください。なお、海外安全情報は外務省の公式RSSから取得しています。",
+  "note": "2026-12-13: GitHub Actionsから取得するとAkamaiでHTTP 403(Access Denied)。データセンターからのアクセスを拒否している可能性が高い。すり抜けはしない方針で停止中。noticeの文言はページに表示される。 / 以前のメモ: 本体のRSSなし。報道発表一覧ページをHTML取得。日付見出しは「12月11日付」形式(年なし→今年とみなす)。/mofaj/a_o/ 等の別パスに置かれた一部の発表は拾えない。利用規約: 出典明記で利用可・リンク自由(https://www.mofa.go.jp/mofaj/annai/legalmatters/)"
  },
  {
   "name": "財務省",
