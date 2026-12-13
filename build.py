@@ -34,6 +34,23 @@ ROOT = Path(__file__).parent
 FEEDS = ROOT / "feeds.json"
 DATA = ROOT / "data" / "items.json"
 OUT = ROOT / "docs" / "index.html"
+INVEST = ROOT / "invest_keywords.json"   # 「投資」の印を付けるキーワード
+NOTES = ROOT / "notes.json"              # 発表ごとの分析メモ(リンクURL → メモ)
+CONFIG_ERRORS = []                       # 設定ファイルの読み込みエラー(ページの「取得失敗」欄に出す)
+
+
+def read_config(path):
+    """設定用JSONを読む。書き間違いがあってもページ作成は止めず、エラーとして記録する。"""
+    if not path.exists():
+        return {}
+    try:
+        data = json.loads(path.read_text(encoding="utf-8"))
+        if not isinstance(data, dict):
+            raise ValueError("全体が { } で囲まれていない")
+        return data
+    except (ValueError, json.JSONDecodeError) as ex:
+        CONFIG_ERRORS.append(f"{path.name} の書き方に誤りがあるため読み込めませんでした({ex})")
+        return {}
 UA = "Mozilla/5.0 (compatible; govfeed-aggregator/0.3; personal transparency project)"
 UA_TOKEN = "govfeed-aggregator"   # robots.txt の判定に使う名前
 HTML_MAX_ITEMS = 100              # HTML一覧ページ1つから取り込む上限
@@ -376,6 +393,40 @@ def linkify(text):
     return "".join(out)
 
 
+def load_invest_rules():
+    """invest_keywords.json を読み、(グループ名, 正規表現) のリストを返す。ファイルがなければ空。"""
+    rules = []
+    for group, words in read_config(INVEST).items():
+        if group.startswith("_") or not isinstance(words, list):
+            continue
+        pats = []
+        for w in words:
+            w = unicodedata.normalize("NFKC", str(w)).strip()
+            if not w:
+                continue
+            if re.fullmatch(r"[A-Za-z]+", w):
+                # 英字だけの言葉は単語として一致したときだけ(AI が MAIL に一致しないように)
+                pats.append(r"(?<![A-Za-z])" + re.escape(w) + r"(?![A-Za-z])")
+            else:
+                pats.append(re.escape(w))
+        if pats:
+            rules.append((group, re.compile("|".join(pats), re.I)))
+    return rules
+
+
+def invest_match(title, rules):
+    """タイトルに当てはまったグループ名のリスト。"""
+    t = unicodedata.normalize("NFKC", title)
+    return [g for g, rx in rules if rx.search(t)]
+
+
+def load_notes():
+    """notes.json を読み、{リンクURL: メモ} を返す。_ で始まるキーは無視。"""
+    data = read_config(NOTES)
+    return {k: str(v) for k, v in data.items()
+            if not k.startswith("_") and isinstance(v, str) and v.strip()}
+
+
 def fmt_stamp(stamp, date_only, this_year):
     """表示用の日時。今年なら「12/13 08:00」、去年以前は「2025/12/13 08:00」。"""
     y, md = stamp[:4], stamp[5:10].replace("-", "/")
@@ -390,6 +441,9 @@ def render(items, errors):
     new_since = now - timedelta(hours=NEW_HOURS)
     recent_from = (now - timedelta(days=2)).date().isoformat()  # 今日を含む直近3日
     cats = [c for c, _ in CATEGORIES] + [OTHER]
+    rules = load_invest_rules()
+    notes_map = load_notes()
+    errors = list(errors) + CONFIG_ERRORS
 
     trs, src_count, cat_count = [], {}, {}
     n_new, recent_srcs, n_recent = 0, set(), 0
@@ -414,10 +468,16 @@ def render(items, errors):
             recent_srcs.add(r["source"])
         badge = '<span class="new">NEW</span>' if is_new else ""
         flag = ' <span class="chg" title="公開後にタイトルが変更されています">改題</span>' if r.get("title_history") else ""
+        groups = invest_match(r["title"], rules)
+        inv = (f'<span class="inv" title="キーワードによる自動判定: {e("・".join(groups))}">投資</span>'
+               if groups else "")
+        memo = notes_map.get(r["link"])
+        memo_html = (f'<div class="memo"><b>当サイトによる分析メモ</b>（各府省の発表ではありません）<br>'
+                     f'{linkify(memo).replace(chr(10), "<br>")}</div>') if memo else ""
         trs.append(
             f'<tr data-s="{e(r["source"])}" data-c="{e(cat)}" data-d="{day}" data-n="{1 if is_new else 0}">'
             f'<td class="d">{when}</td><td class="s">{e(r["source"])}</td>'
-            f'<td>{badge}<a href="{e(r["link"])}" rel="noopener">{e(r["title"])}</a>{flag}</td>'
+            f'<td>{badge}{inv}<a href="{e(r["link"])}" rel="noopener">{e(r["title"])}</a>{flag}{memo_html}</td>'
             f'<td><span class="tag">{e(cat)}</span></td></tr>'
         )
 
@@ -448,8 +508,8 @@ def render(items, errors):
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>各府省 新着発表まとめ</title>
 <style>
-:root{{--bg:#fff;--side:#fafafa;--fg:#111;--mut:#888;--line:#e5e5e5;--line2:#f0f0f0;--hov:#eee;--tag:#f2f2f2;--sel:#222;--selfg:#fff;--new:#e0453a;--fut:#a06a00;--bad:#c33}}
-@media(prefers-color-scheme:dark){{:root{{--bg:#181818;--side:#1f1f1f;--fg:#e8e8e8;--mut:#999;--line:#333;--line2:#2a2a2a;--hov:#2c2c2c;--tag:#2a2a2a;--sel:#e8e8e8;--selfg:#181818;--new:#ff6b5b;--fut:#e0a030;--bad:#ff6b5b}}}}
+:root{{--bg:#fff;--side:#fafafa;--fg:#111;--mut:#888;--line:#e5e5e5;--line2:#f0f0f0;--hov:#eee;--tag:#f2f2f2;--sel:#222;--selfg:#fff;--new:#e0453a;--fut:#a06a00;--bad:#c33;--inv:#1d6b4f}}
+@media(prefers-color-scheme:dark){{:root{{--bg:#181818;--side:#1f1f1f;--fg:#e8e8e8;--mut:#999;--line:#333;--line2:#2a2a2a;--hov:#2c2c2c;--tag:#2a2a2a;--sel:#e8e8e8;--selfg:#181818;--new:#ff6b5b;--fut:#e0a030;--bad:#ff6b5b;--inv:#5fc79d}}}}
 *{{box-sizing:border-box}}
 body{{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 -apple-system,"Hiragino Sans","Noto Sans JP",system-ui,sans-serif}}
 .lay{{display:grid;grid-template-columns:230px 1fr;max-width:1180px;margin:0 auto;min-height:100vh}}
@@ -479,6 +539,9 @@ td.s{{white-space:nowrap;font-size:12px}}
 td a{{color:inherit;text-decoration:none}} td a:hover{{text-decoration:underline}}
 .tag{{font-size:11px;color:var(--mut);background:var(--tag);border-radius:4px;padding:0 5px;white-space:nowrap}}
 .new{{font-size:10px;font-weight:700;color:#fff;background:var(--new);border-radius:3px;padding:0 4px;margin-right:4px}}
+.inv{{font-size:10px;font-weight:700;color:var(--inv);border:1px solid var(--inv);border-radius:3px;padding:0 4px;margin-right:4px;cursor:help}}
+.memo{{margin-top:6px;padding:6px 10px;border-left:3px solid var(--inv);background:var(--tag);font-size:13px;border-radius:0 6px 6px 0}}
+.memo b{{font-size:11px;color:var(--inv)}}
 .chg{{font-size:10px;color:var(--fut);border:1px solid var(--fut);border-radius:3px;padding:0 3px}}
 .fut{{display:block;font-size:11px;color:var(--fut)}}
 .notes{{font-size:12px;color:var(--mut);margin-top:12px}}
@@ -519,7 +582,9 @@ td a{{color:inherit;text-decoration:none}} td a:hover{{text-decoration:underline
 <div class="notes" id="notes">{notes}
 <p>各府省が公式に配信しているRSSと、報道発表一覧ページから自動収集しています。内容の正確性は必ずリンク先の一次情報で確認してください。
 分類はタイトルからの自動判定で、目安です。「NEW」は直近{NEW_HOURS}時間以内に初めて取得したものです。
-配信元の日付が未来(会議の開催日など)のものは取得日時で並べ、「記載」として配信元の日付を併記しています。</p>
+配信元の日付が未来(会議の開催日など)のものは取得日時で並べ、「記載」として配信元の日付を併記しています。
+「投資」の印は、タイトルに含まれるキーワード(金利・為替・物価・景気／規制・処分・制度変更／補助金・予算・公共投資／食品・農産物・貿易・物流)による自動判定で、目安です。
+「当サイトによる分析メモ」は当サイト運営者の個人的な見解で、各府省の発表ではなく、投資の勧誘や助言を目的としたものではありません。</p>
 </div>
 </main>
 </div>
