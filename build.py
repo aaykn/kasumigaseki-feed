@@ -91,10 +91,10 @@ def http_error_detail(e):
         body = e.read()[:3000].decode("utf-8", "replace")
         m = re.search(r"<title[^>]*>(.*?)</title>", body, re.I | re.S)
         text = re.sub(r"<[^>]+>", " ", re.sub(r"(?is)<(script|style).*?</\1>", " ", body))
-        text = re.sub(r"\s+", " ", text).strip()
+        text = re.sub(r"\s+", " ", html.unescape(text)).strip()
         title = re.sub(r"\s+", " ", m.group(1)).strip() if m else ""
         if title:
-            parts.append("タイトル: " + title[:80])
+            parts.append("タイトル: " + html.unescape(title)[:80])
         if text:
             parts.append(f"本文: {text[:120]}")
     except Exception:
@@ -358,86 +358,183 @@ def is_future(r, now):
     return bool(pub) and datetime.fromisoformat(pub) > now
 
 
+def load_notices():
+    """feeds.json の "notice"(取得できない理由などのお知らせ)を (府省名, 文) で返す。"""
+    feeds = json.loads(FEEDS.read_text(encoding="utf-8"))
+    return [(f["name"], f["notice"]) for f in feeds if f.get("notice")]
+
+
+def linkify(text):
+    """文中のURLをリンクにする(文はHTMLエスケープ済みで返す)。"""
+    out, pos = [], 0
+    for m in re.finditer(r"https?://[\w\-./?=&%#~:]+", text):
+        out.append(html.escape(text[pos:m.start()]))
+        u = html.escape(m.group(0))
+        out.append(f'<a href="{u}" rel="noopener">{u}</a>')
+        pos = m.end()
+    out.append(html.escape(text[pos:]))
+    return "".join(out)
+
+
+def fmt_stamp(stamp, date_only, this_year):
+    """表示用の日時。今年なら「12/13 08:00」、去年以前は「2025/12/13 08:00」。"""
+    y, md = stamp[:4], stamp[5:10].replace("-", "/")
+    d = md if y == str(this_year) else f"{y}/{md}"
+    return d if date_only else f"{d} {stamp[11:16]}"
+
+
 def render(items, errors):
     now = now_jst()
-    rows = sorted(items.values(), key=lambda x: sort_stamp(x, now), reverse=True)
-    sources = sorted({r["source"] for r in rows})
-    opts = "".join(f'<option value="{html.escape(s)}">{html.escape(s)}</option>' for s in sources)
+    e = html.escape
+    rows = sorted(items.values(), key=lambda x: sort_stamp(x, now), reverse=True)[:3000]
+    new_since = now - timedelta(hours=NEW_HOURS)
+    recent_from = (now - timedelta(days=2)).date().isoformat()  # 今日を含む直近3日
     cats = [c for c, _ in CATEGORIES] + [OTHER]
-    copts = "".join(f'<option value="{html.escape(c)}">{html.escape(c)}</option>' for c in cats)
-    new_since = now_jst() - timedelta(hours=NEW_HOURS)
-    trs = []
-    for r in rows[:3000]:
+
+    trs, src_count, cat_count = [], {}, {}
+    n_new, recent_srcs, n_recent = 0, set(), 0
+    for r in rows:
         if is_future(r, now):
-            # 取得日時を表示し、配信元の(未来の)日付は補足として出す
+            # 取得日時で並べ、配信元の(未来の)日付は補足として出す
             stamp = r["first_seen"]
-            day = stamp[:10]
             pub = r["published"]
-            pub_txt = pub[:10] if r.get("date_only") else pub[:16].replace("T", " ")
-            when = (stamp[:16].replace("T", " ")
-                    + f'<br><span class="fut">記載日 {pub_txt}</span>')
+            when = (fmt_stamp(stamp, False, now.year)
+                    + f'<span class="fut">記載 {fmt_stamp(pub, r.get("date_only"), now.year)}</span>')
         else:
             stamp = r.get("published") or r["first_seen"]
-            day = stamp[:10]
-            when = day if r.get("date_only") else stamp[:16].replace("T", " ")
+            when = fmt_stamp(stamp, r.get("date_only"), now.year)
+        day = stamp[:10]
         cat = classify(r["title"])
         is_new = datetime.fromisoformat(r["first_seen"]) >= new_since
-        badge = '<span class="new">NEW</span> ' if is_new else ""
-        flag = " ⚠改題" if r.get("title_history") else ""
+        src_count[r["source"]] = src_count.get(r["source"], 0) + 1
+        cat_count[cat] = cat_count.get(cat, 0) + 1
+        n_new += is_new
+        if day >= recent_from:
+            n_recent += 1
+            recent_srcs.add(r["source"])
+        badge = '<span class="new">NEW</span>' if is_new else ""
+        flag = ' <span class="chg" title="公開後にタイトルが変更されています">改題</span>' if r.get("title_history") else ""
         trs.append(
-            f'<tr data-s="{html.escape(r["source"])}" data-c="{html.escape(cat)}" '
-            f'data-d="{day}" data-n="{1 if is_new else 0}">'
-            f"<td>{when}</td><td>{html.escape(r['source'])}</td>"
-            f'<td>{badge}<a href="{html.escape(r["link"])}" rel="noopener">{html.escape(r["title"])}</a>{flag}'
-            f' <span class="cat">{html.escape(cat)}</span></td></tr>'
+            f'<tr data-s="{e(r["source"])}" data-c="{e(cat)}" data-d="{day}" data-n="{1 if is_new else 0}">'
+            f'<td class="d">{when}</td><td class="s">{e(r["source"])}</td>'
+            f'<td>{badge}<a href="{e(r["link"])}" rel="noopener">{e(r["title"])}</a>{flag}</td>'
+            f'<td><span class="tag">{e(cat)}</span></td></tr>'
         )
-    err = ""
+
+    # 左の一覧(件数の多い順)
+    src_items = "".join(
+        f'<button class="ms" data-k="s" data-v="{e(s_)}">{e(s_)}<span class="n">{n}</span></button>'
+        for s_, n in sorted(src_count.items(), key=lambda x: (-x[1], x[0])))
+    cat_items = "".join(
+        f'<button class="ms" data-k="c" data-v="{e(c)}">{e(c)}<span class="n">{cat_count.get(c, 0)}</span></button>'
+        for c in cats)
+    ns = load_notices()
+    off_items = "".join(
+        f'<div class="ms off" title="{e(t)}">{e(name)}<span class="n">—</span></div>' for name, t in ns)
+    off_block = (f'<div class="lbl">掲載していない府省</div><div class="list">{off_items}</div>'
+                 '') if ns else ""
+
+    notes = ""
     if errors:
-        err = "<p class=err>取得失敗: " + html.escape(" / ".join(errors)) + "</p>"
+        notes += ('<details class="errs" open><summary>今回の取得失敗（' + str(len(errors)) + '件）</summary><ul>'
+                  + "".join(f"<li>{e(x)}</li>" for x in errors) + "</ul></details>")
+    if ns:
+        notes += ('<details><summary>掲載していない府省の理由（' + str(len(ns)) + '件）</summary><ul>'
+                  + "".join(f"<li>{linkify(t)}</li>" for _, t in ns) + "</ul></details>")
+    err_cls = " bad" if errors else ""
+
     page = f"""<!doctype html>
 <html lang="ja"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>各府省 新着発表まとめ</title>
 <style>
-:root{{--bg:#fff;--fg:#222;--line:#ddd;--mut:#666;--tag:#eef1f5;--new:#c0392b}}
-@media(prefers-color-scheme:dark){{:root{{--bg:#181818;--fg:#e8e8e8;--line:#333;--mut:#999;--tag:#2a2d33;--new:#ff6b5b}}}}
-body{{background:var(--bg);color:var(--fg);font:15px/1.6 system-ui,sans-serif;margin:0 auto;max-width:960px;padding:16px}}
-table{{border-collapse:collapse;width:100%}}
-td{{border-bottom:1px solid var(--line);padding:6px 8px;vertical-align:top}}
-td:nth-child(1),td:nth-child(2){{white-space:nowrap;color:var(--mut);font-size:13px}}
-a{{color:inherit}} input,select{{font:inherit;padding:4px;margin:0 6px 8px 0}}
-label{{margin-right:10px;white-space:nowrap}}
-.err{{color:#c33}} .meta{{color:var(--mut);font-size:13px}}
-.cat{{background:var(--tag);color:var(--mut);font-size:11px;padding:1px 6px;border-radius:8px;white-space:nowrap}}
-.new{{color:var(--new);font-size:11px;font-weight:700;border:1px solid var(--new);border-radius:4px;padding:0 4px}}
-#cnt{{color:var(--mut);font-size:13px}}
-.fut{{font-size:11px}}
+:root{{--bg:#fff;--side:#fafafa;--fg:#111;--mut:#888;--line:#e5e5e5;--line2:#f0f0f0;--hov:#eee;--tag:#f2f2f2;--sel:#222;--selfg:#fff;--new:#e0453a;--fut:#a06a00;--bad:#c33}}
+@media(prefers-color-scheme:dark){{:root{{--bg:#181818;--side:#1f1f1f;--fg:#e8e8e8;--mut:#999;--line:#333;--line2:#2a2a2a;--hov:#2c2c2c;--tag:#2a2a2a;--sel:#e8e8e8;--selfg:#181818;--new:#ff6b5b;--fut:#e0a030;--bad:#ff6b5b}}}}
+*{{box-sizing:border-box}}
+body{{margin:0;background:var(--bg);color:var(--fg);font:15px/1.6 -apple-system,"Hiragino Sans","Noto Sans JP",system-ui,sans-serif}}
+.lay{{display:grid;grid-template-columns:230px 1fr;max-width:1180px;margin:0 auto;min-height:100vh}}
+aside{{border-right:1px solid var(--line);padding:18px 14px;background:var(--side)}}
+aside h1{{font-size:16px;margin:0 0 2px}}
+.upd{{font-size:11px;color:var(--mut);margin-bottom:14px}}
+.lbl{{font-size:11px;color:var(--mut);font-weight:700;letter-spacing:.05em;margin:16px 0 4px}}
+.ms{{display:flex;justify-content:space-between;width:100%;font:inherit;font-size:13px;text-align:left;color:inherit;background:none;border:0;padding:4px 8px;border-radius:6px;cursor:pointer}}
+.ms:hover{{background:var(--hov)}} .ms.on{{background:var(--sel);color:var(--selfg)}}
+.ms .n{{color:var(--mut);font-variant-numeric:tabular-nums;margin-left:8px}} .ms.on .n{{color:inherit;opacity:.7}}
+.ms.off{{color:var(--mut);opacity:.7;cursor:help}}
+main{{padding:18px 22px 60px;min-width:0}}
+.kpi{{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:14px}}
+.k{{border:1px solid var(--line);border-radius:10px;padding:10px 12px}}
+.k b{{display:block;font-size:22px;font-variant-numeric:tabular-nums}}
+.k span{{font-size:12px;color:var(--mut)}} .k.bad b{{color:var(--bad)}}
+a.k{{color:inherit;text-decoration:none}}
+.bar{{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:8px;font-size:14px}}
+.bar input{{font:inherit;font-size:14px;padding:6px 8px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:inherit}}
+.bar input[type=search]{{flex:1;min-width:180px}}
+#cnt{{font-size:12px;color:var(--mut)}}
+table{{width:100%;border-collapse:collapse;font-size:14px}}
+th{{text-align:left;font-size:12px;color:var(--mut);font-weight:600;border-bottom:1px solid var(--line);padding:6px 8px;position:sticky;top:0;background:var(--bg)}}
+td{{border-bottom:1px solid var(--line2);padding:7px 8px;vertical-align:top}}
+td.d{{white-space:nowrap;color:var(--mut);font-size:12px;font-variant-numeric:tabular-nums}}
+td.s{{white-space:nowrap;font-size:12px}}
+td a{{color:inherit;text-decoration:none}} td a:hover{{text-decoration:underline}}
+.tag{{font-size:11px;color:var(--mut);background:var(--tag);border-radius:4px;padding:0 5px;white-space:nowrap}}
+.new{{font-size:10px;font-weight:700;color:#fff;background:var(--new);border-radius:3px;padding:0 4px;margin-right:4px}}
+.chg{{font-size:10px;color:var(--fut);border:1px solid var(--fut);border-radius:3px;padding:0 3px}}
+.fut{{display:block;font-size:11px;color:var(--fut)}}
+.notes{{font-size:12px;color:var(--mut);margin-top:12px}}
+.notes details{{margin-bottom:6px}} .notes summary{{cursor:pointer}}
+.notes ul{{margin:4px 0;padding-left:20px}} .notes a{{color:inherit;word-break:break-all}}
+.errs{{color:var(--bad)}}
+@media(max-width:760px){{
+.lay{{grid-template-columns:1fr}} aside{{border-right:0;border-bottom:1px solid var(--line)}}
+.list{{display:flex;flex-wrap:wrap;gap:4px}} .ms{{width:auto;border:1px solid var(--line)}}
+.kpi{{grid-template-columns:repeat(2,1fr)}} th:nth-child(4),td:nth-child(4){{display:none}}
+}}
 </style></head><body>
+<div class="lay">
+<aside>
 <h1>各府省 新着発表まとめ</h1>
-<p class="meta">各府省が公式に配信しているRSSと、報道発表一覧ページから自動収集。最終更新: {now_iso()} / 収録 {len(rows)} 件。
-内容の正確性は必ずリンク先の一次情報で確認してください。分類はタイトルからの自動判定で、目安です。
-「NEW」は直近{NEW_HOURS}時間以内に初めて取得したものです。
-配信元の日付が未来(会議の開催日など)のものは取得日時で並べ、「記載日」として配信元の日付を併記しています。</p>
-{err}
-<div>
-<input id="q" placeholder="キーワード">
-<select id="s"><option value="">全府省</option>{opts}</select>
-<select id="c"><option value="">全分類</option>{copts}</select>
+<div class="upd">最終更新 {fmt_stamp(now_iso(), False, 0)} ／ 収録 {len(rows)}件</div>
+<div class="lbl">府省</div>
+<div class="list"><button class="ms on" data-k="s" data-v="">すべて<span class="n">{len(rows)}</span></button>{src_items}</div>
+{off_block}
+<div class="lbl">分類</div>
+<div class="list"><button class="ms on" data-k="c" data-v="">すべて<span class="n">{len(rows)}</span></button>{cat_items}</div>
+</aside>
+<main>
+<div class="kpi">
+<div class="k"><b>{n_new}</b><span>直近{NEW_HOURS}時間の新着</span></div>
+<div class="k"><b>{n_recent}</b><span>直近3日の発表</span></div>
+<div class="k"><b>{len(recent_srcs)}</b><span>直近3日に発表した府省</span></div>
+<a class="k{err_cls}" href="#notes"><b>{len(errors)}</b><span>今回の取得失敗</span></a>
 </div>
-<div>
-<label>期間 <input type="date" id="d1"> 〜 <input type="date" id="d2"></label>
-<label><input type="checkbox" id="n"> NEWのみ</label>
+<div class="bar">
+<input type="search" id="q" placeholder="キーワード">
+<input type="date" id="d1" aria-label="開始日"> 〜 <input type="date" id="d2" aria-label="終了日">
+<label><input type="checkbox" id="n"> 新着のみ</label>
 <span id="cnt"></span>
 </div>
-<table id="t">{''.join(trs)}</table>
+<table><thead><tr><th>日時</th><th>府省</th><th>件名</th><th>分類</th></tr></thead>
+<tbody id="t">{''.join(trs)}</tbody></table>
+<div class="notes" id="notes">{notes}
+<p>各府省が公式に配信しているRSSと、報道発表一覧ページから自動収集しています。内容の正確性は必ずリンク先の一次情報で確認してください。
+分類はタイトルからの自動判定で、目安です。「NEW」は直近{NEW_HOURS}時間以内に初めて取得したものです。
+配信元の日付が未来(会議の開催日など)のものは取得日時で並べ、「記載」として配信元の日付を併記しています。</p>
+</div>
+</main>
+</div>
 <script>
 const $=id=>document.getElementById(id);
-const q=$('q'),s=$('s'),c=$('c'),d1=$('d1'),d2=$('d2'),n=$('n'),cnt=$('cnt');
+const q=$('q'),d1=$('d1'),d2=$('d2'),n=$('n'),cnt=$('cnt');
 const rows=[...document.querySelectorAll('#t tr')];
-function f(){{const k=q.value.toLowerCase(),v=s.value,cv=c.value,a=d1.value,b=d2.value,nn=n.checked;let shown=0;
-rows.forEach(r=>{{const ds=r.dataset;const ok=(!v||ds.s===v)&&(!cv||ds.c===cv)&&(!a||ds.d>=a)&&(!b||ds.d<=b)&&(!nn||ds.n==='1')&&(!k||r.textContent.toLowerCase().includes(k));
+const sel={{s:'',c:''}};
+function f(){{const k=q.value.toLowerCase(),a=d1.value,b=d2.value,nn=n.checked;let shown=0;
+rows.forEach(r=>{{const ds=r.dataset;const ok=(!sel.s||ds.s===sel.s)&&(!sel.c||ds.c===sel.c)&&(!a||ds.d>=a)&&(!b||ds.d<=b)&&(!nn||ds.n==='1')&&(!k||r.textContent.toLowerCase().includes(k));
 r.hidden=!ok;if(ok)shown++}});cnt.textContent=shown+' 件表示'}}
-[q,d1,d2].forEach(e=>e.oninput=f);[s,c,n,d1,d2].forEach(e=>e.onchange=f);f();
+function pick(kind,v){{sel[kind]=v;document.querySelectorAll('.ms[data-k="'+kind+'"]').forEach(b=>b.classList.toggle('on',b.dataset.v===v));f()}}
+document.querySelectorAll('button.ms').forEach(b=>b.onclick=()=>pick(b.dataset.k,b.dataset.v));
+[q,d1,d2].forEach(x=>x.oninput=f);[n,d1,d2].forEach(x=>x.onchange=f);
+f();
 </script></body></html>"""
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(page, encoding="utf-8")
