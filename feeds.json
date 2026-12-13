@@ -96,7 +96,10 @@
  {
   "name": "経済産業省",
   "url": "https://www.meti.go.jp/ml_index_release_atom.xml",
-  "note": "URLは第三者(Feeder)経由の情報。公式案内: https://www.meti.go.jp/rss/rss_ja.html で要確認。更新が止まっていないか注意"
+  "note": "公式案内 https://www.meti.go.jp/rss/ のニュースリリースRSS。2026-12-12にActionsで『mismatched tag』エラー(RSSでなくHTMLが返った可能性)。build.pyを診断付きに更新、fallbackに旧URLを追加",
+  "fallback": [
+   "https://www.meti.go.jp/news.rdf"
+  ]
  },
  {
   "name": "環境省",
