@@ -42,7 +42,7 @@ NEW_HOURS = 24                    # この時間内に初めて見つけた項�
 # タイトルから自動で付ける分類(上から順に最初に当てはまったもの)。目安であり正確ではない。
 CATEGORIES = [
     ("会見・談話", r"記者会見|会見|談話|動静"),
-    ("会議・開催案内", r"開催|会議|検討会|審議会|部会|委員会|分科会|フォーラム|セミナー|説明会"),
+    ("会議・開催案内", r"開催|会議|検討会|審議会|部会|委員会|分科会|ワーキンググループ|WG|フォーラム|セミナー|説明会"),
     ("公募・入札・募集", r"公募|募集|入札|調達|採択"),
     ("人事", r"人事|発令|異動|採用"),
     ("処分・注意喚起", r"処分|勧告|命令|注意喚起|リコール|措置"),
@@ -80,6 +80,28 @@ def http_get(url, accept="*/*"):
         return r.read(), r.headers.get("Content-Type", ""), r.status
 
 
+def http_error_detail(e):
+    """HTTPエラー時に、相手サーバーが返した内容の手がかりを短くまとめる(原因調査用)。"""
+    parts = [f"HTTP {e.code}"]
+    try:
+        hdr = e.headers or {}
+        server = hdr.get("Server")
+        if server:
+            parts.append(f"Server: {server}")
+        body = e.read()[:3000].decode("utf-8", "replace")
+        m = re.search(r"<title[^>]*>(.*?)</title>", body, re.I | re.S)
+        text = re.sub(r"<[^>]+>", " ", re.sub(r"(?is)<(script|style).*?</\1>", " ", body))
+        text = re.sub(r"\s+", " ", text).strip()
+        title = re.sub(r"\s+", " ", m.group(1)).strip() if m else ""
+        if title:
+            parts.append("タイトル: " + title[:80])
+        if text:
+            parts.append(f"本文: {text[:120]}")
+    except Exception:
+        pass
+    return " / ".join(parts)
+
+
 # ---------- RSS ----------
 
 def get_feed(url):
@@ -88,7 +110,7 @@ def get_feed(url):
         body, ctype, status = http_get(
             url, "application/rss+xml, application/atom+xml, application/xml, text/xml, */*")
     except urllib.error.HTTPError as e:
-        return None, f"HTTP {e.code}"
+        return None, http_error_detail(e)
     except Exception as e:  # 接続エラーなど
         return None, f"接続失敗 {type(e).__name__}"
     d = feedparser.parse(body)
@@ -258,7 +280,7 @@ def fetch_html(f):
     try:
         body, ctype, status = http_get(f["url"], "text/html, */*")
     except urllib.error.HTTPError as e:
-        return None, f"HTTP {e.code}"
+        return None, http_error_detail(e)
     except Exception as e:
         return None, f"接続失敗 {type(e).__name__}"
     p = _ListParser(f["url"], re.compile(f["link_pattern"]), now_jst().date())
@@ -315,18 +337,30 @@ def fetch_all(items):
 # ---------- 表示 ----------
 
 def classify(title):
+    t = unicodedata.normalize("NFKC", title)  # 全角の「ＷＧ」なども判定できるようにする
     for name, pat in CATEGORIES:
-        if re.search(pat, title):
+        if re.search(pat, t):
             return name
     return OTHER
 
 
+def sort_stamp(r, now):
+    """並べ替えに使う日時。配信元の日付が未来(会議の開催日など)の場合は、
+    一番上に居座らないよう、初めて取得した日時を使う。"""
+    pub = r.get("published")
+    if pub and datetime.fromisoformat(pub) <= now:
+        return pub
+    return r["first_seen"]
+
+
+def is_future(r, now):
+    pub = r.get("published")
+    return bool(pub) and datetime.fromisoformat(pub) > now
+
+
 def render(items, errors):
-    rows = sorted(
-        items.values(),
-        key=lambda x: x.get("published") or x["first_seen"],
-        reverse=True,
-    )
+    now = now_jst()
+    rows = sorted(items.values(), key=lambda x: sort_stamp(x, now), reverse=True)
     sources = sorted({r["source"] for r in rows})
     opts = "".join(f'<option value="{html.escape(s)}">{html.escape(s)}</option>' for s in sources)
     cats = [c for c, _ in CATEGORIES] + [OTHER]
@@ -334,9 +368,18 @@ def render(items, errors):
     new_since = now_jst() - timedelta(hours=NEW_HOURS)
     trs = []
     for r in rows[:3000]:
-        stamp = r.get("published") or r["first_seen"]
-        day = stamp[:10]
-        when = day if r.get("date_only") else stamp[:16].replace("T", " ")
+        if is_future(r, now):
+            # 取得日時を表示し、配信元の(未来の)日付は補足として出す
+            stamp = r["first_seen"]
+            day = stamp[:10]
+            pub = r["published"]
+            pub_txt = pub[:10] if r.get("date_only") else pub[:16].replace("T", " ")
+            when = (stamp[:16].replace("T", " ")
+                    + f'<br><span class="fut">記載日 {pub_txt}</span>')
+        else:
+            stamp = r.get("published") or r["first_seen"]
+            day = stamp[:10]
+            when = day if r.get("date_only") else stamp[:16].replace("T", " ")
         cat = classify(r["title"])
         is_new = datetime.fromisoformat(r["first_seen"]) >= new_since
         badge = '<span class="new">NEW</span> ' if is_new else ""
@@ -368,11 +411,13 @@ label{{margin-right:10px;white-space:nowrap}}
 .cat{{background:var(--tag);color:var(--mut);font-size:11px;padding:1px 6px;border-radius:8px;white-space:nowrap}}
 .new{{color:var(--new);font-size:11px;font-weight:700;border:1px solid var(--new);border-radius:4px;padding:0 4px}}
 #cnt{{color:var(--mut);font-size:13px}}
+.fut{{font-size:11px}}
 </style></head><body>
 <h1>各府省 新着発表まとめ</h1>
 <p class="meta">各府省が公式に配信しているRSSと、報道発表一覧ページから自動収集。最終更新: {now_iso()} / 収録 {len(rows)} 件。
 内容の正確性は必ずリンク先の一次情報で確認してください。分類はタイトルからの自動判定で、目安です。
-「NEW」は直近{NEW_HOURS}時間以内に初めて取得したものです。</p>
+「NEW」は直近{NEW_HOURS}時間以内に初めて取得したものです。
+配信元の日付が未来(会議の開催日など)のものは取得日時で並べ、「記載日」として配信元の日付を併記しています。</p>
 {err}
 <div>
 <input id="q" placeholder="キーワード">
