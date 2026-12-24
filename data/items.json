@@ -11,7 +11,7 @@
     "changed": "2026-12-18T22:49:09+09:00"
    }
   ],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:00+09:00"
  },
  "https://www.cao.go.jp/consumer/kabusoshiki/ai_technology/016/shiryou/index.html": {
   "source": "内閣府",
@@ -1001,7 +1001,7 @@
   "published": "2026-12-12T09:58:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/policy/international_policy/convention/UHC/20261211150851.html": {
   "source": "財務省",
@@ -1010,7 +1010,7 @@
   "published": "2026-12-12T09:58:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/public_relations/conference/my20261211.html": {
   "source": "財務省",
@@ -1019,7 +1019,7 @@
   "published": "2026-12-11T17:40:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/tax_policy/summary/international/tax_convention/press_release/20261211fin.html": {
   "source": "財務省",
@@ -1028,7 +1028,7 @@
   "published": "2026-12-11T15:00:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/insideLink/20261211134815.html": {
   "source": "財務省",
@@ -1037,7 +1037,7 @@
   "published": "2026-12-11T15:00:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261211.htm": {
   "source": "財務省",
@@ -1046,7 +1046,7 @@
   "published": "2026-12-11T12:30:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/insideLink/20261210151123.html": {
   "source": "財務省",
@@ -1055,7 +1055,7 @@
   "published": "2026-12-11T11:00:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/insideLink/20261210152236.html": {
   "source": "財務省",
@@ -1064,7 +1064,7 @@
   "published": "2026-12-11T11:00:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261211.htm": {
   "source": "財務省",
@@ -1073,7 +1073,7 @@
   "published": "2026-12-11T10:20:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/kokusaibutsuryu_kaisai.html": {
   "source": "財務省",
@@ -1082,11 +1082,11 @@
   "published": "2026-12-11T10:00:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv": {
   "source": "財務省",
-  "title": "国債金利情報(令和8年12月22日)",
+  "title": "国債金利情報(令和8年12月23日)",
   "link": "https://www.mof.go.jp/jgbs/reference/interest_rate/jgbcm.csv",
   "published": "2026-12-11T09:30:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
@@ -1122,9 +1122,13 @@
    {
     "title": "国債金利情報(令和8年12月21日)",
     "changed": "2026-12-23T10:21:15+09:00"
+   },
+   {
+    "title": "国債金利情報(令和8年12月22日)",
+    "changed": "2026-12-24T11:35:05+09:00"
    }
   ],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/fdi/20261124114759.html": {
   "source": "財務省",
@@ -1133,7 +1137,7 @@
   "published": "2026-12-11T09:00:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/shinmado20261211.htm": {
   "source": "財務省",
@@ -1142,7 +1146,7 @@
   "published": "2026-12-11T08:50:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261210a.htm": {
   "source": "財務省",
@@ -1151,7 +1155,7 @@
   "published": "2026-12-10T15:15:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/jgbs/auction/calendar/kariire/energy-result261210.htm": {
   "source": "財務省",
@@ -1160,7 +1164,7 @@
   "published": "2026-12-10T13:00:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261210.htm": {
   "source": "財務省",
@@ -1169,7 +1173,7 @@
   "published": "2026-12-10T12:35:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261210.htm": {
   "source": "財務省",
@@ -1178,7 +1182,7 @@
   "published": "2026-12-10T10:30:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261210.htm": {
   "source": "財務省",
@@ -1187,7 +1191,7 @@
   "published": "2026-12-10T10:30:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261210.htm": {
   "source": "財務省",
@@ -1196,7 +1200,7 @@
   "published": "2026-12-10T10:20:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/insideLink/20261209114158.html": {
   "source": "財務省",
@@ -1205,7 +1209,7 @@
   "published": "2026-12-10T08:50:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/insideLink/20261209114117.html": {
   "source": "財務省",
@@ -1214,7 +1218,7 @@
   "published": "2026-12-10T08:50:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/week.pdf": {
   "source": "財務省",
@@ -1223,7 +1227,7 @@
   "published": "2026-12-10T08:50:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261209.htm": {
   "source": "財務省",
@@ -1232,7 +1236,7 @@
   "published": "2026-12-09T12:30:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_customs/proceedings/kana20261106.html": {
   "source": "財務省",
@@ -1241,7 +1245,7 @@
   "published": "2026-12-09T11:30:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_auct/auct20261209.htm": {
   "source": "財務省",
@@ -1250,7 +1254,7 @@
   "published": "2026-12-09T10:20:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261209.htm": {
   "source": "財務省",
@@ -1259,7 +1263,7 @@
   "published": "2026-12-09T10:20:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/about_mof/recruit/mof/20261201151457.html": {
   "source": "財務省",
@@ -1268,7 +1272,7 @@
   "published": "2026-12-09T10:00:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/public_relations/conference/my20261208.html": {
   "source": "財務省",
@@ -1277,7 +1281,7 @@
   "published": "2026-12-08T18:15:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_filp/proceedings/material/zaitoa20261208.html": {
   "source": "財務省",
@@ -1286,7 +1290,7 @@
   "published": "2026-12-08T17:15:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/insideLink/20261207135144.html": {
   "source": "財務省",
@@ -1295,7 +1299,7 @@
   "published": "2026-12-08T17:15:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261208a.htm": {
   "source": "財務省",
@@ -1304,7 +1308,7 @@
   "published": "2026-12-08T15:15:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261208.htm": {
   "source": "財務省",
@@ -1313,7 +1317,7 @@
   "published": "2026-12-08T12:35:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/policy/tab_salt/topics/kouriteika.html": {
   "source": "財務省",
@@ -1322,7 +1326,7 @@
   "published": "2026-12-08T12:00:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/insideLink/20261207134304.html": {
   "source": "財務省",
@@ -1331,7 +1335,7 @@
   "published": "2026-12-08T11:00:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261208.htm": {
   "source": "財務省",
@@ -1340,7 +1344,7 @@
   "published": "2026-12-08T10:30:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261208.htm": {
   "source": "財務省",
@@ -1349,7 +1353,7 @@
   "published": "2026-12-08T10:30:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/outside_link/20261207133814.html": {
   "source": "財務省",
@@ -1358,7 +1362,7 @@
   "published": "2026-12-08T08:50:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/policy/international_policy/reference/itn_transactions_in_securities/month.pdf": {
   "source": "財務省",
@@ -1367,7 +1371,7 @@
   "published": "2026-12-08T08:50:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/policy/international_policy/reference/balance_of_payments/preliminary/pg202610.htm": {
   "source": "財務省",
@@ -1376,7 +1380,7 @@
   "published": "2026-12-08T08:50:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/about_mof/recruit/mof/shougai/index.html": {
   "source": "財務省",
@@ -1385,7 +1389,7 @@
   "published": "2026-12-07T10:30:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/tax_policy/summary/international/tax_convention/press_release/261207mn.html": {
   "source": "財務省",
@@ -1394,7 +1398,7 @@
   "published": "2026-12-07T10:00:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/policy/international_policy/reference/official_reserve_assets/data/0811.html": {
   "source": "財務省",
@@ -1403,7 +1407,7 @@
   "published": "2026-12-07T08:50:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/public_relations/conference/my20261204.html": {
   "source": "財務省",
@@ -1412,7 +1416,7 @@
   "published": "2026-12-04T18:00:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbi/proceedings/261127.html": {
   "source": "財務省",
@@ -1421,7 +1425,7 @@
   "published": "2026-12-04T17:00:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/policy/exchequer/reference/exchequer_report/fy2026_2nd_quarter/index.html": {
   "source": "財務省",
@@ -1430,7 +1434,7 @@
   "published": "2026-12-04T16:01:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/policy/exchequer/reference/exchequer_report/fy2026_2nd_quarter/r082gai.html": {
   "source": "財務省",
@@ -1439,7 +1443,7 @@
   "published": "2026-12-04T16:01:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/jgbs/individual/kojinmuke/houdouhappyou/p20261204.htm": {
   "source": "財務省",
@@ -1646,7 +1650,7 @@
   "published": "2026-12-03T10:00:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/policy/exchequer/reference/receipts_payments/202612a.pdf": {
   "source": "財務省",
@@ -1763,7 +1767,7 @@
   "published": "2026-12-01T10:00:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/insideLink/20261130174018.html": {
   "source": "財務省",
@@ -2101,7 +2105,7 @@
   "published": "2026-12-09T15:00:00+09:00",
   "first_seen": "2026-12-12T19:23:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu6/kaisai/1416111_00071.htm": {
   "source": "文部科学省",
@@ -2128,7 +2132,7 @@
   "published": "2026-12-08T10:18:52+09:00",
   "first_seen": "2026-12-12T19:23:14+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:08+09:00"
  },
  "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C055.html": {
   "source": "外務省(海外安全情報)",
@@ -2137,7 +2141,7 @@
   "published": "2026-12-05T19:37:20+09:00",
   "first_seen": "2026-12-12T19:23:14+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:08+09:00"
  },
  "https://www.anzen.mofa.go.jp/info/pcwideareaspecificinfo_2026C054.html": {
   "source": "外務省(海外安全情報)",
@@ -2146,7 +2150,7 @@
   "published": "2026-12-01T16:57:58+09:00",
   "first_seen": "2026-12-12T19:23:14+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:08+09:00"
  },
  "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T099.html": {
   "source": "外務省(海外安全情報)",
@@ -2182,7 +2186,7 @@
   "published": "2026-12-10T14:00:00+09:00",
   "first_seen": "2026-12-13T10:08:24+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "/pressrelease/houdou/#070362": {
   "source": "消防庁(報道発表)",
@@ -2191,7 +2195,7 @@
   "published": "2026-12-08T14:00:00+09:00",
   "first_seen": "2026-12-13T10:08:24+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "/pressrelease/houdou/#070359": {
   "source": "消防庁(報道発表)",
@@ -2200,7 +2204,7 @@
   "published": "2026-12-04T16:00:00+09:00",
   "first_seen": "2026-12-13T10:08:24+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "/pressrelease/houdou/#070358": {
   "source": "消防庁(報道発表)",
@@ -2209,7 +2213,7 @@
   "published": "2026-12-02T15:54:39+09:00",
   "first_seen": "2026-12-13T10:08:24+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "/pressrelease/houdou/#070353": {
   "source": "消防庁(報道発表)",
@@ -2218,7 +2222,7 @@
   "published": "2026-12-02T14:00:00+09:00",
   "first_seen": "2026-12-13T10:08:24+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "/pressrelease/houdou/#070350": {
   "source": "消防庁(報道発表)",
@@ -2227,7 +2231,7 @@
   "published": "2026-12-01T14:00:00+09:00",
   "first_seen": "2026-12-13T10:08:24+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "/pressrelease/houdou/#070345": {
   "source": "消防庁(報道発表)",
@@ -2236,7 +2240,7 @@
   "published": "2026-11-27T14:00:00+09:00",
   "first_seen": "2026-12-13T10:08:24+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "/pressrelease/houdou/#070342": {
   "source": "消防庁(報道発表)",
@@ -2245,7 +2249,7 @@
   "published": "2026-11-20T14:00:00+09:00",
   "first_seen": "2026-12-13T10:08:24+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "/pressrelease/houdou/#070332": {
   "source": "消防庁(報道発表)",
@@ -2254,7 +2258,7 @@
   "published": "2026-11-20T14:00:00+09:00",
   "first_seen": "2026-12-13T10:08:24+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "/pressrelease/houdou/#070340": {
   "source": "消防庁(報道発表)",
@@ -2263,7 +2267,7 @@
   "published": "2026-11-18T14:00:00+09:00",
   "first_seen": "2026-12-13T10:08:24+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "/pressrelease/houdou/#070336": {
   "source": "消防庁(報道発表)",
@@ -2272,7 +2276,7 @@
   "published": "2026-11-17T17:00:00+09:00",
   "first_seen": "2026-12-13T10:08:24+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "/pressrelease/houdou/#070338": {
   "source": "消防庁(報道発表)",
@@ -2317,7 +2321,7 @@
   "published": "2026-06-19T14:00:00+09:00",
   "first_seen": "2026-12-13T10:08:28+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.meti.go.jp/press/2026/06/20260619001/20260619001.html": {
   "source": "経済産業省",
@@ -2326,7 +2330,7 @@
   "published": "2026-06-19T10:00:00+09:00",
   "first_seen": "2026-12-13T10:08:28+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.meti.go.jp/press/2026/06/20260619002/20260619002.html": {
   "source": "経済産業省",
@@ -2335,7 +2339,7 @@
   "published": "2026-06-19T10:00:00+09:00",
   "first_seen": "2026-12-13T10:08:28+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.meti.go.jp/press/2026/06/20260618004/20260618004.html": {
   "source": "経済産業省",
@@ -2344,7 +2348,7 @@
   "published": "2026-06-18T15:00:00+09:00",
   "first_seen": "2026-12-13T10:08:28+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.meti.go.jp/press/2026/06/20260618003/20260618003.html": {
   "source": "経済産業省",
@@ -2353,7 +2357,7 @@
   "published": "2026-06-18T14:00:00+09:00",
   "first_seen": "2026-12-13T10:08:28+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.meti.go.jp/press/2026/06/20260618001/20260618001.html": {
   "source": "経済産業省",
@@ -2362,7 +2366,7 @@
   "published": "2026-06-18T10:00:00+09:00",
   "first_seen": "2026-12-13T10:08:28+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.meti.go.jp/press/2026/06/20260618002/20260618002.html": {
   "source": "経済産業省",
@@ -2371,7 +2375,7 @@
   "published": "2026-06-18T10:00:00+09:00",
   "first_seen": "2026-12-13T10:08:28+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.meti.go.jp/press/2026/06/20260616003/20260616003.html": {
   "source": "経済産業省",
@@ -2380,7 +2384,7 @@
   "published": "2026-06-16T19:48:00+09:00",
   "first_seen": "2026-12-13T10:08:28+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.meti.go.jp/press/2026/06/20260616002/20260616002.html": {
   "source": "経済産業省",
@@ -2389,7 +2393,7 @@
   "published": "2026-06-16T14:16:00+09:00",
   "first_seen": "2026-12-13T10:08:28+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.meti.go.jp/press/2026/06/20260616001/20260616001.html": {
   "source": "経済産業省",
@@ -2398,7 +2402,7 @@
   "published": "2026-06-16T00:00:00+09:00",
   "first_seen": "2026-12-13T10:08:28+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.meti.go.jp/press/2026/06/20260615005/20260615005.html": {
   "source": "経済産業省",
@@ -2407,7 +2411,7 @@
   "published": "2026-06-15T15:38:00+09:00",
   "first_seen": "2026-12-13T10:08:28+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.meti.go.jp/press/2026/06/20260615004/20260615004.html": {
   "source": "経済産業省",
@@ -2416,7 +2420,7 @@
   "published": "2026-06-15T14:00:00+09:00",
   "first_seen": "2026-12-13T10:08:28+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.meti.go.jp/press/2026/06/20260615006/20260615006.html": {
   "source": "経済産業省",
@@ -2425,7 +2429,7 @@
   "published": "2026-06-15T14:00:00+09:00",
   "first_seen": "2026-12-13T10:08:28+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.meti.go.jp/press/2026/06/20260615002/20260615002.html": {
   "source": "経済産業省",
@@ -2434,7 +2438,7 @@
   "published": "2026-06-15T00:00:00+09:00",
   "first_seen": "2026-12-13T10:08:28+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.meti.go.jp/press/2026/06/20260615003/20260615003.html": {
   "source": "経済産業省",
@@ -2443,7 +2447,7 @@
   "published": "2026-06-15T00:00:00+09:00",
   "first_seen": "2026-12-13T10:08:28+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.meti.go.jp/press/2026/06/20260615001/20260615001.html": {
   "source": "経済産業省",
@@ -2452,7 +2456,7 @@
   "published": "2026-06-15T00:00:00+09:00",
   "first_seen": "2026-12-13T10:08:28+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.meti.go.jp/press/2026/06/20260612006/20260612006.html": {
   "source": "経済産業省",
@@ -2461,7 +2465,7 @@
   "published": "2026-06-12T16:15:00+09:00",
   "first_seen": "2026-12-13T10:08:28+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.meti.go.jp/press/2026/06/20260612003/20260612003.html": {
   "source": "経済産業省",
@@ -2470,7 +2474,7 @@
   "published": "2026-06-12T16:00:00+09:00",
   "first_seen": "2026-12-13T10:08:28+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.meti.go.jp/press/2026/06/20260612001/20260612001.html": {
   "source": "経済産業省",
@@ -2479,7 +2483,7 @@
   "published": "2026-06-12T14:00:00+09:00",
   "first_seen": "2026-12-13T10:08:28+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.meti.go.jp/press/2026/06/20260612004/20260612004.html": {
   "source": "経済産業省",
@@ -2488,7 +2492,7 @@
   "published": "2026-06-12T14:00:00+09:00",
   "first_seen": "2026-12-13T10:08:28+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.meti.go.jp/press/2026/06/20260611002/20260611002.html": {
   "source": "経済産業省",
@@ -2497,7 +2501,7 @@
   "published": "2026-06-11T14:00:00+09:00",
   "first_seen": "2026-12-13T10:08:28+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.meti.go.jp/press/2026/06/20260611004/20260611004.html": {
   "source": "経済産業省",
@@ -2506,7 +2510,7 @@
   "published": "2026-06-11T14:00:00+09:00",
   "first_seen": "2026-12-13T10:08:28+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.meti.go.jp/press/2026/06/20260611001/20260611001.html": {
   "source": "経済産業省",
@@ -2515,7 +2519,7 @@
   "published": "2026-06-11T12:00:00+09:00",
   "first_seen": "2026-12-13T10:08:28+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.meti.go.jp/press/2026/06/20260611003/20260611003.html": {
   "source": "経済産業省",
@@ -2524,7 +2528,7 @@
   "published": "2026-06-11T00:00:00+09:00",
   "first_seen": "2026-12-13T10:08:28+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.meti.go.jp/press/2026/06/20260611005/20260611005.html": {
   "source": "経済産業省",
@@ -2533,7 +2537,7 @@
   "published": "2026-06-11T00:00:00+09:00",
   "first_seen": "2026-12-13T10:08:28+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.digital.go.jp/press/1f63230f-4c8a-45ee-a653-25c15491ff57": {
   "source": "デジタル庁",
@@ -2568,7 +2572,7 @@
     "changed": "2026-12-23T17:44:11+09:00"
    }
   ],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.digital.go.jp/policies/electronic_invoice": {
   "source": "デジタル庁",
@@ -2583,7 +2587,7 @@
     "changed": "2026-12-18T15:32:26+09:00"
    }
   ],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.digital.go.jp/resources/govdashboard/pmh-medical-expense-subsidies": {
   "source": "デジタル庁",
@@ -3742,9 +3746,37 @@
    {
     "title": "意見招請：令和9年度Gビズポータルシステムの運用に係る業務一式を掲載しました",
     "changed": "2026-12-24T06:55:52+09:00"
+   },
+   {
+    "title": "一般競争入札：令和8年度GSSにおけるPC周辺機器等の購入（下半期）を掲載しました",
+    "changed": "2026-12-24T11:35:02+09:00"
+   },
+   {
+    "title": "一般競争入札：令和8年度農林水産省等のガバメントソリューションサービスに係るモバイル端末等用通信回線サービス等を掲載しました",
+    "changed": "2026-12-24T11:35:02+09:00"
+   },
+   {
+    "title": "一般競争入札：令和9年度マイナアプリおよび PC 版マイナポータルアプリの運用・保守業務一式を掲載しました",
+    "changed": "2026-12-24T11:35:02+09:00"
+   },
+   {
+    "title": "デジタル庁における契約事業者等に関する情報に係る資料を更新しました",
+    "changed": "2026-12-24T11:35:02+09:00"
+   },
+   {
+    "title": "意見招請：口座登録法に基づく口座情報登録・連携システムの住民基本台帳ネットワークシステム利用環境運用保守業務一式を掲載しました",
+    "changed": "2026-12-24T11:35:02+09:00"
+   },
+   {
+    "title": "一般競争入札：令和8年度内部開発基盤GWS環境の設計・構築の調達一式を掲載しました",
+    "changed": "2026-12-24T11:35:02+09:00"
+   },
+   {
+    "title": "意見招請：令和9年度Gビズポータルシステムの運用に係る業務一式を掲載しました",
+    "changed": "2026-12-24T11:35:02+09:00"
    }
   ],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.digital.go.jp/procurement/proper-public-procurement": {
   "source": "デジタル庁",
@@ -3882,7 +3914,7 @@
     "changed": "2026-12-23T17:44:11+09:00"
    }
   ],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.digital.go.jp/policies/cs-dx/dxsaas/13c03906-b2ac-48e3-ab2d-e529bcd4e722": {
   "source": "デジタル庁",
@@ -4021,7 +4053,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:12+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.digital.go.jp/policies/genai/9e605683-217d-464a-876a-342214d0a743": {
   "source": "デジタル庁",
@@ -4101,7 +4133,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:03+09:00"
  },
  "http://www.moj.go.jp/housouken/houso_hakusho2.html": {
   "source": "法務省",
@@ -4201,7 +4233,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/syouan/douei/261211.html": {
   "source": "農林水産省",
@@ -4211,7 +4243,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.affrc.maff.go.jp/docs/press/261211.html": {
   "source": "農林水産省",
@@ -4221,7 +4253,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/keiei/zinzai/261211.html": {
   "source": "農林水産省",
@@ -4231,7 +4263,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/chikusan/suisin/261211.html": {
   "source": "農林水産省",
@@ -4241,7 +4273,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.jfa.maff.go.jp/j/press/sigen/261211.html": {
   "source": "農林水産省",
@@ -4251,7 +4283,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/syouan/douei/261209_2.html": {
   "source": "農林水産省",
@@ -4261,7 +4293,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/nousan/sizai/261209.html": {
   "source": "農林水産省",
@@ -4271,7 +4303,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/nousan/kankyo/261209.html": {
   "source": "農林水産省",
@@ -4281,7 +4313,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.jfa.maff.go.jp/j/press/keikaku/261209.html": {
   "source": "農林水産省",
@@ -4291,7 +4323,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/syouan/douei/261209_1.html": {
   "source": "農林水産省",
@@ -4301,7 +4333,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/syouan/douei/261209.html": {
   "source": "農林水産省",
@@ -4311,7 +4343,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/syouan/douei/261208.html": {
   "source": "農林水産省",
@@ -4321,7 +4353,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/nousan/kaki/261208.html": {
   "source": "農林水産省",
@@ -4331,7 +4363,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/kanbo/bio_g/261208.html": {
   "source": "農林水産省",
@@ -4341,7 +4373,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.affrc.maff.go.jp/docs/press/261208.html": {
   "source": "農林水産省",
@@ -4351,7 +4383,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/syouan/douei/261207_1.html": {
   "source": "農林水産省",
@@ -4361,7 +4393,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/syouan/douei/261207.html": {
   "source": "農林水産省",
@@ -4371,7 +4403,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/syouan/douei/261205.html": {
   "source": "農林水産省",
@@ -4381,7 +4413,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.jfa.maff.go.jp/j/press/kenkyu/261202.html": {
   "source": "農林水産省",
@@ -4391,7 +4423,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/nousin/nousei/261201.html": {
   "source": "農林水産省",
@@ -4401,7 +4433,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/nousan/kaki/261201.html": {
   "source": "農林水産省",
@@ -4411,7 +4443,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/syouan/douei/261201.html": {
   "source": "農林水産省",
@@ -4421,7 +4453,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/syouan/douei/261201_1.html": {
   "source": "農林水産省",
@@ -4431,7 +4463,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.jfa.maff.go.jp/j/press/kokusai/261130.html": {
   "source": "農林水産省",
@@ -4441,7 +4473,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/kanbo/bunsyo/saigai/261130.html": {
   "source": "農林水産省",
@@ -4451,7 +4483,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/nousan/kikaku/261130.html": {
   "source": "農林水産省",
@@ -4461,7 +4493,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.affrc.maff.go.jp/docs/press/261130.html": {
   "source": "農林水産省",
@@ -4471,7 +4503,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/nousin/kouryu/261130.html": {
   "source": "農林水産省",
@@ -4481,7 +4513,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/syouan/douei/261130.html": {
   "source": "農林水産省",
@@ -4491,7 +4523,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/syouan/douei/261127.html": {
   "source": "農林水産省",
@@ -4501,7 +4533,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/nousan/kikaku/261127.html": {
   "source": "農林水産省",
@@ -4511,7 +4543,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/kanbo/b_kankyo/261127_1.html": {
   "source": "農林水産省",
@@ -4521,7 +4553,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/nousin/nousei/261127.html": {
   "source": "農林水産省",
@@ -4531,7 +4563,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/kanbo/b_kankyo/261127.html": {
   "source": "農林水産省",
@@ -4541,7 +4573,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/nousan/engei/261127.html": {
   "source": "農林水産省",
@@ -4551,7 +4583,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.jfa.maff.go.jp/j/press/kikaku/261127.html": {
   "source": "農林水産省",
@@ -4561,7 +4593,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.rinya.maff.go.jp/j/press/kikaku/261127.html": {
   "source": "農林水産省",
@@ -4571,7 +4603,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/kanbo/bunsyo/saigai/261127.html": {
   "source": "農林水産省",
@@ -4581,7 +4613,7 @@
   "date_only": false,
   "first_seen": "2026-12-13T15:45:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.env.go.jp/press/press_05915.html": {
   "source": "環境省",
@@ -6855,7 +6887,7 @@
     "changed": "2026-12-23T17:44:11+09:00"
    }
   ],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.fsa.go.jp/common/conference/minister/2026b/20261204-1.html": {
   "source": "金融庁",
@@ -7707,7 +7739,7 @@
   "date_only": false,
   "first_seen": "2026-12-15T10:30:54+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261215.htm": {
   "source": "財務省",
@@ -7717,7 +7749,7 @@
   "date_only": false,
   "first_seen": "2026-12-15T10:30:54+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261214pd.html": {
   "source": "財務省",
@@ -7727,7 +7759,7 @@
   "date_only": false,
   "first_seen": "2026-12-15T10:30:54+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261113.html": {
   "source": "財務省",
@@ -7747,7 +7779,7 @@
   "date_only": false,
   "first_seen": "2026-12-15T10:30:55+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.rinya.maff.go.jp/j/press/rinsei/261215.html": {
   "source": "農林水産省",
@@ -7757,7 +7789,7 @@
   "date_only": false,
   "first_seen": "2026-12-15T10:30:55+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/kanbo/kihyo03/261215.html": {
   "source": "農林水産省",
@@ -7767,7 +7799,7 @@
   "date_only": false,
   "first_seen": "2026-12-15T10:30:55+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/syouan/douei/261215.html": {
   "source": "農林水産省",
@@ -7777,7 +7809,7 @@
   "date_only": false,
   "first_seen": "2026-12-15T10:30:55+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.env.go.jp/press/press_05905.html": {
   "source": "環境省",
@@ -7897,7 +7929,7 @@
   "date_only": false,
   "first_seen": "2026-12-15T10:30:58+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:08+09:00"
  },
  "/j/press/news/2026/12/14d.html": {
   "source": "防衛省",
@@ -7906,7 +7938,7 @@
   "published": "2026-12-14T18:02:35+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/12/14c.html": {
   "source": "防衛省",
@@ -7915,7 +7947,7 @@
   "published": "2026-12-14T18:02:35+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/12/14b.html": {
   "source": "防衛省",
@@ -7924,7 +7956,7 @@
   "published": "2026-12-14T18:02:35+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/12/14a.html": {
   "source": "防衛省",
@@ -7933,7 +7965,7 @@
   "published": "2026-12-14T18:02:35+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/12/12a.html": {
   "source": "防衛省",
@@ -7942,7 +7974,7 @@
   "published": "2026-12-14T18:02:35+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/12/11b.html": {
   "source": "防衛省",
@@ -7951,7 +7983,7 @@
   "published": "2026-12-11T18:01:37+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/12/11a.html": {
   "source": "防衛省",
@@ -7960,7 +7992,7 @@
   "published": "2026-12-11T18:01:37+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/12/10d.html": {
   "source": "防衛省",
@@ -7969,7 +8001,7 @@
   "published": "2026-12-10T19:08:54+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/12/10a.html": {
   "source": "防衛省",
@@ -7978,7 +8010,7 @@
   "published": "2026-12-10T19:08:54+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/12/10c.html": {
   "source": "防衛省",
@@ -7987,7 +8019,7 @@
   "published": "2026-12-10T19:08:54+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/12/10b.html": {
   "source": "防衛省",
@@ -7996,7 +8028,7 @@
   "published": "2026-12-10T19:08:54+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/12/09e.html": {
   "source": "防衛省",
@@ -8005,7 +8037,7 @@
   "published": "2026-12-10T19:08:54+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/12/09d.html": {
   "source": "防衛省",
@@ -8014,7 +8046,7 @@
   "published": "2026-12-09T18:00:59+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/12/09c.html": {
   "source": "防衛省",
@@ -8023,7 +8055,7 @@
   "published": "2026-12-09T18:00:59+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/12/09b.html": {
   "source": "防衛省",
@@ -8032,7 +8064,7 @@
   "published": "2026-12-09T18:00:59+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/12/09a.html": {
   "source": "防衛省",
@@ -8041,7 +8073,7 @@
   "published": "2026-12-09T18:00:59+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/12/04c.html": {
   "source": "防衛省",
@@ -8050,7 +8082,7 @@
   "published": "2026-12-04T18:05:37+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/12/04e.html": {
   "source": "防衛省",
@@ -8059,7 +8091,7 @@
   "published": "2026-12-04T18:05:37+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/12/04d.pdf": {
   "source": "防衛省",
@@ -8068,7 +8100,7 @@
   "published": "2026-12-04T18:05:37+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/12/04b.html": {
   "source": "防衛省",
@@ -8077,7 +8109,7 @@
   "published": "2026-12-04T18:05:37+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/12/04a.html": {
   "source": "防衛省",
@@ -8086,7 +8118,7 @@
   "published": "2026-12-04T18:05:37+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/approach/exchange/area/2026/20261203_aus_phl-j.html": {
   "source": "防衛省",
@@ -8095,7 +8127,7 @@
   "published": "2026-12-04T18:05:37+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/approach/exchange/dialogue/j-asean/asia_tokyoseminar_15th.html": {
   "source": "防衛省",
@@ -8104,7 +8136,7 @@
   "published": "2026-12-03T18:33:33+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/12/01a.html": {
   "source": "防衛省",
@@ -8113,7 +8145,7 @@
   "published": "2026-12-01T18:06:06+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/approach/exchange/area/2026/20261130_are-j.html": {
   "source": "防衛省",
@@ -8122,7 +8154,7 @@
   "published": "2026-11-30T18:04:28+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/11/30b.html": {
   "source": "防衛省",
@@ -8131,7 +8163,7 @@
   "published": "2026-11-30T18:04:28+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/11/30a.html": {
   "source": "防衛省",
@@ -8140,7 +8172,7 @@
   "published": "2026-11-30T18:04:28+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/approach/exchange/area/2026/20261127_nor-j.html": {
   "source": "防衛省",
@@ -8149,7 +8181,7 @@
   "published": "2026-11-30T18:04:28+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/11/27e.html": {
   "source": "防衛省",
@@ -8158,7 +8190,7 @@
   "published": "2026-11-27T18:04:53+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/11/27f.html": {
   "source": "防衛省",
@@ -8167,7 +8199,7 @@
   "published": "2026-11-27T18:04:53+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/11/27d.html": {
   "source": "防衛省",
@@ -8176,7 +8208,7 @@
   "published": "2026-11-27T18:04:53+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/11/27c.pdf": {
   "source": "防衛省",
@@ -8185,7 +8217,7 @@
   "published": "2026-11-27T18:04:53+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/11/27a.html": {
   "source": "防衛省",
@@ -8194,7 +8226,7 @@
   "published": "2026-11-27T18:04:53+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/approach/exchange/area/2026/20261125_sgp-j.html": {
   "source": "防衛省",
@@ -8203,7 +8235,7 @@
   "published": "2026-11-25T18:06:34+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/11/24c.html": {
   "source": "防衛省",
@@ -8212,7 +8244,7 @@
   "published": "2026-11-24T18:00:36+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/11/24b.html": {
   "source": "防衛省",
@@ -8221,7 +8253,7 @@
   "published": "2026-11-24T18:00:37+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/approach/exchange/area/2026/20261117_eu-j.html": {
   "source": "防衛省",
@@ -8230,7 +8262,7 @@
   "published": "2026-11-24T18:00:37+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/11/24a.html": {
   "source": "防衛省",
@@ -8239,7 +8271,7 @@
   "published": "2026-11-24T18:00:37+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/approach/exchange/area/2026/20261120_chl-j.html": {
   "source": "防衛省",
@@ -8248,7 +8280,7 @@
   "published": "2026-11-24T18:00:37+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/11/20a.html": {
   "source": "防衛省",
@@ -8257,7 +8289,7 @@
   "published": "2026-11-20T18:04:42+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/approach/exchange/area/2026/20261119_ind-j_a.html": {
   "source": "防衛省",
@@ -8266,7 +8298,7 @@
   "published": "2026-11-20T18:04:42+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/approach/exchange/area/2026/20261119_ind-j_b.html": {
   "source": "防衛省",
@@ -8275,7 +8307,7 @@
   "published": "2026-11-20T18:04:42+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/approach/exchange/area/2026/20261119_ind-j_c.html": {
   "source": "防衛省",
@@ -8284,7 +8316,7 @@
   "published": "2026-11-20T18:04:42+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/11/19c.html": {
   "source": "防衛省",
@@ -8293,7 +8325,7 @@
   "published": "2026-11-19T18:04:33+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/approach/defense/sedori/index.html": {
   "source": "防衛省",
@@ -8577,9 +8609,17 @@
    {
     "title": "北朝鮮籍船舶の「瀬取り」を含む違法な海上活動に対するカナダによる警戒監視活動について",
     "changed": "2026-12-24T06:55:55+09:00"
+   },
+   {
+    "title": "北朝鮮籍船舶の「瀬取り」を含む違法な海上活動に対するフランスによる警戒監視活動について",
+    "changed": "2026-12-24T11:35:07+09:00"
+   },
+   {
+    "title": "北朝鮮籍船舶の「瀬取り」を含む違法な海上活動に対するカナダによる警戒監視活動について",
+    "changed": "2026-12-24T11:35:07+09:00"
    }
   ],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/11/19b.pdf": {
   "source": "防衛省",
@@ -8588,7 +8628,7 @@
   "published": "2026-11-19T18:04:33+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/approach/exchange/area/2026/20261119_deu-j.html": {
   "source": "防衛省",
@@ -8597,7 +8637,7 @@
   "published": "2026-11-19T18:04:33+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/11/19a.pdf": {
   "source": "防衛省",
@@ -8606,7 +8646,7 @@
   "published": "2026-11-19T18:04:33+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/11/18b.html": {
   "source": "防衛省",
@@ -8615,7 +8655,7 @@
   "published": "2026-11-18T18:02:40+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/11/18a.html": {
   "source": "防衛省",
@@ -8624,7 +8664,7 @@
   "published": "2026-11-18T18:02:40+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/11/17a.html": {
   "source": "防衛省",
@@ -8633,7 +8673,7 @@
   "published": "2026-11-17T18:02:12+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/11/17b.html": {
   "source": "防衛省",
@@ -8642,7 +8682,7 @@
   "published": "2026-11-17T18:02:12+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/11/17c.html": {
   "source": "防衛省",
@@ -8651,7 +8691,7 @@
   "published": "2026-11-17T18:02:12+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/11/16a.html": {
   "source": "防衛省",
@@ -8660,7 +8700,7 @@
   "published": "2026-11-16T18:06:18+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/11/13c.html": {
   "source": "防衛省",
@@ -8669,7 +8709,7 @@
   "published": "2026-11-13T18:02:39+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/11/13b.html": {
   "source": "防衛省",
@@ -8678,7 +8718,7 @@
   "published": "2026-11-13T18:02:39+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/11/13a.html": {
   "source": "防衛省",
@@ -8687,7 +8727,7 @@
   "published": "2026-11-13T18:02:39+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/approach/exchange/area/2026/20261111_gbr_ita-j.html": {
   "source": "防衛省",
@@ -8696,7 +8736,7 @@
   "published": "2026-11-13T18:02:39+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/11/11a.html": {
   "source": "防衛省",
@@ -8705,7 +8745,7 @@
   "published": "2026-11-11T18:03:16+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/11/11b.pdf": {
   "source": "防衛省",
@@ -8714,7 +8754,7 @@
   "published": "2026-11-11T18:03:16+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/approach/exchange/area/2026/20261110_kaz-j.html": {
   "source": "防衛省",
@@ -8723,7 +8763,7 @@
   "published": "2026-11-11T18:03:16+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/approach/anpo/2026/1028b_usa_aus_phl-j.html": {
   "source": "防衛省",
@@ -8732,7 +8772,7 @@
   "published": "2026-11-10T18:04:16+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/approach/exchange/area/2026/20261109_vnm-j.html": {
   "source": "防衛省",
@@ -8741,7 +8781,7 @@
   "published": "2026-11-09T18:04:41+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/11/09a.pdf": {
   "source": "防衛省",
@@ -8750,7 +8790,7 @@
   "published": "2026-11-09T18:04:41+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/11/06f.html": {
   "source": "防衛省",
@@ -8759,7 +8799,7 @@
   "published": "2026-11-06T18:01:00+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/11/06e.html": {
   "source": "防衛省",
@@ -8768,7 +8808,7 @@
   "published": "2026-11-06T18:01:00+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/11/06d.html": {
   "source": "防衛省",
@@ -8777,7 +8817,7 @@
   "published": "2026-11-06T18:01:00+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/11/06b.html": {
   "source": "防衛省",
@@ -8786,7 +8826,7 @@
   "published": "2026-11-06T18:01:00+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/11/06a.html": {
   "source": "防衛省",
@@ -8795,7 +8835,7 @@
   "published": "2026-11-06T18:01:00+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/11/06c.html": {
   "source": "防衛省",
@@ -8804,7 +8844,7 @@
   "published": "2026-11-06T18:01:00+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/approach/exchange/area/2026/20261105_ukr-j.html": {
   "source": "防衛省",
@@ -8813,7 +8853,7 @@
   "published": "2026-11-06T18:01:00+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/approach/exchange/area/2026/20261102_sau-j.html": {
   "source": "防衛省",
@@ -8822,7 +8862,7 @@
   "published": "2026-11-02T18:06:52+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/approach/exchange/dialogue/j-asean/admm_plus_13.html": {
   "source": "防衛省",
@@ -8831,7 +8871,7 @@
   "published": "2026-10-30T18:01:32+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/approach/exchange/area/2026/20261029_aus-j.html": {
   "source": "防衛省",
@@ -8840,7 +8880,7 @@
   "published": "2026-10-30T18:01:32+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/approach/exchange/dialogue/j-asean/admm_10.html": {
   "source": "防衛省",
@@ -8849,7 +8889,7 @@
   "published": "2026-10-29T18:02:30+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/29e.html": {
   "source": "防衛省",
@@ -8858,7 +8898,7 @@
   "published": "2026-10-29T18:02:30+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/29a.html": {
   "source": "防衛省",
@@ -8867,7 +8907,7 @@
   "published": "2026-10-29T18:02:30+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/29d.html": {
   "source": "防衛省",
@@ -8876,7 +8916,7 @@
   "published": "2026-10-29T18:02:30+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/29c.html": {
   "source": "防衛省",
@@ -8885,7 +8925,7 @@
   "published": "2026-10-29T18:02:30+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/29b.html": {
   "source": "防衛省",
@@ -8894,7 +8934,7 @@
   "published": "2026-10-29T18:02:30+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/approach/exchange/area/2026/20261028_sgp-j.html": {
   "source": "防衛省",
@@ -8903,7 +8943,7 @@
   "published": "2026-10-29T18:02:30+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/approach/exchange/area/2026/20261028_vnm-j.html": {
   "source": "防衛省",
@@ -8912,7 +8952,7 @@
   "published": "2026-10-29T18:02:30+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/approach/exchange/area/2026/20261028_phl-j.html": {
   "source": "防衛省",
@@ -8921,7 +8961,7 @@
   "published": "2026-10-29T18:02:30+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/approach/anpo/2026/1028a_usa_aus_phl-j.html": {
   "source": "防衛省",
@@ -8930,7 +8970,7 @@
   "published": "2026-10-29T18:02:30+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/approach/exchange/area/2026/20261028_ind-j.html": {
   "source": "防衛省",
@@ -8939,7 +8979,7 @@
   "published": "2026-10-29T18:02:30+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/approach/exchange/area/2026/20261028_kor-j.html": {
   "source": "防衛省",
@@ -8948,7 +8988,7 @@
   "published": "2026-10-29T18:02:30+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/approach/anpo/2026/1028a_usa-j.html": {
   "source": "防衛省",
@@ -8957,7 +8997,7 @@
   "published": "2026-10-28T18:00:40+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/27b.html": {
   "source": "防衛省",
@@ -8966,7 +9006,7 @@
   "published": "2026-10-27T18:04:33+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/27c.html": {
   "source": "防衛省",
@@ -8975,7 +9015,7 @@
   "published": "2026-10-27T18:04:33+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/27a.html": {
   "source": "防衛省",
@@ -8984,7 +9024,7 @@
   "published": "2026-10-27T18:04:33+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/approach/exchange/area/2026/20261026_fin-j.html": {
   "source": "防衛省",
@@ -8993,7 +9033,7 @@
   "published": "2026-10-27T18:04:33+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/23c.html": {
   "source": "防衛省",
@@ -9002,7 +9042,7 @@
   "published": "2026-10-23T18:05:54+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/approach/chouwa/hojokin/index.html": {
   "source": "防衛省",
@@ -9011,7 +9051,7 @@
   "published": "2026-10-23T18:05:54+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/23d.html": {
   "source": "防衛省",
@@ -9020,7 +9060,7 @@
   "published": "2026-10-23T18:05:54+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/23b.html": {
   "source": "防衛省",
@@ -9029,7 +9069,7 @@
   "published": "2026-10-23T18:05:54+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/23a.pdf": {
   "source": "防衛省",
@@ -9038,7 +9078,7 @@
   "published": "2026-10-23T18:05:54+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/22a.pdf": {
   "source": "防衛省",
@@ -9047,7 +9087,7 @@
   "published": "2026-10-22T18:01:12+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/21a.html": {
   "source": "防衛省",
@@ -9056,7 +9096,7 @@
   "published": "2026-10-21T18:01:50+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/approach/exchange/area/2026/20261019_mys-j.html": {
   "source": "防衛省",
@@ -9065,7 +9105,7 @@
   "published": "2026-10-20T18:01:32+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/16d.html": {
   "source": "防衛省",
@@ -9074,7 +9114,7 @@
   "published": "2026-10-19T18:04:06+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/16e.html": {
   "source": "防衛省",
@@ -9083,7 +9123,7 @@
   "published": "2026-10-16T18:24:18+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/16c.html": {
   "source": "防衛省",
@@ -9092,7 +9132,7 @@
   "published": "2026-10-16T18:24:18+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/16b.html": {
   "source": "防衛省",
@@ -9101,7 +9141,7 @@
   "published": "2026-10-16T18:24:18+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/16a.html": {
   "source": "防衛省",
@@ -9110,7 +9150,7 @@
   "published": "2026-10-16T18:24:18+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/12e.html": {
   "source": "防衛省",
@@ -9119,7 +9159,7 @@
   "published": "2026-10-13T18:04:13+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/12d.html": {
   "source": "防衛省",
@@ -9128,7 +9168,7 @@
   "published": "2026-10-13T18:04:13+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/12c.html": {
   "source": "防衛省",
@@ -9137,7 +9177,7 @@
   "published": "2026-10-13T18:04:13+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/12b.html": {
   "source": "防衛省",
@@ -9146,7 +9186,7 @@
   "published": "2026-10-13T18:04:13+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/12a.html": {
   "source": "防衛省",
@@ -9155,7 +9195,7 @@
   "published": "2026-10-13T18:04:13+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/approach/exchange/area/2026/20261009_kor-j.html": {
   "source": "防衛省",
@@ -9164,7 +9204,7 @@
   "published": "2026-10-13T18:04:13+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/06a.html": {
   "source": "防衛省",
@@ -9173,7 +9213,7 @@
   "published": "2026-10-06T18:04:14+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/05b.pdf": {
   "source": "防衛省",
@@ -9182,7 +9222,7 @@
   "published": "2026-10-05T18:09:10+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/05a.html": {
   "source": "防衛省",
@@ -9191,7 +9231,7 @@
   "published": "2026-10-05T18:09:10+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/03d.html": {
   "source": "防衛省",
@@ -9200,7 +9240,7 @@
   "published": "2026-10-05T18:09:10+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/03c.html": {
   "source": "防衛省",
@@ -9209,7 +9249,7 @@
   "published": "2026-10-05T18:09:10+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/03b.html": {
   "source": "防衛省",
@@ -9218,7 +9258,7 @@
   "published": "2026-10-05T18:09:10+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/03a.html": {
   "source": "防衛省",
@@ -9227,7 +9267,7 @@
   "published": "2026-10-05T18:09:10+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/02c.html": {
   "source": "防衛省",
@@ -9236,7 +9276,7 @@
   "published": "2026-10-02T18:06:34+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/02b.pdf": {
   "source": "防衛省",
@@ -9245,7 +9285,7 @@
   "published": "2026-10-02T18:06:34+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/10/02a.html": {
   "source": "防衛省",
@@ -9254,7 +9294,7 @@
   "published": "2026-10-02T18:06:34+09:00",
   "first_seen": "2026-12-15T12:15:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "https://www.esri.cao.go.jp/jp/sna/data/data_list/r2_retroactive/r2kani_top.html": {
   "source": "内閣府",
@@ -9308,7 +9348,7 @@
   "published": "2026-12-15T12:35:00+09:00",
   "first_seen": "2026-12-15T13:37:28+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "http://www.mlit.go.jp/report/press/sogo24_hh_000001_00019.html": {
   "source": "国土交通省(報道発表)",
@@ -9646,7 +9686,7 @@
     "changed": "2026-12-22T15:39:56+09:00"
    }
   ],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.digital.go.jp/policies/base_registry_address/csv-format-change": {
   "source": "デジタル庁",
@@ -9835,7 +9875,7 @@
   "published": "2026-12-15T17:00:00+09:00",
   "first_seen": "2026-12-16T06:37:17+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/insideLink/20261214115329.html": {
   "source": "財務省",
@@ -9844,7 +9884,7 @@
   "published": "2026-12-15T15:00:00+09:00",
   "first_seen": "2026-12-16T06:37:17+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261214223437.html": {
   "source": "財務省",
@@ -9853,7 +9893,7 @@
   "published": "2026-12-15T13:00:00+09:00",
   "first_seen": "2026-12-16T06:37:17+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/policy/international_policy/convention/dialogue/20261215145626.html": {
   "source": "財務省",
@@ -9862,7 +9902,7 @@
   "published": "2026-12-14T17:00:00+09:00",
   "first_seen": "2026-12-16T06:37:17+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mext.go.jp/b_menu/daijin/detail/mext_00760.html": {
   "source": "文部科学省",
@@ -9916,7 +9956,7 @@
   "published": "2026-12-15T14:00:00+09:00",
   "first_seen": "2026-12-16T06:37:18+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "/j/press/news/2026/12/15a.html": {
   "source": "防衛省",
@@ -9925,7 +9965,7 @@
   "published": "2026-12-15T18:05:21+09:00",
   "first_seen": "2026-12-16T06:37:20+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/12/14e.html": {
   "source": "防衛省",
@@ -9934,7 +9974,7 @@
   "published": "2026-12-15T18:05:21+09:00",
   "first_seen": "2026-12-16T06:37:20+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "https://www.cao.go.jp/consumer/iinkai/2026/504/kaisai/index.html": {
   "source": "内閣府",
@@ -10159,7 +10199,7 @@
   "published": "2026-12-16T14:20:00+09:00",
   "first_seen": "2026-12-16T18:49:45+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261216.htm": {
   "source": "財務省",
@@ -10168,7 +10208,7 @@
   "published": "2026-12-16T12:30:00+09:00",
   "first_seen": "2026-12-16T18:49:45+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/offer20261216.htm": {
   "source": "財務省",
@@ -10177,7 +10217,7 @@
   "published": "2026-12-16T10:20:00+09:00",
   "first_seen": "2026-12-16T18:49:45+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/about_mof/councils/fiscal_system_council/sub-of_filp/proceedings/outline/zaitoa20261117.html": {
   "source": "財務省",
@@ -10186,7 +10226,7 @@
   "published": "2026-12-16T10:00:00+09:00",
   "first_seen": "2026-12-16T18:49:45+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/application-contact/procurement/buppinn/index.htm": {
   "source": "財務省",
@@ -10195,7 +10235,7 @@
   "published": "2026-12-16T10:00:00+09:00",
   "first_seen": "2026-12-16T18:49:45+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/application-contact/procurement/kikaku/index.htm": {
   "source": "財務省",
@@ -10204,7 +10244,7 @@
   "published": "2026-12-16T10:00:00+09:00",
   "first_seen": "2026-12-16T18:49:45+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/outside_link/20261215101304.html": {
   "source": "財務省",
@@ -10213,7 +10253,7 @@
   "published": "2026-12-16T08:50:00+09:00",
   "first_seen": "2026-12-16T18:49:45+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mext.go.jp/b_menu/shingi/daigaku/toushin/attach/1415259_00016.htm": {
   "source": "文部科学省",
@@ -10267,7 +10307,7 @@
   "published": "2026-12-17T09:59:35+09:00",
   "first_seen": "2026-12-17T10:25:02+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/bunkakai/02tsushin10_04000743.html": {
   "source": "総務省",
@@ -10312,7 +10352,7 @@
   "published": "2026-12-17T10:20:00+09:00",
   "first_seen": "2026-12-17T10:25:04+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/policy/international_policy/reference/offshore/data/offshore.pdf": {
   "source": "財務省",
@@ -10321,7 +10361,7 @@
   "published": "2026-12-17T08:50:00+09:00",
   "first_seen": "2026-12-17T10:25:04+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.fsc.go.jp/iinkai_annai/annai/annai1046.html": {
   "source": "内閣府",
@@ -10330,7 +10370,7 @@
   "published": "2026-12-17T14:27:00+09:00",
   "first_seen": "2026-12-17T17:23:39+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:00+09:00"
  },
  "https://www.fsc.go.jp/senmon/nouyaku/annai/nouyaku_annai_dai5_senmon_53.html": {
   "source": "内閣府",
@@ -10339,7 +10379,7 @@
   "published": "2026-12-17T14:27:00+09:00",
   "first_seen": "2026-12-17T17:23:39+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:00+09:00"
  },
  "https://www.fsc.go.jp/senmon/prion/annai/prion_annai_144.html": {
   "source": "内閣府",
@@ -10348,7 +10388,7 @@
   "published": "2026-12-17T14:27:00+09:00",
   "first_seen": "2026-12-17T17:23:39+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:00+09:00"
  },
  "https://www.fsc.go.jp/senmon/idensi/annai/idensi_annai_283.html": {
   "source": "内閣府",
@@ -10528,7 +10568,7 @@
   "published": "2026-12-17T15:00:00+09:00",
   "first_seen": "2026-12-17T17:23:40+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.digital.go.jp/policies/development_management": {
   "source": "デジタル庁",
@@ -10537,7 +10577,7 @@
   "published": "2026-12-17T15:00:00+09:00",
   "first_seen": "2026-12-17T17:23:40+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.digital.go.jp/councils/local-governments-standardization-issues/f6683b33-1271-47f3-bceb-749ad0e41a1e": {
   "source": "デジタル庁",
@@ -10546,7 +10586,7 @@
   "published": "2026-12-17T15:00:00+09:00",
   "first_seen": "2026-12-17T17:23:40+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.digital.go.jp/procurement/b02f2cfa-30dd-4a39-9a60-c909ed0b2ee3": {
   "source": "デジタル庁",
@@ -10555,7 +10595,7 @@
   "published": "2026-12-17T15:00:00+09:00",
   "first_seen": "2026-12-17T17:23:40+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02kanbo03_04000128.html": {
   "source": "総務省",
@@ -10627,7 +10667,7 @@
   "published": "2026-12-17T16:00:00+09:00",
   "first_seen": "2026-12-17T17:23:41+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:03+09:00"
  },
  "http://www.moj.go.jp/hisho/kouhou/hisho08_01201.html": {
   "source": "法務省",
@@ -10645,7 +10685,7 @@
   "published": "2026-12-17T15:15:00+09:00",
   "first_seen": "2026-12-17T17:23:42+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261217.htm": {
   "source": "財務省",
@@ -10654,7 +10694,7 @@
   "published": "2026-12-17T12:35:00+09:00",
   "first_seen": "2026-12-17T17:23:42+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/jgbs/auction/calendar/tbill/tbill_nyusatsu/resul20261217.htm": {
   "source": "財務省",
@@ -10663,7 +10703,7 @@
   "published": "2026-12-17T12:30:00+09:00",
   "first_seen": "2026-12-17T17:23:42+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/jgbs/auction/calendar/yotei/auct20261217.htm": {
   "source": "財務省",
@@ -10672,7 +10712,7 @@
   "published": "2026-12-17T10:30:00+09:00",
   "first_seen": "2026-12-17T17:23:42+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261217.htm": {
   "source": "財務省",
@@ -10681,7 +10721,7 @@
   "published": "2026-12-17T10:30:00+09:00",
   "first_seen": "2026-12-17T17:23:42+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu6/008/siryo/mext_00043.html": {
   "source": "文部科学省",
@@ -10726,7 +10766,7 @@
   "published": "2026-12-17T15:30:00+09:00",
   "first_seen": "2026-12-17T17:23:43+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.anzen.mofa.go.jp/info/pchazardspecificinfo_2026T102.html": {
   "source": "外務省(海外安全情報)",
@@ -10735,7 +10775,7 @@
   "published": "2026-12-16T17:50:40+09:00",
   "first_seen": "2026-12-17T17:23:47+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:08+09:00"
  },
  "http://www.mlit.go.jp/report/press/sogo10_hh_000395.html": {
   "source": "国土交通省(報道発表)",
@@ -10798,7 +10838,7 @@
   "published": "2026-12-17T17:30:00+09:00",
   "first_seen": "2026-12-18T00:47:00+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "/j/press/news/2026/12/17b.pdf": {
   "source": "防衛省",
@@ -10807,7 +10847,7 @@
   "published": "2026-12-17T18:04:27+09:00",
   "first_seen": "2026-12-18T00:47:02+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/12/17a.pdf": {
   "source": "防衛省",
@@ -10816,7 +10856,7 @@
   "published": "2026-12-17T18:04:27+09:00",
   "first_seen": "2026-12-18T00:47:02+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/approach/exchange/area/2026/20261216_eu-j.html": {
   "source": "防衛省",
@@ -10825,7 +10865,7 @@
   "published": "2026-12-17T18:04:27+09:00",
   "first_seen": "2026-12-18T00:47:02+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "http://www.mlit.go.jp/report/press/tokatsu01_hh_001056.html": {
   "source": "国土交通省(報道発表)",
@@ -10861,7 +10901,7 @@
   "published": "2026-12-18T09:30:00+09:00",
   "first_seen": "2026-12-18T09:30:41+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu7/toushin/1413547_00010.htm": {
   "source": "文部科学省",
@@ -10888,7 +10928,7 @@
   "published": "2026-12-18T15:20:00+09:00",
   "first_seen": "2026-12-18T15:32:25+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:00+09:00"
  },
  "http://www.mlit.go.jp/report/press/sogo24_hh_000001_00020.html": {
   "source": "国土交通省(報道発表)",
@@ -11050,7 +11090,7 @@
   "published": "2026-12-18T14:00:00+09:00",
   "first_seen": "2026-12-18T15:32:25+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "/pressrelease/houdou/#070368": {
   "source": "消防庁(報道発表)",
@@ -11059,7 +11099,7 @@
   "published": "2026-12-18T14:00:00+09:00",
   "first_seen": "2026-12-18T15:32:25+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.digital.go.jp/policies/mynumber/local-government/info": {
   "source": "デジタル庁",
@@ -11091,9 +11131,17 @@
    {
     "title": "マイナンバーカード・インフォ（自治体向け情報）Vol.139を掲載しました",
     "changed": "2026-12-24T06:55:52+09:00"
+   },
+   {
+    "title": "マイナンバーカード・インフォ（自治体向け情報）Vol.138を掲載しました",
+    "changed": "2026-12-24T11:35:02+09:00"
+   },
+   {
+    "title": "マイナンバーカード・インフォ（自治体向け情報）Vol.139を掲載しました",
+    "changed": "2026-12-24T11:35:02+09:00"
    }
   ],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.digital.go.jp/recruitment/recruiting-session": {
   "source": "デジタル庁",
@@ -11102,7 +11150,7 @@
   "published": "2026-12-18T15:00:00+09:00",
   "first_seen": "2026-12-18T15:32:26+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.digital.go.jp/recruitment/worker-interviews": {
   "source": "デジタル庁",
@@ -11111,7 +11159,7 @@
   "published": "2026-12-18T15:00:00+09:00",
   "first_seen": "2026-12-18T15:32:26+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.digital.go.jp/speech/minister-261218-01": {
   "source": "デジタル庁",
@@ -11199,9 +11247,17 @@
    {
     "title": "古川大臣記者会見（令和8年12月18日）要旨を掲載しました",
     "changed": "2026-12-24T06:55:52+09:00"
+   },
+   {
+    "title": "古川大臣記者会見（令和8年12月18日）動画を掲載しました",
+    "changed": "2026-12-24T11:35:02+09:00"
+   },
+   {
+    "title": "古川大臣記者会見（令和8年12月18日）要旨を掲載しました",
+    "changed": "2026-12-24T11:35:02+09:00"
    }
   ],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.soumu.go.jp/main_sosiki/kenkyu/watch_sports/02ryutsu07_04000611.html": {
   "source": "総務省",
@@ -11354,7 +11410,7 @@
   "published": "2026-12-18T10:00:00+09:00",
   "first_seen": "2026-12-18T15:32:27+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:03+09:00"
  },
  "http://www.moj.go.jp/housei/shihouhousei/housei01_00047.html": {
   "source": "法務省",
@@ -11363,7 +11419,7 @@
   "published": "2026-12-18T00:00:00+09:00",
   "first_seen": "2026-12-18T15:32:27+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:03+09:00"
  },
  "https://www.mof.go.jp/public_relations/finance/index.htm": {
   "source": "財務省",
@@ -11372,7 +11428,7 @@
   "published": "2026-12-18T15:30:00+09:00",
   "first_seen": "2026-12-18T15:32:28+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/insideLink/20261211143623.html": {
   "source": "財務省",
@@ -11381,7 +11437,7 @@
   "published": "2026-12-18T15:00:00+09:00",
   "first_seen": "2026-12-18T15:32:28+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/public_relations/202612181445.html": {
   "source": "財務省",
@@ -11390,7 +11446,7 @@
   "published": "2026-12-18T14:45:00+09:00",
   "first_seen": "2026-12-18T15:32:28+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2027/shouhizei_seirei_syourei/index.html": {
   "source": "財務省",
@@ -11399,7 +11455,7 @@
   "published": "2026-12-18T10:00:00+09:00",
   "first_seen": "2026-12-18T15:32:28+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mext.go.jp/b_menu/saiyou/hijyoukin/1421780_00222.html": {
   "source": "文部科学省",
@@ -11408,7 +11464,7 @@
   "published": "2026-12-18T15:00:00+09:00",
   "first_seen": "2026-12-18T15:32:28+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu2/kaisai/1421120_00009.htm": {
   "source": "文部科学省",
@@ -11489,7 +11545,7 @@
   "published": "2026-12-18T14:00:00+09:00",
   "first_seen": "2026-12-18T15:32:29+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/shokuhin/kikaku/261218.html": {
   "source": "農林水産省",
@@ -11498,7 +11554,7 @@
   "published": "2026-12-18T14:00:00+09:00",
   "first_seen": "2026-12-18T15:32:29+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.affrc.maff.go.jp/docs/press/261218.html": {
   "source": "農林水産省",
@@ -11507,7 +11563,7 @@
   "published": "2026-12-18T10:30:00+09:00",
   "first_seen": "2026-12-18T15:32:29+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "http://www.mlit.go.jp/report/press/toshi10_hh_000623.html": {
   "source": "国土交通省(報道発表)",
@@ -11525,7 +11581,7 @@
   "published": "2026-12-18T18:00:00+09:00",
   "first_seen": "2026-12-18T22:49:10+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.soumu.go.jp/menu_news/s-news/01gyosei07_02000190.html": {
   "source": "総務省",
@@ -11543,7 +11599,7 @@
   "published": "2026-12-18T20:10:00+09:00",
   "first_seen": "2026-12-18T22:49:12+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/public_relations/ohter/20261218.html": {
   "source": "財務省",
@@ -11552,7 +11608,7 @@
   "published": "2026-12-18T18:30:00+09:00",
   "first_seen": "2026-12-18T22:49:12+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/shutokenwg/shutokenwg_index1.html": {
   "source": "財務省",
@@ -11561,7 +11617,7 @@
   "published": "2026-12-18T16:03:00+09:00",
   "first_seen": "2026-12-18T22:49:12+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/kokukoguchiwg/kokukoguchiwg_index1.html": {
   "source": "財務省",
@@ -11570,7 +11626,7 @@
   "published": "2026-12-18T16:02:00+09:00",
   "first_seen": "2026-12-18T22:49:12+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/tsukanhozeiwg/tsukanhozeiwg_index1.html": {
   "source": "財務省",
@@ -11579,7 +11635,7 @@
   "published": "2026-12-18T16:01:00+09:00",
   "first_seen": "2026-12-18T22:49:12+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/about_mof/councils/kokusaibutsuryu/pfwg/pfwg_index1.html": {
   "source": "財務省",
@@ -11588,7 +11644,7 @@
   "published": "2026-12-18T16:00:00+09:00",
   "first_seen": "2026-12-18T22:49:12+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/report/20261218_toushin.html": {
   "source": "財務省",
@@ -11597,7 +11653,7 @@
   "published": "2026-12-18T15:01:00+09:00",
   "first_seen": "2026-12-18T22:49:12+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_customs/material/kana20261217.html": {
   "source": "財務省",
@@ -11606,7 +11662,7 @@
   "published": "2026-12-18T15:00:00+09:00",
   "first_seen": "2026-12-18T22:49:12+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mext.go.jp/b_menu/daijin/detail/mext_00761.html": {
   "source": "文部科学省",
@@ -11615,7 +11671,7 @@
   "published": "2026-12-18T19:33:00+09:00",
   "first_seen": "2026-12-18T22:49:12+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/054/siryo/mext_00002.html": {
   "source": "文部科学省",
@@ -11624,7 +11680,7 @@
   "published": "2026-12-18T15:00:00+09:00",
   "first_seen": "2026-12-18T22:49:12+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.maff.go.jp/j/press/nousan/kikaku/261218.html": {
   "source": "農林水産省",
@@ -11633,7 +11689,7 @@
   "published": "2026-12-18T17:00:00+09:00",
   "first_seen": "2026-12-18T22:49:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/nousan/kaki/261218.html": {
   "source": "農林水産省",
@@ -11642,7 +11698,7 @@
   "published": "2026-12-18T17:00:00+09:00",
   "first_seen": "2026-12-18T22:49:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/nousan/kikaku/261218_1.html": {
   "source": "農林水産省",
@@ -11651,7 +11707,7 @@
   "published": "2026-12-18T17:00:00+09:00",
   "first_seen": "2026-12-18T22:49:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "http://www.mlit.go.jp/report/press/sabo01_hh_000224.html": {
   "source": "国土交通省(報道発表)",
@@ -11669,7 +11725,7 @@
   "published": "2026-12-19T04:00:00+09:00",
   "first_seen": "2026-12-20T15:15:26+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.fsa.go.jp/common/about/research/20261218-2/20261218.html": {
   "source": "金融庁",
@@ -11705,7 +11761,7 @@
   "published": "2026-12-21T09:57:28+09:00",
   "first_seen": "2026-12-21T10:14:27+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.soumu.go.jp/menu_news/s-news/01toukei05_01000352.html": {
   "source": "総務省",
@@ -11750,7 +11806,7 @@
   "published": "2026-12-21T10:00:00+09:00",
   "first_seen": "2026-12-21T10:14:29+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www8.cao.go.jp/kisei-kaikaku/kisei/meeting/committee/261218/agenda.html": {
   "source": "内閣府",
@@ -11759,7 +11815,7 @@
   "published": "2026-12-21T15:04:00+09:00",
   "first_seen": "2026-12-21T16:16:03+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:00+09:00"
  },
  "http://www.mlit.go.jp/report/press/sogo12_hh_000562.html": {
   "source": "国土交通省(報道発表)",
@@ -11768,7 +11824,7 @@
   "published": "2026-12-21T05:00:00+09:00",
   "first_seen": "2026-12-21T16:16:04+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/sogo12_hh_000561.html": {
   "source": "国土交通省(報道発表)",
@@ -11777,7 +11833,7 @@
   "published": "2026-12-21T05:00:00+09:00",
   "first_seen": "2026-12-21T16:16:04+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/kokudoseisaku09_hh_000197.html": {
   "source": "国土交通省(報道発表)",
@@ -11786,7 +11842,7 @@
   "published": "2026-12-21T05:00:00+09:00",
   "first_seen": "2026-12-21T16:16:04+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/mizukokudo05_hh_000286.html": {
   "source": "国土交通省(報道発表)",
@@ -11795,7 +11851,7 @@
   "published": "2026-12-21T05:00:00+09:00",
   "first_seen": "2026-12-21T16:16:04+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/mizukokudo13_hh_000778.html": {
   "source": "国土交通省(報道発表)",
@@ -11804,7 +11860,7 @@
   "published": "2026-12-21T05:00:00+09:00",
   "first_seen": "2026-12-21T16:16:04+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/house06_hh_000256.html": {
   "source": "国土交通省(報道発表)",
@@ -11813,7 +11869,7 @@
   "published": "2026-12-21T05:00:00+09:00",
   "first_seen": "2026-12-21T16:16:04+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/house05_hh_001174.html": {
   "source": "国土交通省(報道発表)",
@@ -11822,7 +11878,7 @@
   "published": "2026-12-21T05:00:00+09:00",
   "first_seen": "2026-12-21T16:16:04+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/house04_hh_001385.html": {
   "source": "国土交通省(報道発表)",
@@ -11831,7 +11887,7 @@
   "published": "2026-12-21T05:00:00+09:00",
   "first_seen": "2026-12-21T16:16:04+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/house04_hh_001384.html": {
   "source": "国土交通省(報道発表)",
@@ -11840,7 +11896,7 @@
   "published": "2026-12-21T05:00:00+09:00",
   "first_seen": "2026-12-21T16:16:04+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/house05_hh_001170.html": {
   "source": "国土交通省(報道発表)",
@@ -11849,7 +11905,7 @@
   "published": "2026-12-21T05:00:00+09:00",
   "first_seen": "2026-12-21T16:16:04+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/tetsudo03_hh_000119.html": {
   "source": "国土交通省(報道発表)",
@@ -11858,7 +11914,7 @@
   "published": "2026-12-21T05:00:00+09:00",
   "first_seen": "2026-12-21T16:16:04+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/tokatsu01_hh_001055.html": {
   "source": "国土交通省(報道発表)",
@@ -11867,7 +11923,7 @@
   "published": "2026-12-21T05:00:00+09:00",
   "first_seen": "2026-12-21T16:16:04+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/jidosha08_hh_005930.html": {
   "source": "国土交通省(報道発表)",
@@ -11876,7 +11932,7 @@
   "published": "2026-12-21T05:00:00+09:00",
   "first_seen": "2026-12-21T16:16:04+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/kaiji06_hh_000412.html": {
   "source": "国土交通省(報道発表)",
@@ -11885,7 +11941,7 @@
   "published": "2026-12-21T05:00:00+09:00",
   "first_seen": "2026-12-21T16:16:04+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/port02_hh_000241.html": {
   "source": "国土交通省(報道発表)",
@@ -11894,7 +11950,7 @@
   "published": "2026-12-21T05:00:00+09:00",
   "first_seen": "2026-12-21T16:16:04+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/port07_hh_000276.html": {
   "source": "国土交通省(報道発表)",
@@ -11903,7 +11959,7 @@
   "published": "2026-12-21T05:00:00+09:00",
   "first_seen": "2026-12-21T16:16:04+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/kouku05_hh_000258.html": {
   "source": "国土交通省(報道発表)",
@@ -11912,7 +11968,7 @@
   "published": "2026-12-21T05:00:00+09:00",
   "first_seen": "2026-12-21T16:16:04+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/kouku02_hh_000299.html": {
   "source": "国土交通省(報道発表)",
@@ -11921,7 +11977,7 @@
   "published": "2026-12-21T05:00:00+09:00",
   "first_seen": "2026-12-21T16:16:04+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "https://www.digital.go.jp/policies/mynumber/mynumbercard-mdoc": {
   "source": "デジタル庁",
@@ -11930,7 +11986,7 @@
   "published": "2026-12-21T15:00:00+09:00",
   "first_seen": "2026-12-21T16:16:04+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.digital.go.jp/policies/genai/c989adea-bfbb-4765-b3ea-7e7273d2f278": {
   "source": "デジタル庁",
@@ -11939,7 +11995,7 @@
   "published": "2026-12-21T15:00:00+09:00",
   "first_seen": "2026-12-21T16:16:04+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.digital.go.jp/councils/mynumbercard_pqc": {
   "source": "デジタル庁",
@@ -11948,7 +12004,7 @@
   "published": "2026-12-21T15:00:00+09:00",
   "first_seen": "2026-12-21T16:16:04+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/denpa_kankyou/cispr_f/02kiban16_04000983.html": {
   "source": "総務省",
@@ -12038,7 +12094,7 @@
   "published": "2026-12-21T10:00:00+09:00",
   "first_seen": "2026-12-21T16:16:06+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:03+09:00"
  },
  "https://www.mof.go.jp/policy/filp/reference/flf_balance/zaiyuu/zaiyuu0811.html": {
   "source": "財務省",
@@ -12047,7 +12103,7 @@
   "published": "2026-12-21T14:00:00+09:00",
   "first_seen": "2026-12-21T16:16:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/policy/filp/reference/flf_balance/santou/santou0811.html": {
   "source": "財務省",
@@ -12056,7 +12112,7 @@
   "published": "2026-12-21T14:00:00+09:00",
   "first_seen": "2026-12-21T16:16:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/insideLink/20261218114301.html": {
   "source": "財務省",
@@ -12065,7 +12121,7 @@
   "published": "2026-12-21T11:00:00+09:00",
   "first_seen": "2026-12-21T16:16:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mext.go.jp/b_menu/shingi/gijyutu/gijyutu1/mext_00039.html": {
   "source": "文部科学省",
@@ -12074,7 +12130,7 @@
   "published": "2026-12-21T14:00:00+09:00",
   "first_seen": "2026-12-21T16:16:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mext.go.jp/b_menu/shingi/kokurituken/006/kaisai/1419642_00034.htm": {
   "source": "文部科学省",
@@ -12083,7 +12139,7 @@
   "published": "2026-12-21T14:00:00+09:00",
   "first_seen": "2026-12-21T16:16:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mext.go.jp/b_menu/shingi/tosho/016-5/siryo/1414759_00005.htm": {
   "source": "文部科学省",
@@ -12092,7 +12148,7 @@
   "published": "2026-12-21T14:00:00+09:00",
   "first_seen": "2026-12-21T16:16:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mext.go.jp/b_menu/houdou/2026/mext_01710.html": {
   "source": "文部科学省",
@@ -12101,7 +12157,7 @@
   "published": "2026-12-21T14:00:00+09:00",
   "first_seen": "2026-12-21T16:16:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mext.go.jp/a_menu/koutou/ninka/1246441.htm": {
   "source": "文部科学省",
@@ -12110,7 +12166,7 @@
   "published": "2026-12-21T14:00:00+09:00",
   "first_seen": "2026-12-21T16:16:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mext.go.jp/a_menu/kaihatu/jishin/mext_00316.html": {
   "source": "文部科学省",
@@ -12119,7 +12175,7 @@
   "published": "2026-12-21T11:00:00+09:00",
   "first_seen": "2026-12-21T16:16:07+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.maff.go.jp/j/press/syouan/hyoji/261221.html": {
   "source": "農林水産省",
@@ -12128,7 +12184,7 @@
   "published": "2026-12-21T14:17:00+09:00",
   "first_seen": "2026-12-21T16:16:08+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www5.cao.go.jp/keizai3/getsurei/getsurei-index.html": {
   "source": "内閣府",
@@ -12137,7 +12193,7 @@
   "published": "2026-12-21T17:16:00+09:00",
   "first_seen": "2026-12-22T01:53:28+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:00+09:00"
  },
  "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02gyosei01_04000562.html": {
   "source": "総務省",
@@ -12191,7 +12247,7 @@
   "published": "2026-12-21T18:30:00+09:00",
   "first_seen": "2026-12-22T01:53:31+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:03+09:00"
  },
  "https://www.mof.go.jp/public_relations/conference/my20261218.html": {
   "source": "財務省",
@@ -12200,7 +12256,7 @@
   "published": "2026-12-21T17:05:00+09:00",
   "first_seen": "2026-12-22T01:53:32+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/about_mof/councils/meeting_of_jgbsp/proceedings/261214.html": {
   "source": "財務省",
@@ -12209,7 +12265,7 @@
   "published": "2026-12-21T17:00:00+09:00",
   "first_seen": "2026-12-22T01:53:32+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mext.go.jp/a_menu/nihongo_kyoiku/mext_00234.html": {
   "source": "文部科学省",
@@ -12227,7 +12283,7 @@
   "published": "2026-12-21T18:09:01+09:00",
   "first_seen": "2026-12-22T01:53:34+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "/j/press/news/2026/12/21a.pdf": {
   "source": "防衛省",
@@ -12236,7 +12292,7 @@
   "published": "2026-12-21T18:09:01+09:00",
   "first_seen": "2026-12-22T01:53:34+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "https://www.esri.cao.go.jp/jp/sna/kakuhou/kakuhou_top.html": {
   "source": "内閣府",
@@ -12245,7 +12301,7 @@
   "published": "2026-12-22T14:21:00+09:00",
   "first_seen": "2026-12-22T15:39:55+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:00+09:00"
  },
  "http://www.mlit.go.jp/report/press/sogo21_hh_000317.html": {
   "source": "国土交通省(報道発表)",
@@ -12254,7 +12310,7 @@
   "published": "2026-12-22T05:00:00+09:00",
   "first_seen": "2026-12-22T15:39:56+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo05_hh_000001_00288.html": {
   "source": "国土交通省(報道発表)",
@@ -12263,7 +12319,7 @@
   "published": "2026-12-22T05:00:00+09:00",
   "first_seen": "2026-12-22T15:39:56+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo13_hh_000001_00378.html": {
   "source": "国土交通省(報道発表)",
@@ -12272,7 +12328,7 @@
   "published": "2026-12-22T05:00:00+09:00",
   "first_seen": "2026-12-22T15:39:56+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/toshi03_hh_000230.html": {
   "source": "国土交通省(報道発表)",
@@ -12281,7 +12337,7 @@
   "published": "2026-12-22T05:00:00+09:00",
   "first_seen": "2026-12-22T15:39:56+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/toshi07_hh_000307.html": {
   "source": "国土交通省(報道発表)",
@@ -12290,7 +12346,7 @@
   "published": "2026-12-22T05:00:00+09:00",
   "first_seen": "2026-12-22T15:39:56+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/mizukokudo05_hh_000287.html": {
   "source": "国土交通省(報道発表)",
@@ -12299,7 +12355,7 @@
   "published": "2026-12-22T05:00:00+09:00",
   "first_seen": "2026-12-22T15:39:56+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/road01_hh_002189.html": {
   "source": "国土交通省(報道発表)",
@@ -12308,7 +12364,7 @@
   "published": "2026-12-22T05:00:00+09:00",
   "first_seen": "2026-12-22T15:39:56+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/tetsudo04_hh_000141.html": {
   "source": "国土交通省(報道発表)",
@@ -12317,7 +12373,7 @@
   "published": "2026-12-22T05:00:00+09:00",
   "first_seen": "2026-12-22T15:39:56+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/tetsudo07_hh_000332.html": {
   "source": "国土交通省(報道発表)",
@@ -12326,7 +12382,7 @@
   "published": "2026-12-22T05:00:00+09:00",
   "first_seen": "2026-12-22T15:39:56+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/jidosha07_hh_000580.html": {
   "source": "国土交通省(報道発表)",
@@ -12335,7 +12391,7 @@
   "published": "2026-12-22T05:00:00+09:00",
   "first_seen": "2026-12-22T15:39:56+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/jidosha08_hh_005933.html": {
   "source": "国土交通省(報道発表)",
@@ -12344,7 +12400,7 @@
   "published": "2026-12-22T05:00:00+09:00",
   "first_seen": "2026-12-22T15:39:56+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/kouku09_hh_000348.html": {
   "source": "国土交通省(報道発表)",
@@ -12353,7 +12409,7 @@
   "published": "2026-12-22T05:00:00+09:00",
   "first_seen": "2026-12-22T15:39:56+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/unyu00_hh_000348.html": {
   "source": "国土交通省(報道発表)",
@@ -12362,7 +12418,7 @@
   "published": "2026-12-22T05:00:00+09:00",
   "first_seen": "2026-12-22T15:39:56+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "https://www.digital.go.jp/policies/mynumber_resources": {
   "source": "デジタル庁",
@@ -12371,7 +12427,7 @@
   "published": "2026-12-22T15:00:00+09:00",
   "first_seen": "2026-12-22T15:39:56+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.digital.go.jp/press/bf8d46fd-0fe7-4604-8822-b6fa1e101e28": {
   "source": "デジタル庁",
@@ -12380,7 +12436,7 @@
   "published": "2026-12-22T15:00:00+09:00",
   "first_seen": "2026-12-22T15:39:56+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.digital.go.jp/policies/mynumber/private-business/jpki-introduction/mynumbercard-user-list": {
   "source": "デジタル庁",
@@ -12389,7 +12445,7 @@
   "published": "2026-12-22T15:00:00+09:00",
   "first_seen": "2026-12-22T15:39:56+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.digital.go.jp/policies/electronic_invoice/global-activities": {
   "source": "デジタル庁",
@@ -12398,7 +12454,7 @@
   "published": "2026-12-22T15:00:00+09:00",
   "first_seen": "2026-12-22T15:39:56+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.digital.go.jp/councils/procurement-reform/FY2026/fd8cf770-c0b5-47a1-8f70-f864b7f38b5a": {
   "source": "デジタル庁",
@@ -12407,7 +12463,7 @@
   "published": "2026-12-22T15:00:00+09:00",
   "first_seen": "2026-12-22T15:39:56+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.digital.go.jp/speech/minister-261222-01": {
   "source": "デジタル庁",
@@ -12431,9 +12487,17 @@
    {
     "title": "古川大臣記者会見（令和8年12月22日）要旨を掲載しました",
     "changed": "2026-12-24T06:55:52+09:00"
+   },
+   {
+    "title": "古川大臣記者会見（令和8年12月22日）動画を掲載しました",
+    "changed": "2026-12-24T11:35:02+09:00"
+   },
+   {
+    "title": "古川大臣記者会見（令和8年12月22日）要旨を掲載しました",
+    "changed": "2026-12-24T11:35:02+09:00"
    }
   ],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/denpa_yukoriyo/02kiban09_04000756.html": {
   "source": "総務省",
@@ -12568,7 +12632,7 @@
   "published": "2026-12-22T13:10:00+09:00",
   "first_seen": "2026-12-22T15:39:58+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/about_mof/councils/customs_foreign_exchange/sub-of_customs/proceedings_tokusyu/proceedings/kanb20261120.html": {
   "source": "財務省",
@@ -12577,7 +12641,7 @@
   "published": "2026-12-22T13:10:00+09:00",
   "first_seen": "2026-12-22T15:39:58+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261222.htm": {
   "source": "財務省",
@@ -12586,7 +12650,7 @@
   "published": "2026-12-22T12:35:00+09:00",
   "first_seen": "2026-12-22T15:39:58+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261222.htm": {
   "source": "財務省",
@@ -12595,7 +12659,7 @@
   "published": "2026-12-22T10:30:00+09:00",
   "first_seen": "2026-12-22T15:39:58+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mext.go.jp/a_menu/kagaku/daigakukenkyuryoku/symposium_00002.html": {
   "source": "文部科学省",
@@ -12604,7 +12668,7 @@
   "published": "2026-12-22T14:00:00+09:00",
   "first_seen": "2026-12-22T15:39:59+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/027/gijiroku/1402413_00026.htm": {
   "source": "文部科学省",
@@ -12613,7 +12677,7 @@
   "published": "2026-12-21T10:53:00+09:00",
   "first_seen": "2026-12-22T15:39:59+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.maff.go.jp/j/press/syouan/kansa/261222_1.html": {
   "source": "農林水産省",
@@ -12622,7 +12686,7 @@
   "published": "2026-12-22T14:00:00+09:00",
   "first_seen": "2026-12-22T15:39:59+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/syouan/kansa/261222.html": {
   "source": "農林水産省",
@@ -12631,7 +12695,7 @@
   "published": "2026-12-22T14:00:00+09:00",
   "first_seen": "2026-12-22T15:39:59+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/nousan/kaki/261222.html": {
   "source": "農林水産省",
@@ -12640,7 +12704,7 @@
   "published": "2026-12-22T11:00:00+09:00",
   "first_seen": "2026-12-22T15:39:59+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.soumu.go.jp/main_sosiki/singi/senkyoku/02gyosei14_04000286.html": {
   "source": "総務省",
@@ -12658,7 +12722,7 @@
   "published": "2026-12-22T09:24:00+09:00",
   "first_seen": "2026-12-22T23:57:57+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:03+09:00"
  },
  "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/resul20261222a.htm": {
   "source": "財務省",
@@ -12667,7 +12731,7 @@
   "published": "2026-12-22T17:00:00+09:00",
   "first_seen": "2026-12-22T23:57:58+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mext.go.jp/b_menu/daijin/detail/mext_00764.html": {
   "source": "文部科学省",
@@ -12676,7 +12740,7 @@
   "published": "2026-12-22T19:59:00+09:00",
   "first_seen": "2026-12-22T23:57:58+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mext.go.jp/b_menu/daijin/detail/mext_00763.html": {
   "source": "文部科学省",
@@ -12685,7 +12749,7 @@
   "published": "2026-12-22T19:20:00+09:00",
   "first_seen": "2026-12-22T23:57:58+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mext.go.jp/a_menu/jinzai/1357901_00019.htm": {
   "source": "文部科学省",
@@ -12694,7 +12758,7 @@
   "published": "2026-12-22T17:00:00+09:00",
   "first_seen": "2026-12-22T23:57:58+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.maff.go.jp/j/press/syouan/douei/261222.html": {
   "source": "農林水産省",
@@ -12703,7 +12767,7 @@
   "published": "2026-12-22T22:00:00+09:00",
   "first_seen": "2026-12-22T23:57:58+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "/j/press/news/2026/12/22a.html": {
   "source": "防衛省",
@@ -12712,7 +12776,7 @@
   "published": "2026-12-22T18:15:01+09:00",
   "first_seen": "2026-12-22T23:58:00+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
  },
  "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02tsushin06_04000152.html": {
   "source": "総務省",
@@ -12766,7 +12830,7 @@
   "published": "2026-12-23T05:00:00+09:00",
   "first_seen": "2026-12-23T10:21:12+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02kiban04_04000359.html": {
   "source": "総務省",
@@ -12775,7 +12839,7 @@
   "published": "2026-12-23T05:00:00+09:00",
   "first_seen": "2026-12-23T10:21:14+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:03+09:00"
  },
  "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02tsushin09_04000033.html": {
   "source": "総務省",
@@ -12784,7 +12848,7 @@
   "published": "2026-12-23T05:00:00+09:00",
   "first_seen": "2026-12-23T10:21:14+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:03+09:00"
  },
  "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02tsushin06_04000149.html": {
   "source": "総務省",
@@ -12793,7 +12857,7 @@
   "published": "2026-12-23T05:00:00+09:00",
   "first_seen": "2026-12-23T10:21:14+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:03+09:00"
  },
  "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02kiban15_04000574.html": {
   "source": "総務省",
@@ -12802,7 +12866,7 @@
   "published": "2026-12-23T05:00:00+09:00",
   "first_seen": "2026-12-23T10:21:14+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:03+09:00"
  },
  "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02kiban01_04000339.html": {
   "source": "総務省",
@@ -12811,7 +12875,7 @@
   "published": "2026-12-23T05:00:00+09:00",
   "first_seen": "2026-12-23T10:21:14+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:03+09:00"
  },
  "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02tsushin06_04000153.html": {
   "source": "総務省",
@@ -12829,7 +12893,7 @@
   "published": "2026-12-23T09:30:00+09:00",
   "first_seen": "2026-12-23T10:21:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.maff.go.jp/j/press/syouan/douei/261223.html": {
   "source": "農林水産省",
@@ -12838,7 +12902,7 @@
   "published": "2026-12-23T10:00:00+09:00",
   "first_seen": "2026-12-23T10:21:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.chisou.go.jp/tiiki/kokusentoc/shimonkaigi.html": {
   "source": "内閣府",
@@ -12847,7 +12911,7 @@
   "published": "2026-12-22T17:26:00+09:00",
   "first_seen": "2026-12-23T17:44:10+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:00+09:00"
  },
  "http://www.mlit.go.jp/report/press/sogo03_hh_000393.html": {
   "source": "国土交通省(報道発表)",
@@ -12856,7 +12920,7 @@
   "published": "2026-12-23T05:00:00+09:00",
   "first_seen": "2026-12-23T17:44:10+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/sogo03_hh_000392.html": {
   "source": "国土交通省(報道発表)",
@@ -12865,7 +12929,7 @@
   "published": "2026-12-23T05:00:00+09:00",
   "first_seen": "2026-12-23T17:44:10+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/tochi_fudousan_kensetsugyo03_hh_000001_00150.html": {
   "source": "国土交通省(報道発表)",
@@ -12874,7 +12938,7 @@
   "published": "2026-12-23T05:00:00+09:00",
   "first_seen": "2026-12-23T17:44:10+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/toshi09_hh_000148.html": {
   "source": "国土交通省(報道発表)",
@@ -12883,7 +12947,7 @@
   "published": "2026-12-23T05:00:00+09:00",
   "first_seen": "2026-12-23T17:44:10+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/mizukokudo03_hh_001379.html": {
   "source": "国土交通省(報道発表)",
@@ -12892,7 +12956,7 @@
   "published": "2026-12-23T05:00:00+09:00",
   "first_seen": "2026-12-23T17:44:10+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/tokatsu01_hh_001057.html": {
   "source": "国土交通省(報道発表)",
@@ -12901,7 +12965,7 @@
   "published": "2026-12-23T05:00:00+09:00",
   "first_seen": "2026-12-23T17:44:10+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/jidosha08_hh_005932.html": {
   "source": "国土交通省(報道発表)",
@@ -12910,7 +12974,7 @@
   "published": "2026-12-23T05:00:00+09:00",
   "first_seen": "2026-12-23T17:44:10+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/port05_hh_000473.html": {
   "source": "国土交通省(報道発表)",
@@ -12919,7 +12983,7 @@
   "published": "2026-12-23T05:00:00+09:00",
   "first_seen": "2026-12-23T17:44:10+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/port05_hh_000472.html": {
   "source": "国土交通省(報道発表)",
@@ -12928,7 +12992,7 @@
   "published": "2026-12-23T05:00:00+09:00",
   "first_seen": "2026-12-23T17:44:10+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/kouku08_hh_000094.html": {
   "source": "国土交通省(報道発表)",
@@ -12937,7 +13001,7 @@
   "published": "2026-12-23T05:00:00+09:00",
   "first_seen": "2026-12-23T17:44:10+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/kanbo08_hh_001278.html": {
   "source": "国土交通省(報道発表)",
@@ -12946,7 +13010,7 @@
   "published": "2026-12-23T05:00:00+09:00",
   "first_seen": "2026-12-23T17:44:10+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "http://www.mlit.go.jp/report/press/kanbo05_hh_000314.html": {
   "source": "国土交通省(報道発表)",
@@ -12955,7 +13019,7 @@
   "published": "2026-12-23T05:00:00+09:00",
   "first_seen": "2026-12-23T17:44:10+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:01+09:00"
  },
  "/pressrelease/houdou/#070381": {
   "source": "消防庁(報道発表)",
@@ -12964,7 +13028,7 @@
   "published": "2026-12-23T14:00:00+09:00",
   "first_seen": "2026-12-23T17:44:11+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "/pressrelease/houdou/#070380": {
   "source": "消防庁(報道発表)",
@@ -12973,7 +13037,7 @@
   "published": "2026-12-23T14:00:00+09:00",
   "first_seen": "2026-12-23T17:44:11+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.fsa.go.jp/news/r8/sonota/20261223-3/20261223-3.html": {
   "source": "金融庁",
@@ -12982,7 +13046,7 @@
   "published": "2026-12-24T02:00:00+09:00",
   "first_seen": "2026-12-23T17:44:11+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.fsa.go.jp/news/r8/sonota/20261223-4/20261223-4.html": {
   "source": "金融庁",
@@ -12991,7 +13055,7 @@
   "published": "2026-12-24T02:00:00+09:00",
   "first_seen": "2026-12-23T17:44:11+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.fsa.go.jp/news/r8/shouken/20261223/20261223.html": {
   "source": "金融庁",
@@ -13000,7 +13064,7 @@
   "published": "2026-12-24T00:30:00+09:00",
   "first_seen": "2026-12-23T17:44:11+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.fsa.go.jp/ordinary/earthquake202607/fund2.html": {
   "source": "金融庁",
@@ -13009,7 +13073,7 @@
   "published": "2026-12-23T19:30:00+09:00",
   "first_seen": "2026-12-23T17:44:11+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.fsa.go.jp/news/r8/ginkou/20261222-2/20261222-2.html": {
   "source": "金融庁",
@@ -13018,7 +13082,7 @@
   "published": "2026-12-23T03:00:00+09:00",
   "first_seen": "2026-12-23T17:44:11+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.fsa.go.jp/news/r8/ginkou/20261222-3/20261222-3.html": {
   "source": "金融庁",
@@ -13027,7 +13091,7 @@
   "published": "2026-12-23T02:00:00+09:00",
   "first_seen": "2026-12-23T17:44:11+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.fsa.go.jp/news/r8/ginkou/20261222/20261222.html": {
   "source": "金融庁",
@@ -13036,7 +13100,7 @@
   "published": "2026-12-23T00:30:00+09:00",
   "first_seen": "2026-12-23T17:44:11+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.fsa.go.jp/singi/kabushikishijoukouzou/shiryou/20261221.html": {
   "source": "金融庁",
@@ -13045,7 +13109,7 @@
   "published": "2026-12-22T03:00:00+09:00",
   "first_seen": "2026-12-23T17:44:11+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.fsa.go.jp/receipt/toushisagi_koukoku/chuui.html": {
   "source": "金融庁",
@@ -13054,7 +13118,7 @@
   "published": "2026-12-22T02:00:00+09:00",
   "first_seen": "2026-12-23T17:44:11+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.fsa.go.jp/news/r8/sonota/20261221.html": {
   "source": "金融庁",
@@ -13063,7 +13127,7 @@
   "published": "2026-12-22T02:00:00+09:00",
   "first_seen": "2026-12-23T17:44:11+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.fsa.go.jp/news/r8/sonota/20261221/20261221.html": {
   "source": "金融庁",
@@ -13072,7 +13136,7 @@
   "published": "2026-12-22T01:00:00+09:00",
   "first_seen": "2026-12-23T17:44:11+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.fsa.go.jp/common/conference/minister/2026b/20261208-1.html": {
   "source": "金融庁",
@@ -13081,7 +13145,7 @@
   "published": "2026-12-21T19:00:00+09:00",
   "first_seen": "2026-12-23T17:44:11+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.fsa.go.jp/common/conference/minister/2026b/20261211-1.html": {
   "source": "金融庁",
@@ -13090,7 +13154,7 @@
   "published": "2026-12-21T19:00:00+09:00",
   "first_seen": "2026-12-23T17:44:11+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:51+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.digital.go.jp/laws": {
   "source": "デジタル庁",
@@ -13154,9 +13218,29 @@
    {
     "title": "地方公共団体情報システムの標準化に関する法律第七条第一項に規定する各地方公共団体情報システムに共通する基準のうち全ての地方公共団体情報システムに共通して実装することができる機能の標準を定める命令第四条第一項等の規定により共通機能の機能要件の標準の細目並びに実装区分及び適合基準日を定める告示を更新しました",
     "changed": "2026-12-24T06:55:52+09:00"
+   },
+   {
+    "title": "地方公共団体情報システムの標準化に関する法律第七条第一項に規定する各地方公共団体情報システムに共通する基準のうち電磁的記録において用いられる用語及び符号の相互運用性の確保その他の地方公共団体情報システムに係る互換性の確保に関する標準を定める命令第三条第一号の規定に基づき基本データリストを定める告示を更新しました",
+    "changed": "2026-12-24T11:35:02+09:00"
+   },
+   {
+    "title": "地方公共団体情報システムの標準化に関する法律第七条第一項に規定する各地方公共団体情報システムに共通する基準のうち全ての地方公共団体情報システムに共通して実装することができる機能の標準を定める命令第四条第二項等の規定に基づき項目定義を定める告示を更新しました",
+    "changed": "2026-12-24T11:35:02+09:00"
+   },
+   {
+    "title": "地方公共団体情報システムの標準化に関する法律第七条第一項に規定する各地方公共団体情報システムに共通する基準のうち電磁的記録において用いられる用語及び符号の相互運用性の確保その他の地方公共団体情報システムに係る互換性の確保に関する標準を定める命令第四条第一項第一号の規定に基づき機能別連携仕様を定める告示を更新しました",
+    "changed": "2026-12-24T11:35:02+09:00"
+   },
+   {
+    "title": "地方公共団体情報システムの標準化に関する法律第七条第一項に規定する各地方公共団体情報システムに共通する基準のうち全ての地方公共団体情報システムに共通して実装することができる機能の標準を定める命令第五条第二項の規定に基づき庁内データ連携機能のうちAPI連携の詳細な技術仕様を定める告示を更新しました",
+    "changed": "2026-12-24T11:35:02+09:00"
+   },
+   {
+    "title": "地方公共団体情報システムの標準化に関する法律第七条第一項に規定する各地方公共団体情報システムに共通する基準のうち全ての地方公共団体情報システムに共通して実装することができる機能の標準を定める命令第四条第一項等の規定により共通機能の機能要件の標準の細目並びに実装区分及び適合基準日を定める告示を更新しました",
+    "changed": "2026-12-24T11:35:02+09:00"
    }
   ],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.digital.go.jp/policies/local_governments/specification": {
   "source": "デジタル庁",
@@ -13165,7 +13249,7 @@
   "published": "2026-12-23T15:00:00+09:00",
   "first_seen": "2026-12-23T17:44:11+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.digital.go.jp/resources/govdashboard/wide-area-cooperation": {
   "source": "デジタル庁",
@@ -13174,7 +13258,7 @@
   "published": "2026-12-23T15:00:00+09:00",
   "first_seen": "2026-12-23T17:44:11+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.digital.go.jp/resources/govdashboard/gbiz-id": {
   "source": "デジタル庁",
@@ -13183,7 +13267,7 @@
   "published": "2026-12-23T15:00:00+09:00",
   "first_seen": "2026-12-23T17:44:11+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.digital.go.jp/press/5088fb83-1496-4325-9565-df6401ad566f": {
   "source": "デジタル庁",
@@ -13192,7 +13276,7 @@
   "published": "2026-12-23T14:44:55+09:00",
   "first_seen": "2026-12-23T17:44:11+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.digital.go.jp/speech/minister-261223-01": {
   "source": "デジタル庁",
@@ -13216,9 +13300,17 @@
    {
     "title": "古川大臣記者会見・臨時記者会見（令和8年12月23日）要旨を掲載しました",
     "changed": "2026-12-24T06:55:52+09:00"
+   },
+   {
+    "title": "古川大臣記者会見・臨時記者会見（令和8年12月23日）動画を掲載しました",
+    "changed": "2026-12-24T11:35:02+09:00"
+   },
+   {
+    "title": "古川大臣記者会見・臨時記者会見（令和8年12月23日）要旨を掲載しました",
+    "changed": "2026-12-24T11:35:02+09:00"
    }
   ],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:02+09:00"
  },
  "https://www.soumu.go.jp/menu_news/kaiken/01koho01_02001604.html": {
   "source": "総務省",
@@ -13227,7 +13319,7 @@
   "published": "2026-12-23T05:00:00+09:00",
   "first_seen": "2026-12-23T17:44:12+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:03+09:00"
  },
  "https://www.soumu.go.jp/main_sosiki/kenkyu/ICT_services/02kiban18_02000541.html": {
   "source": "総務省",
@@ -13236,7 +13328,7 @@
   "published": "2026-12-23T05:00:00+09:00",
   "first_seen": "2026-12-23T17:44:12+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:03+09:00"
  },
  "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02toukei01_04000133.html": {
   "source": "総務省",
@@ -13245,7 +13337,7 @@
   "published": "2026-12-23T05:00:00+09:00",
   "first_seen": "2026-12-23T17:44:12+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:03+09:00"
  },
  "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02toukei01_04000132.html": {
   "source": "総務省",
@@ -13254,7 +13346,7 @@
   "published": "2026-12-23T05:00:00+09:00",
   "first_seen": "2026-12-23T17:44:12+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:03+09:00"
  },
  "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02toukei01_04000131.html": {
   "source": "総務省",
@@ -13263,7 +13355,7 @@
   "published": "2026-12-23T05:00:00+09:00",
   "first_seen": "2026-12-23T17:44:12+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:03+09:00"
  },
  "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02kiban03_04001210.html": {
   "source": "総務省",
@@ -13272,7 +13364,7 @@
   "published": "2026-12-23T05:00:00+09:00",
   "first_seen": "2026-12-23T17:44:12+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:03+09:00"
  },
  "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001324.html": {
   "source": "総務省",
@@ -13281,7 +13373,7 @@
   "published": "2026-12-23T05:00:00+09:00",
   "first_seen": "2026-12-23T17:44:12+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:03+09:00"
  },
  "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001334.html": {
   "source": "総務省",
@@ -13290,7 +13382,7 @@
   "published": "2026-12-23T05:00:00+09:00",
   "first_seen": "2026-12-23T17:44:12+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:03+09:00"
  },
  "https://www.soumu.go.jp/menu_news/s-news/01shoubo01_02001332.html": {
   "source": "総務省",
@@ -13299,7 +13391,7 @@
   "published": "2026-12-23T05:00:00+09:00",
   "first_seen": "2026-12-23T17:44:12+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:03+09:00"
  },
  "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02kiban05_04000810.html": {
   "source": "総務省",
@@ -13308,7 +13400,7 @@
   "published": "2026-12-23T05:00:00+09:00",
   "first_seen": "2026-12-23T17:44:12+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:03+09:00"
  },
  "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02kiban02_04000908.html": {
   "source": "総務省",
@@ -13317,7 +13409,7 @@
   "published": "2026-12-23T05:00:00+09:00",
   "first_seen": "2026-12-23T17:44:12+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:03+09:00"
  },
  "https://www.soumu.go.jp/main_sosiki/singi/toukei/sangyou/kaigi/02shingi05_02000855.html": {
   "source": "総務省",
@@ -13326,7 +13418,7 @@
   "published": "2026-12-23T05:00:00+09:00",
   "first_seen": "2026-12-23T17:44:12+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:03+09:00"
  },
  "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/yusei/shijokensho/02kiban02_04000909.html": {
   "source": "総務省",
@@ -13335,7 +13427,7 @@
   "published": "2026-12-23T05:00:00+09:00",
   "first_seen": "2026-12-23T17:44:12+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:03+09:00"
  },
  "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02kiban11_04000084.html": {
   "source": "総務省",
@@ -13344,7 +13436,7 @@
   "published": "2026-12-23T05:00:00+09:00",
   "first_seen": "2026-12-23T17:44:12+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:52+09:00"
+  "last_seen": "2026-12-24T11:35:03+09:00"
  },
  "https://www.soumu.go.jp/menu_syokai/saiyou/detail/02kiban08_04000531.html": {
   "source": "総務省",
@@ -13362,7 +13454,7 @@
   "published": "2026-12-23T09:44:00+09:00",
   "first_seen": "2026-12-23T17:44:13+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:03+09:00"
  },
  "https://www.mof.go.jp/insideLink/20261222104918.html": {
   "source": "財務省",
@@ -13371,7 +13463,7 @@
   "published": "2026-12-23T11:00:00+09:00",
   "first_seen": "2026-12-23T17:44:14+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/insideLink/20261222104843.html": {
   "source": "財務省",
@@ -13380,7 +13472,7 @@
   "published": "2026-12-23T11:00:00+09:00",
   "first_seen": "2026-12-23T17:44:14+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mof.go.jp/insideLink/20261222104808.html": {
   "source": "財務省",
@@ -13389,7 +13481,7 @@
   "published": "2026-12-23T11:00:00+09:00",
   "first_seen": "2026-12-23T17:44:14+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mext.go.jp/b_menu/toukei/chousa03/gakushuuhi/kekka/k_detail/mext_00003.html": {
   "source": "文部科学省",
@@ -13398,7 +13490,7 @@
   "published": "2026-12-23T17:00:00+09:00",
   "first_seen": "2026-12-23T17:44:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mext.go.jp/b_menu/shingi/chousa/shotou/206/gijiroku/mext_00003.html": {
   "source": "文部科学省",
@@ -13407,7 +13499,7 @@
   "published": "2026-12-23T14:00:00+09:00",
   "first_seen": "2026-12-23T17:44:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mext.go.jp/a_menu/shotou/kenkyu/mext_03697.html": {
   "source": "文部科学省",
@@ -13416,7 +13508,7 @@
   "published": "2026-12-23T14:00:00+09:00",
   "first_seen": "2026-12-23T17:44:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.maff.go.jp/j/press/shokuhin/recycle/261223.html": {
   "source": "農林水産省",
@@ -13425,7 +13517,7 @@
   "published": "2026-12-23T14:00:00+09:00",
   "first_seen": "2026-12-23T17:44:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/nousan/chiiki/261223.html": {
   "source": "農林水産省",
@@ -13434,7 +13526,7 @@
   "published": "2026-12-23T14:00:00+09:00",
   "first_seen": "2026-12-23T17:44:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "https://www.maff.go.jp/j/press/shokuhin/wasyoku/261223.html": {
   "source": "農林水産省",
@@ -13443,7 +13535,7 @@
   "published": "2026-12-23T13:00:00+09:00",
   "first_seen": "2026-12-23T17:44:15+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:06+09:00"
  },
  "http://www.moj.go.jp/MINJI/minji07_00425.html": {
   "source": "法務省",
@@ -13452,7 +13544,7 @@
   "published": "2026-12-19T20:07:00+09:00",
   "first_seen": "2026-12-24T01:34:56+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:03+09:00"
  },
  "https://www.mof.go.jp/policy/international_policy/gaitame_kawase/press_release/20261210111417.html": {
   "source": "財務省",
@@ -13461,7 +13553,7 @@
   "published": "2026-12-23T18:00:00+09:00",
   "first_seen": "2026-12-24T01:34:57+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:53+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "https://www.mext.go.jp/b_menu/saiyou/hijyoukin/1423086_00181.htm": {
   "source": "文部科学省",
@@ -13470,7 +13562,7 @@
   "published": "2026-12-24T00:00:00+09:00",
   "first_seen": "2026-12-24T01:34:57+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:54+09:00"
+  "last_seen": "2026-12-24T11:35:05+09:00"
  },
  "/j/press/news/2026/12/23a.html": {
   "source": "防衛省",
@@ -13479,6 +13571,69 @@
   "published": "2026-12-23T18:05:43+09:00",
   "first_seen": "2026-12-24T01:34:59+09:00",
   "title_history": [],
-  "last_seen": "2026-12-24T06:55:55+09:00"
+  "last_seen": "2026-12-24T11:35:07+09:00"
+ },
+ "https://www.cao.go.jp/others/csi/security/20261224notice.html": {
+  "source": "内閣府",
+  "title": "内閣府が利用するメール配信サービスに対する不正アクセスによる個人情報漏えいについて【続報】",
+  "link": "https://www.cao.go.jp/others/csi/security/20261224notice.html",
+  "published": "2026-12-24T10:26:00+09:00",
+  "first_seen": "2026-12-24T11:35:00+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-24T11:35:00+09:00"
+ },
+ "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/shohishahogo/02kiban08_04000532.html": {
+  "source": "総務省",
+  "title": "情報通信審議会 電気通信事業政策部会 消費者保護政策委員会（第12回）",
+  "link": "https://www.soumu.go.jp/main_sosiki/joho_tsusin/policyreports/joho_tsusin/shohishahogo/02kiban08_04000532.html",
+  "published": "2026-12-24T05:00:00+09:00",
+  "first_seen": "2026-12-24T11:35:03+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-24T11:35:03+09:00"
+ },
+ "http://www.moj.go.jp/hogo1/soumu/hogo_hogo21.html": {
+  "source": "法務省",
+  "title": "「無期刑受刑者に係る仮釈放の運用状況等について」を更新しました。",
+  "link": "http://www.moj.go.jp/hogo1/soumu/hogo_hogo21.html",
+  "published": "2026-12-24T09:30:00+09:00",
+  "first_seen": "2026-12-24T11:35:03+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-24T11:35:03+09:00"
+ },
+ "https://www.mof.go.jp/insideLink/20261223154513.html": {
+  "source": "財務省",
+  "title": "AIが雇用・社会に与える影響（「ファイナンス寄稿」）",
+  "link": "https://www.mof.go.jp/insideLink/20261223154513.html",
+  "published": "2026-12-24T11:00:00+09:00",
+  "first_seen": "2026-12-24T11:35:05+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-24T11:35:05+09:00"
+ },
+ "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261224.htm": {
+  "source": "財務省",
+  "title": "2年利付国債（第492回）の入札発行（令和8年12月24日入札）",
+  "link": "https://www.mof.go.jp/jgbs/auction/calendar/nyusatsu/offer20261224.htm",
+  "published": "2026-12-24T10:30:00+09:00",
+  "first_seen": "2026-12-24T11:35:05+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-24T11:35:05+09:00"
+ },
+ "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/047/siryo/1412213_00020.htm": {
+  "source": "文部科学省",
+  "title": "学校安全の推進に関する有識者会議（令和8年度）第3回　配付資料",
+  "link": "https://www.mext.go.jp/b_menu/shingi/chousa/shougai/047/siryo/1412213_00020.htm",
+  "published": "2026-12-24T10:00:00+09:00",
+  "first_seen": "2026-12-24T11:35:05+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-24T11:35:05+09:00"
+ },
+ "https://www.maff.go.jp/j/press/yusyutu_kokusai/chizai/261224.html": {
+  "source": "農林水産省",
+  "title": "「稲庭うどん」をはじめとする4産品を、地理的表示（GI）として登録",
+  "link": "https://www.maff.go.jp/j/press/yusyutu_kokusai/chizai/261224.html",
+  "published": "2026-12-24T10:30:00+09:00",
+  "first_seen": "2026-12-24T11:35:06+09:00",
+  "title_history": [],
+  "last_seen": "2026-12-24T11:35:06+09:00"
  }
 }
